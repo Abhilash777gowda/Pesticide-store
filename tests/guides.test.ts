@@ -1,0 +1,81 @@
+import { test } from 'node:test'
+import assert from 'node:assert/strict'
+import { normalize } from '../src/lib/master'
+import { canScale, fieldGuide, perTank, type Rate } from '../src/lib/field-guide'
+import entries from '../src/data/field-guides.json'
+import { restriction } from '../src/types/agro'
+
+const catalog = normalize()
+const pairs = catalog.crop_issues.map(p => ({
+  crop: catalog.crops.find(c => c.crop_id === p.crop_id)!,
+  issue: catalog.issues.find(i => i.id === p.issue_id)!,
+}))
+
+test('every catalog pairing has localized signs, action, and a field source', () => {
+  assert.equal(pairs.length, Object.keys(entries).length)
+  for (const { crop, issue } of pairs) {
+    const g = fieldGuide(crop, issue)
+    assert.ok(g, crop.crop_id + ' / ' + issue.name)
+    assert.equal(new URL(g.guide).protocol, 'https:')
+    for (const l of ['en', 'kn', 'hi'] as const) {
+      assert.ok(g.signs[l].length > 15 && g.action[l].length > 15)
+      for (const r of g.rates) {
+        assert.ok(r.note[l] && (r.target === null || r.target[l]))
+      }
+    }
+    if (['mulberry', 'stored_grains'].includes(crop.crop_id)) assert.deepEqual(g.rates, [])
+  }
+})
+
+test('no carryover after an edit, cross-crop mapping, or type change', () => {
+  const { crop, issue } = pairs[0]
+  assert.ok(fieldGuide(crop, issue))
+  assert.equal(fieldGuide({ ...crop, name_en: 'Other' }, issue), undefined)
+  assert.equal(fieldGuide({ ...crop, crop_id: 'new_crop' }, issue), undefined)
+  assert.equal(fieldGuide(crop, { ...issue, name: 'Other' }), undefined)
+  assert.equal(fieldGuide(crop, { ...issue, type: 'Viral' }), undefined)
+})
+
+const rates = pairs.flatMap(({ crop, issue }) => fieldGuide(crop, issue)?.rates || [])
+test('references, permitted units, positive quantities and waiting periods', () => {
+  assert.ok(rates.length >= 62)
+  for (const r of rates) {
+    const url = new URL(r.source)
+    assert.equal(url.protocol, 'https:')
+    assert.ok(['ppqs.gov.in', 'www.jau.in', 'new.jau.in', 'eudyan.hp.gov.in'].includes(url.hostname))
+    assert.equal(restriction(r.formulation), false)
+    assert.ok(r.amount.length && ['ml', 'g', 'kg'].includes(r.unit))
+    for (const values of [r.amount, r.water]) {
+      assert.ok(values.length <= 2 && values.every(v => Number.isFinite(v) && v > 0))
+      if (values.length === 2) assert.ok(values[0] < values[1])
+    }
+    for (const n of [r.phi, r.reentry]) assert.ok(n === null || n > 0)
+    if (!['spray', 'litre', 'litre100'].includes(r.method)) {
+      assert.ok(!canScale(r))
+      assert.equal(perTank(r, 15, 500), null)
+    }
+  }
+})
+
+function treatment(key: string, index = 0): Rate {
+  const p = pairs.find(({ crop, issue }) => crop.crop_id + '/' + issue.id === key)!
+  return fieldGuide(p.crop, p.issue)!.rates[index]
+}
+
+test('units and calibrated spray volumes, with no default for a variable dilution', () => {
+  const rice = treatment('paddy_rice/fungal-blast-sheath-blight')
+  assert.deepEqual(perTank(rice, 15), [15])
+  assert.deepEqual(perTank(rice, 16), [16])
+  assert.equal(perTank(rice, 15, 600), null)
+  assert.equal(perTank(rice, 0), null)
+  assert.deepEqual(perTank(treatment('apple/fungal-scab-fly-speck-bitter-rot'), 16), [2.4])
+  const chilli = treatment('chilli/insect-pest-yellow-mite')
+  assert.equal(perTank(chilli, 16), null)
+  assert.equal(perTank(chilli, 16, 751), null)
+  assert.equal(perTank(chilli, 16, 499), null)
+  assert.deepEqual(perTank(chilli, 16, 600), [8, 16])
+  const key = 'pomegranate/insect-pest-thrips-aphids'
+  assert.deepEqual(perTank(treatment(key), 16), [12])
+  assert.deepEqual(perTank(treatment(key, 1), 16), [14.4])
+  assert.deepEqual(perTank(treatment('tomato/fungal-early-blight-late-blight'), 20), [20])
+})

@@ -26,6 +26,8 @@ import {
 } from '@/types/agro'
 import { feedNote, feedWarning, silkSource } from '@/lib/sericulture'
 import { useStore } from './Store'
+import { FieldGuide } from './FieldGuide'
+import fieldText from '@/locales/field.json'
 import { IssueCard } from './IssueCard'
 import { Photo } from './Photo'
 import { SearchBox } from './SearchBox'
@@ -151,7 +153,7 @@ function Silk() {
   )
 }
 function Solutions({ crop, issue }: { crop: Crop; issue: Issue }) {
-  const { t, c } = useStore()
+  const { c, lang } = useStore()
   const links = c.issue_products.filter((u) =>
     matches(u, { crop_id: crop.crop_id, issue_id: issue.id }),
   )
@@ -168,7 +170,7 @@ function Solutions({ crop, issue }: { crop: Crop; issue: Issue }) {
   ) : (
     <p className="notice">
       <Info size={18} />
-      {t.empty}
+      {fieldText[lang].stock}
     </p>
   )
 }
@@ -198,6 +200,7 @@ export function CropDetail({ id }: { id: string }) {
       {issues.map((issue) => (
         <section key={issue.id} className="groupSection">
           <IssueCard issue={issue} cropId={id} />
+          <FieldGuide crop={crop} issue={issue} />
           <Solutions crop={crop} issue={issue} />
         </section>
       ))}
@@ -295,7 +298,8 @@ export function Doctor() {
                 {t.back} · {issueName(issue, lang)}
               </button>
               <IssueCard issue={issue} cropId={cropId} />
-              <h2 className="mb-4">{local ? t.solutions : t.approved}</h2>
+              <FieldGuide crop={crop} issue={issue} />
+              <h2 className="mb-4">{local ? t.solutions : fieldText[lang].shop}</h2>
               {local && cropId !== 'mulberry' && <p className="warn mb-4">{t.review}</p>}
               <Solutions crop={crop} issue={issue} />
             </>

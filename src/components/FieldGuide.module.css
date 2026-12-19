@@ -1,0 +1,49 @@
+.guide {
+  display: grid;
+  gap: 14px;
+  margin: 0 0 24px;
+  min-width: 0;
+  grid-template-columns: minmax(0, 1fr);
+  overflow-wrap: anywhere;
+  line-height: 1.65;
+}
+.guide h3, .bar, .warning, .controls {
+  display: flex;
+  gap: 9px;
+}
+.bar, .controls { flex-wrap: wrap; justify-content: space-between; align-items: center; }
+.guide h3 { align-items: center; margin: 0; font-size: 17px; color: var(--green); }
+.guide svg { flex-shrink: 0; }
+.first, .warning, .rate { padding: 16px; border-radius: 15px; }
+.first { background: #eaf5eb; }
+.first p, .warning p + p { margin-top: 5px; }
+.warning { background: #fff7e5; color: #714710; font-size: 14px; }
+.warning svg { margin-top: 2px; }
+.caution { color: #92400e; font-weight: 650; }
+.rate { background: white; border: 1px solid #cdddce; box-shadow: var(--shadow); }
+.rate .bar strong { background: #e4f6e7; color: #126139; border-radius: 8px; padding: 4px 10px; font-size: 14px; }
+.rate .bar a { font-size: 13px; }
+.rate h4 { margin: 3px 0 6px; font-size: clamp(18px, 2vw, 22px); line-height: 1.35; font-weight: 750; }
+.target { margin-top: 14px; color: var(--green); font-weight: 650; }
+.numbers {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  margin-top: 16px;
+  gap: 8px;
+}
+.numbers div { border-radius: 10px; padding: 10px; background: #f4f7f5; }
+.numbers dt, .acre, .tank p { color: #486153; font-size: 13px; }
+.numbers dd { font-weight: 700; font-variant-numeric: tabular-nums; }
+.acre { margin-top: 10px; font-weight: 600; }
+.tank { margin-top: 14px; padding-top: 14px; border-top: 1px solid var(--line); }
+.controls { align-items: flex-end; margin-bottom: 8px; gap: 12px; }
+.controls label { display: grid; flex: 1 1 152px; gap: 5px; min-width: 0; }
+.controls input, .controls select { width: 100%; min-width: 0; font-size: 16px; }
+.output { flex: 2 1 225px; font-size: 14px; color: var(--green); background: #edf8ee; padding: 10px 14px; border-radius: 10px; }
+.output b { display: block; font-size: 19px; font-variant-numeric: tabular-nums; }
+@media (min-width: 740px) {
+  .rate, .first { padding: 22px; }
+  .numbers { grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); }
+  .numbers div { padding: 12px 16px; }
+  .guide { gap: 17px; }
+}

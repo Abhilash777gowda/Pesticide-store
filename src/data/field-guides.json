@@ -1,0 +1,2709 @@
+{
+  "paddy_rice/fungal-blast-sheath-blight": {
+    "cropName": "Paddy (Rice)",
+    "issueName": "Blast & Sheath Blight",
+    "type": "Fungal",
+    "signs": {
+      "en": "Blast leaves spindle-shaped spots with grey centres. Sheath blight starts as oval patches on the sheath near the waterline.",
+      "kn": "ಬೆಂಕಿ ರೋಗದಲ್ಲಿ ಬೂದು ಮಧ್ಯದ ಉದ್ದ ಚುಕ್ಕೆಗಳು ಕಾಣುತ್ತವೆ. ಕವಚ ಕೊಳೆ ನೀರಿನ ಮಟ್ಟದ ಬಳಿ ಅಂಡಾಕಾರದ ಕಲೆಗಳಿಂದ ಆರಂಭವಾಗುತ್ತದೆ.",
+      "hi": "ब्लास्ट में बीच से धूसर और दोनों सिरों से नुकीले धब्बे होते हैं। शीथ ब्लाइट में पानी के पास पत्ती के आवरण पर अंडाकार धब्बे बनते हैं।"
+    },
+    "action": {
+      "en": "Check the lower sheaths and panicle necks separately. Avoid extra nitrogen and overly dense planting.",
+      "kn": "ಕೆಳಗಿನ ಕವಚ ಮತ್ತು ತೆನೆಯ ಕುತ್ತಿಗೆ ನೋಡಿ. ಅಧಿಕ ಸಾರಜನಕ ಮತ್ತು ದಟ್ಟ ನಾಟಿ ತಪ್ಪಿಸಿ.",
+      "hi": "नीचे के आवरण और बाली की गर्दन जाँचें। ज्यादा नाइट्रोजन और घनी रोपाई से बचें।"
+    },
+    "guide": "https://agritech.tnau.ac.in/pdf/ifpri%20merfs/Final%20English%20Manual.pdf#page=45",
+    "rates": [
+      {
+        "target": null,
+        "formulation": "Azoxystrobin 16.7% + Tricyclazole 33.3% SC",
+        "method": "spray",
+        "amount": [
+          500
+        ],
+        "unit": "ml",
+        "water": [
+          500
+        ],
+        "phi": 24,
+        "reentry": 24,
+        "note": {
+          "en": "Check local and export restrictions on tricyclazole. Confirm tillering or flowering stage. Avoid maturity. Do not mix with insecticides or growth regulators.",
+          "kn": "ಟ್ರೈಸೈಕ್ಲಜೋಲ್ ಸ್ಥಳೀಯ ಮತ್ತು ರಫ್ತು ನಿರ್ಬಂಧ ನೋಡಿ. ತೆಂಡೆ ಅಥವಾ ಹೂ ಹಂತ ಖಚಿತಪಡಿಸಿ. ಪಕ್ವತೆಯಲ್ಲಿ ಬೇಡ. ಕೀಟನಾಶಕ ಅಥವಾ ಬೆಳವಣಿಗೆ ನಿಯಂತ್ರಕ ಬೆರೆಸಬೇಡಿ.",
+          "hi": "ट्राइसाइक्लाजोल की स्थानीय और निर्यात पाबंदियाँ जाँचें। कल्ले या फूल की अवस्था जाँचें। पकने पर न दें। कीटनाशी या वृद्धि नियंत्रक न मिलाएँ।"
+        },
+        "source": "https://ppqs.gov.in/sites/default/files/azoxystrobin_16.7_tricyclazole_33.3_sc93fcrystal_crop_protection_ltd_1-merged.pdf",
+        "reference": "PPQS"
+      }
+    ]
+  },
+  "paddy_rice/fungal-brown-leaf-spot": {
+    "cropName": "Paddy (Rice)",
+    "issueName": "Brown Leaf Spot",
+    "type": "Fungal",
+    "signs": {
+      "en": "Round or oval brown spots with a pale centre can appear on leaves and grain husks. Blast spots usually have sharper tips.",
+      "kn": "ಎಲೆ ಮತ್ತು ಭತ್ತದ ಹೊಟ್ಟಿನ ಮೇಲೆ ತಿಳಿ ಮಧ್ಯದ ದುಂಡು ಕಂದು ಚುಕ್ಕೆಗಳು ಕಾಣಬಹುದು.",
+      "hi": "पत्तियों और भूसी पर हल्के बीच वाले गोल या अंडाकार भूरे धब्बे दिखते हैं।"
+    },
+    "action": {
+      "en": "Inspect several hills and review soil fertility and water stress. Use healthy seed for the next crop.",
+      "kn": "ಹಲವು ಗುಂಪುಗಳನ್ನು ನೋಡಿ. ಮಣ್ಣಿನ ಪೋಷಕಾಂಶ ಹಾಗೂ ನೀರಿನ ಕೊರತೆ ಪರಿಶೀಲಿಸಿ. ಆರೋಗ್ಯಕರ ಬೀಜ ಬಳಸಿ.",
+      "hi": "कई पौधे देखें। पोषण और पानी की कमी जाँचें। अगली फसल के लिए स्वस्थ बीज लें।"
+    },
+    "guide": "https://www.knowledgebank.irri.org/training/fact-sheets/pest-management/diseases/item/brown-spot",
+    "rates": [
+      {
+        "target": null,
+        "formulation": "Azoxystrobin 16.7% + Tricyclazole 33.3% SC",
+        "method": "spray",
+        "amount": [
+          500
+        ],
+        "unit": "ml",
+        "water": [
+          500
+        ],
+        "phi": 24,
+        "reentry": 24,
+        "note": {
+          "en": "Check local and export restrictions on tricyclazole. Confirm tillering or flowering stage. Avoid maturity. Do not mix with insecticides or growth regulators.",
+          "kn": "ಟ್ರೈಸೈಕ್ಲಜೋಲ್ ಸ್ಥಳೀಯ ಮತ್ತು ರಫ್ತು ನಿರ್ಬಂಧ ನೋಡಿ. ತೆಂಡೆ ಅಥವಾ ಹೂ ಹಂತ ಖಚಿತಪಡಿಸಿ. ಪಕ್ವತೆಯಲ್ಲಿ ಬೇಡ. ಕೀಟನಾಶಕ ಅಥವಾ ಬೆಳವಣಿಗೆ ನಿಯಂತ್ರಕ ಬೆರೆಸಬೇಡಿ.",
+          "hi": "ट्राइसाइक्लाजोल की स्थानीय और निर्यात पाबंदियाँ जाँचें। कल्ले या फूल की अवस्था जाँचें। पकने पर न दें। कीटनाशी या वृद्धि नियंत्रक न मिलाएँ।"
+        },
+        "source": "https://ppqs.gov.in/sites/default/files/azoxystrobin_16.7_tricyclazole_33.3_sc93fcrystal_crop_protection_ltd_1-merged.pdf",
+        "reference": "PPQS"
+      }
+    ]
+  },
+  "paddy_rice/bacterial-bacterial-leaf-blight": {
+    "cropName": "Paddy (Rice)",
+    "issueName": "Bacterial Leaf Blight",
+    "type": "Bacterial",
+    "signs": {
+      "en": "Wet, wavy streaks start at leaf tips or edges, then turn yellow and straw-coloured. Young plants can wilt rapidly.",
+      "kn": "ಎಲೆಯ ತುದಿ ಅಥವಾ ಅಂಚಿನ ಒದ್ದೆಯಾದ ಅಲೆ ಆಕಾರದ ಗೆರೆಗಳು ಹಳದಿಯಾಗಿ ಒಣಗುತ್ತವೆ.",
+      "hi": "पत्ती की नोक या किनारे से पानी जैसी लहरदार धारियाँ शुरू होकर पीली और फिर सूखी हो जाती हैं।"
+    },
+    "action": {
+      "en": "Keep runoff from affected plots out of healthy fields. Avoid clipping seedling tips and excess nitrogen. Confirm bacterial blight before any treatment.",
+      "kn": "ರೋಗಿತ ಗದ್ದೆಯ ನೀರು ಇತರ ಗದ್ದೆಗೆ ಹರಿಯದಂತೆ ಮಾಡಿ. ಸಸಿ ತುದಿ ಕತ್ತರಿಸಬೇಡಿ. ಬ್ಯಾಕ್ಟೀರಿಯಾ ರೋಗ ಖಚಿತಪಡಿಸಿ.",
+      "hi": "रोगी खेत का पानी स्वस्थ खेत में न जाने दें। पौध की नोक न काटें। जीवाणु झुलसा की पुष्टि कराएँ।"
+    },
+    "guide": "https://www.knowledgebank.irri.org/ricebreedingcourse/Breeding_for_disease_resistance_Blight.htm",
+    "rates": [
+      {
+        "target": null,
+        "formulation": "Pseudomonas fluorescens 1.5% WP (BIL-331, MTCC 5866)",
+        "method": "seed",
+        "amount": [
+          5
+        ],
+        "unit": "g",
+        "water": [],
+        "phi": null,
+        "reentry": null,
+        "note": {
+          "en": "Preventive seed coating only, before sowing. Use the listed strain. Affected leaves cannot be cured with this dose.",
+          "kn": "ಬಿತ್ತನೆ ಮುನ್ನ ಈ ತಳಿಯ ಬೀಜ ಲೇಪನ ಮಾತ್ರ. ಎಲೆಗೆ ಈ ಪ್ರಮಾಣ ಬಳಸಬೇಡಿ.",
+          "hi": "बुवाई से पहले इसी स्ट्रेन का बीज लेप। पत्तियों के लिए यह मात्रा नहीं है।"
+        },
+        "source": "https://new.jau.in/storage/document/dynamic_document/residue_bio_pesticide_30092025_20251226_780.pdf",
+        "reference": "CIB&RC · 09/2025"
+      }
+    ]
+  },
+  "paddy_rice/insect-pest-brown-plant-hopper-bph-white-backed-plant-hopper-green-leaf-hopper": {
+    "cropName": "Paddy (Rice)",
+    "issueName": "Brown Plant Hopper (BPH), White Backed Plant Hopper & Green Leaf Hopper",
+    "type": "Insect/Pest",
+    "signs": {
+      "en": "Circular patches turn yellow and dry. Brown and white-backed hoppers cluster low on stems. Look higher up for green leafhoppers.",
+      "kn": "ದುಂಡು ಭಾಗಗಳಲ್ಲಿ ಬೆಳೆ ಹಳದಿಯಾಗಿ ಒಣಗುತ್ತದೆ. ಕಂದು ಮತ್ತು ಬಿಳಿಬೆನ್ನಿನ ಜಿಗಿಹುಳು ಬುಡದಲ್ಲಿರುತ್ತದೆ.",
+      "hi": "गोल हिस्सों में फसल पीली होकर सूखती है। भूरे और सफेद पीठ वाले फुदके तने के नीचे मिलते हैं।"
+    },
+    "action": {
+      "en": "Part the hills and count live hoppers and spiders. Avoid excess nitrogen. Ask the extension officer whether numbers justify treatment.",
+      "kn": "ಗಿಡ ಬಿಡಿಸಿ ಜಿಗಿಹುಳು ಮತ್ತು ಜೇಡ ಎಣಿಸಿ. ಅಧಿಕ ಸಾರಜನಕ ತಪ್ಪಿಸಿ. ಕ್ರಮದ ಮಿತಿ ವಿಚಾರಿಸಿ.",
+      "hi": "गुच्छे खोलकर जीवित फुदके और मकड़ियाँ गिनें। अधिक नाइट्रोजन न दें। स्थानीय कार्रवाई सीमा पूछें।"
+    },
+    "guide": "https://agritech.tnau.ac.in/pdf/ifpri%20merfs/Final%20English%20Manual.pdf#page=46",
+    "rates": [
+      {
+        "target": null,
+        "formulation": "Buprofezin 25% SC",
+        "method": "spray",
+        "amount": [
+          800
+        ],
+        "unit": "ml",
+        "water": [
+          400,
+          500
+        ],
+        "phi": 20,
+        "reentry": 24,
+        "note": {
+          "en": "40–80 days after sowing or transplanting. Only if the pest threshold is reached.",
+          "kn": "ಬಿತ್ತನೆ ಅಥವಾ ನಾಟಿ ಬಳಿಕ 40–80 ದಿನ. ಹಾನಿಯ ಮಿತಿ ತಲುಪಿದರೆ ಮಾತ್ರ.",
+          "hi": "बुवाई या रोपाई के 40–80 दिन बाद, क्षति सीमा पहुँचने पर ही।"
+        },
+        "source": "https://ppqs.gov.in/sites/default/files/buprofezin_25_sc93frallis_india_limited_1.pdf",
+        "reference": "PPQS"
+      }
+    ]
+  },
+  "paddy_rice/insect-pest-yellow-stem-borer-leaf-folder-gall-midge": {
+    "cropName": "Paddy (Rice)",
+    "issueName": "Yellow Stem Borer, Leaf Folder & Gall Midge",
+    "type": "Insect/Pest",
+    "signs": {
+      "en": "Borers leave dead central shoots or white empty heads. Folded, scraped leaves indicate leaf folder. A silvery tube suggests gall midge.",
+      "kn": "ಕೊರಕದಿಂದ ಮಧ್ಯದ ಸುಳಿ ಒಣಗುತ್ತದೆ ಅಥವಾ ಬಿಳಿ ತೆನೆ ಬರುತ್ತದೆ. ಮಡಚಿದ ಎಲೆಯಲ್ಲಿ ಕೆರೆತ ಇದ್ದರೆ ಎಲೆ ಮಡಚುವ ಹುಳು. ಬೆಳ್ಳಿ ಕೊಳವೆ ಗಾಲ್ ಮಿಡ್ಜ್ ಲಕ್ಷಣ.",
+      "hi": "सूखी बीच की कोंपल या सफेद खाली बाली तना छेदक का संकेत है। मुड़ी खुरची पत्ती पत्ती लपेटक और चाँदी जैसी नली गॉल मिज का संकेत है।"
+    },
+    "action": {
+      "en": "Open fresh folds and inspect damaged tillers. Identify the pest before choosing a product. Previously damaged tillers will not recover.",
+      "kn": "ಹೊಸ ಮಡಿಕೆ ಮತ್ತು ಬಾಧಿತ ತೆಂಡೆ ತೆರೆದು ಕೀಟ ಗುರುತಿಸಿ.",
+      "hi": "ताजा मुड़ी पत्तियाँ और प्रभावित कल्ले खोलकर कीट पहचानें।"
+    },
+    "guide": "https://agritech.tnau.ac.in/pdf/ifpri%20merfs/Final%20English%20Manual.pdf#page=46",
+    "rates": [
+      {
+        "target": {
+          "en": "Yellow stem borer and leaf folder only",
+          "kn": "ಹಳದಿ ಕಾಂಡ ಕೊರಕ ಮತ್ತು ಎಲೆ ಮಡಚುವ ಹುಳ ಮಾತ್ರ",
+          "hi": "केवल पीला तना छेदक और पत्ती लपेटक"
+        },
+        "formulation": "Chlorantraniliprole 18.5% SC",
+        "method": "spray",
+        "amount": [
+          150
+        ],
+        "unit": "ml",
+        "water": [
+          500
+        ],
+        "phi": 47,
+        "reentry": 24,
+        "note": {
+          "en": "Only at a confirmed local pest threshold. Check crop stage and spray limits on the pack.",
+          "kn": "ಸ್ಥಳೀಯ ಕೀಟ ಹಾನಿ ಮಿತಿ ತಲುಪಿದರೆ ಮಾತ್ರ. ಹಂತ ಮತ್ತು ಸಿಂಪಡಣೆ ಮಿತಿ ಲೇಬಲ್‌ನಲ್ಲಿ ನೋಡಿ.",
+          "hi": "स्थानीय क्षति सीमा पर ही। फसल की अवस्था और छिड़काव सीमा लेबल पर जाँचें।"
+        },
+        "source": "https://ppqs.gov.in/sites/default/files/chlorantraniliprole_18.5_sc93ffmc_india_private_limited_1.pdf",
+        "reference": "PPQS"
+      }
+    ]
+  },
+  "paddy_rice/weed-grassy-broadleaf-weeds-transplanted-rice": {
+    "cropName": "Paddy (Rice)",
+    "issueName": "Grassy & Broadleaf Weeds (Transplanted Rice)",
+    "type": "Weed",
+    "signs": {
+      "en": "Look for narrow grass blades, triangular sedge stems or broad leaves growing between transplanted hills.",
+      "kn": "ನಾಟಿ ಸಾಲುಗಳ ನಡುವೆ ಹುಲ್ಲು, ತ್ರಿಕೋನ ಕಾಂಡದ ಜೊಂಡು ಅಥವಾ ಅಗಲ ಎಲೆಯ ಕಳೆ ಗುರುತಿಸಿ.",
+      "hi": "रोपी कतारों में घास, तिकोने तने वाले मोथा और चौड़ी पत्ती के खरपतवार अलग करें।"
+    },
+    "action": {
+      "en": "Identify the species and count weed leaves. Hand weed escapes before seed set. Direct-seeded rice requires a separate label.",
+      "kn": "ಕಳೆಯ ಜಾತಿ ಮತ್ತು ಎಲೆ ಹಂತ ನೋಡಿ. ಬೀಜ ಕಟ್ಟುವ ಮುನ್ನ ಉಳಿದ ಕಳೆ ತೆಗೆಯಿರಿ. ನೇರ ಬಿತ್ತನೆಗೆ ಪ್ರತ್ಯೇಕ ಲೇಬಲ್ ಬೇಕು.",
+      "hi": "प्रजाति और पत्ती अवस्था जाँचें। बीज बनने से पहले बची घास निकालें। सीधी बुवाई के लिए अलग लेबल चाहिए।"
+    },
+    "guide": "https://www.agritech.tnau.ac.in/agriculture/agri_weedmgt_rice.html",
+    "rates": [
+      {
+        "target": {
+          "en": "Ischaemum rugosum, Cyperus difformis, Cyperus iria",
+          "kn": "Ischaemum rugosum, Cyperus difformis, Cyperus iria",
+          "hi": "Ischaemum rugosum, Cyperus difformis, Cyperus iria"
+        },
+        "formulation": "Bispyribac sodium 10% SC",
+        "method": "weed",
+        "amount": [
+          200,
+          250
+        ],
+        "unit": "ml",
+        "water": [
+          300
+        ],
+        "phi": 78,
+        "reentry": 24,
+        "note": {
+          "en": "Transplanted rice only. One application when weeds have 2–4 leaves.",
+          "kn": "ನಾಟಿ ಭತ್ತಕ್ಕೆ ಮಾತ್ರ. ಕಳೆ 2–4 ಎಲೆ ಹಂತದಲ್ಲಿ ಒಮ್ಮೆ.",
+          "hi": "केवल रोपे धान में। खरपतवार की 2–4 पत्ती अवस्था में एक बार।"
+        },
+        "source": "https://ppqs.gov.in/sites/default/files/bispyribac_sodium_10_sc93fadama_india_pvt._ltd._1.pdf",
+        "reference": "PPQS"
+      }
+    ]
+  },
+  "wheat/fungal-loose-smut": {
+    "cropName": "Wheat",
+    "issueName": "Loose Smut",
+    "type": "Fungal",
+    "signs": {
+      "en": "The ear emerges as a loose black powder. The powder blows away and leaves a bare central stalk.",
+      "kn": "ತೆನೆ ಕಪ್ಪು ಪುಡಿಯಾಗಿ ಹೊರಬರುತ್ತದೆ. ಪುಡಿ ಹಾರಿದ ಮೇಲೆ ಕಡ್ಡಿ ಮಾತ್ರ ಉಳಿಯುತ್ತದೆ.",
+      "hi": "बाली में दानों की जगह काला चूर्ण आता है। चूर्ण उड़ने पर बीच की डंडी बचती है।"
+    },
+    "action": {
+      "en": "A spray cannot restore the ear. Avoid saving seed from affected plots. Choose certified seed and plan treatment before sowing.",
+      "kn": "ಸಿಂಪಡಣೆಯಿಂದ ತೆನೆ ಸರಿಯಾಗದು. ರೋಗಿತ ಜಮೀನಿನ ಬೀಜ ಉಳಿಸಬೇಡಿ. ಪ್ರಮಾಣಿತ ಬೀಜಕ್ಕೆ ಬಿತ್ತನೆ ಮುನ್ನ ಉಪಚಾರ ಮಾಡಿ.",
+      "hi": "छिड़काव से बाली ठीक नहीं होगी। रोगी खेत का बीज न रखें। प्रमाणित बीज का बुवाई से पहले उपचार करें।"
+    },
+    "guide": "https://www.agritech.tnau.ac.in/crop_protection/wheat/crop_prot_crop%20diseases_cereals_wheat_4.html",
+    "rates": [
+      {
+        "target": null,
+        "formulation": "Carboxin 75% WP",
+        "method": "seed",
+        "amount": [
+          2,
+          2.5
+        ],
+        "unit": "g",
+        "water": [],
+        "phi": null,
+        "reentry": null,
+        "note": {
+          "en": "Once before sowing. Keep treated seed out of food and feed.",
+          "kn": "ಬಿತ್ತನೆ ಮುನ್ನ ಒಮ್ಮೆ. ಉಪಚರಿಸಿದ ಬೀಜ ಆಹಾರ ಅಥವಾ ಮೇವಿಗೆ ಬಳಸಬೇಡಿ.",
+          "hi": "बुवाई से पहले एक बार। उपचारित बीज भोजन या चारे में न दें।"
+        },
+        "source": "https://eudyan.hp.gov.in/cms/media/gbzlmgt0/fungicides-registered-under-insecticide-registration-act-1968-upto-31-03-2025.pdf",
+        "reference": "CIB&RC · 03/2025"
+      }
+    ]
+  },
+  "wheat/weed-phalaris-minor-broadleaf-weeds": {
+    "cropName": "Wheat",
+    "issueName": "Phalaris minor & Broadleaf Weeds",
+    "type": "Weed",
+    "signs": {
+      "en": "Little canary grass resembles wheat while young. It lacks the clasping ear-like structures at the leaf collar. Broadleaf weeds look different.",
+      "kn": "ಚಿಕ್ಕ ಫ್ಯಾಲರಿಸ್ ಗೋಧಿಯಂತೆ ಕಾಣುತ್ತದೆ. ಎಲೆಯ ಬುಡದಲ್ಲಿ ಕಾಂಡ ತಬ್ಬುವ ಕಿವಿಯಂತಹ ಭಾಗಗಳಿಲ್ಲ.",
+      "hi": "छोटी गुल्ली डंडा घास गेहूँ जैसी दिखती है। पत्ती के आधार पर तने को पकड़ने वाले कान जैसे भाग नहीं होते।"
+    },
+    "action": {
+      "en": "Check leaf collars and days since sowing. Remove surviving patches before seed formation and seek advice if the same herbicide has failed before.",
+      "kn": "ಎಲೆ ಬುಡ ಹಾಗೂ ಬಿತ್ತನೆ ದಿನ ನೋಡಿ. ಬೀಜ ಕಟ್ಟುವ ಮುನ್ನ ಕಳೆ ತೆಗೆಯಿರಿ. ಹಿಂದಿನ ಔಷಧ ವಿಫಲವಾದರೆ ಸಲಹೆ ಪಡೆಯಿರಿ.",
+      "hi": "पत्ती का जोड़ और बुवाई के दिन जाँचें। बीज बनने से पहले बची घास हटाएँ। पहले दवा विफल हुई हो तो सलाह लें।"
+    },
+    "guide": "https://agritech.tnau.ac.in/agriculture/agri_weedmgt_wheat.html",
+    "rates": [
+      {
+        "target": {
+          "en": "Phalaris minor, Chenopodium album, Melilotus alba",
+          "kn": "Phalaris minor, Chenopodium album, Melilotus alba",
+          "hi": "Phalaris minor, Chenopodium album, Melilotus alba"
+        },
+        "formulation": "Sulfosulfuron 75% WG",
+        "method": "weed",
+        "amount": [
+          33.3
+        ],
+        "unit": "g",
+        "water": [
+          200,
+          250
+        ],
+        "phi": 110,
+        "reentry": 24,
+        "note": {
+          "en": "Once at 30–35 days after sowing. Follow the exact pack directions for the supplied surfactant.",
+          "kn": "ಬಿತ್ತನೆಯ 30–35 ದಿನಕ್ಕೆ ಒಮ್ಮೆ. ಪ್ಯಾಕ್‌ನ ಸಹಾಯಕ ದ್ರವವನ್ನು ಲೇಬಲ್ ಪ್ರಕಾರವೇ ಬಳಸಿ.",
+          "hi": "बुवाई के 30–35 दिन बाद एक बार। साथ मिला सर्फेक्टेंट पैक के अनुसार ही दें।"
+        },
+        "source": "https://ppqs.gov.in/sites/default/files/sulfosulfuron_75_wg93fupl_limited_1.pdf",
+        "reference": "PPQS"
+      }
+    ]
+  },
+  "wheat/fungal-soil-borne-diseases-root-rot-wilt": {
+    "cropName": "Wheat",
+    "issueName": "Soil-borne Diseases (Root Rot / Wilt)",
+    "type": "Fungal",
+    "signs": {
+      "en": "Patches of weak seedlings have shortened brown roots or dark lesions at the stem base. Waterlogging can look similar.",
+      "kn": "ದುರ್ಬಲ ಸಸಿಗಳ ಬೇರು ಕಂದು ಅಥವಾ ಚಿಕ್ಕದಾಗಿ ಬುಡದಲ್ಲಿ ಕಪ್ಪು ಕಲೆ ಕಾಣುತ್ತದೆ.",
+      "hi": "कमजोर पौधों की जड़ें छोटी और भूरी होती हैं या तने के आधार पर गहरे धब्बे मिलते हैं।"
+    },
+    "action": {
+      "en": "Dig up plants with soil attached for diagnosis. Improve drainage. A seed dressing protects the next sowing and cannot cure a standing wilted crop.",
+      "kn": "ಮಣ್ಣಿನೊಂದಿಗೆ ಸಸಿ ತೆಗೆದು ಪರೀಕ್ಷಿಸಿ. ನೀರು ಬಸಿಯುವಂತೆ ಮಾಡಿ. ಬೀಜೋಪಚಾರ ಮುಂದಿನ ಬಿತ್ತನೆಗೆ ಮಾತ್ರ.",
+      "hi": "पौधा मिट्टी सहित निकालकर जाँच कराएँ। जल निकास ठीक करें। बीज उपचार केवल अगली बुवाई के लिए है।"
+    },
+    "guide": "https://cropprotectionnetwork.org/encyclopedia/rhizoctonia-root-rot-of-wheat",
+    "rates": [
+      {
+        "target": {
+          "en": "Early soil-borne seedling disease only",
+          "kn": "ಆರಂಭಿಕ ಮಣ್ಣಿನಿಂದ ಬರುವ ಸಸಿ ರೋಗ ಮಾತ್ರ",
+          "hi": "केवल शुरुआती मृदाजनित पौध रोग"
+        },
+        "formulation": "Carboxin 37.5% + Thiram 37.5% WS",
+        "method": "seed10",
+        "amount": [
+          30
+        ],
+        "unit": "g",
+        "water": [
+          100
+        ],
+        "phi": null,
+        "reentry": null,
+        "note": {
+          "en": "Once before sowing. Keep treated seed out of food and feed.",
+          "kn": "ಬಿತ್ತನೆ ಮುನ್ನ ಒಮ್ಮೆ. ಉಪಚರಿಸಿದ ಬೀಜ ಆಹಾರ ಅಥವಾ ಮೇವಿಗೆ ಬಳಸಬೇಡಿ.",
+          "hi": "बुवाई से पहले एक बार। उपचारित बीज भोजन या चारे में न दें।"
+        },
+        "source": "https://ppqs.gov.in/sites/default/files/carboxin_37.5_thiram_37.5_ws93farysta_lifescience_india_limited_1.pdf",
+        "reference": "PPQS"
+      }
+    ]
+  },
+  "barley/fungal-loose-smut": {
+    "cropName": "Barley",
+    "issueName": "Loose Smut",
+    "type": "Fungal",
+    "signs": {
+      "en": "Heads appear early with dark dusty spores replacing the kernels. Loose smut soon leaves a bare spike.",
+      "kn": "ಕಾಳಿನ ಬದಲು ಕಪ್ಪು ಪುಡಿ ಕಾಣುತ್ತದೆ. ಪುಡಿ ಹಾರಿ ಬೋಳು ತೆನೆ ಉಳಿಯುತ್ತದೆ.",
+      "hi": "बालियों में दाने की जगह काला चूर्ण होता है। उड़ने के बाद खाली डंडी बचती है।"
+    },
+    "action": {
+      "en": "Check whether the powder is loose or trapped under a membrane. Use disease-free barley seed. Treatment belongs before sowing.",
+      "kn": "ಪುಡಿ ಸಡಿಲವಾಗಿದೆಯೇ ಅಥವಾ ಪೊರೆಯೊಳಗಿದೆಯೇ ನೋಡಿ. ರೋಗರಹಿತ ಬಾರ್ಲಿ ಬೀಜಕ್ಕೆ ಬಿತ್ತನೆ ಮುನ್ನ ಚಿಕಿತ್ಸೆ ಮಾಡಿ.",
+      "hi": "देखें चूर्ण ढीला है या झिल्ली में बंद है। रोगमुक्त जौ के बीज का बुवाई से पहले उपचार करें।"
+    },
+    "guide": "https://agriculture.vic.gov.au/biosecurity/plant-diseases/grain-pulses-and-cereal-diseases/bunts-and-smuts-of-cereals",
+    "rates": [
+      {
+        "target": null,
+        "formulation": "Carboxin 75% WP",
+        "method": "seed",
+        "amount": [
+          2,
+          2.5
+        ],
+        "unit": "g",
+        "water": [],
+        "phi": null,
+        "reentry": null,
+        "note": {
+          "en": "Once before sowing. Keep treated seed out of food and feed.",
+          "kn": "ಬಿತ್ತನೆ ಮುನ್ನ ಒಮ್ಮೆ. ಉಪಚರಿಸಿದ ಬೀಜ ಆಹಾರ ಅಥವಾ ಮೇವಿಗೆ ಬಳಸಬೇಡಿ.",
+          "hi": "बुवाई से पहले एक बार। उपचारित बीज भोजन या चारे में न दें।"
+        },
+        "source": "https://eudyan.hp.gov.in/cms/media/gbzlmgt0/fungicides-registered-under-insecticide-registration-act-1968-upto-31-03-2025.pdf",
+        "reference": "CIB&RC · 03/2025"
+      }
+    ]
+  },
+  "maize/insect-pest-fall-armyworm-caterpillars": {
+    "cropName": "Maize (Corn)",
+    "issueName": "Fall Armyworm & Caterpillars",
+    "type": "Insect/Pest",
+    "signs": {
+      "en": "Fresh window-like scrapes, ragged holes and coarse droppings collect in the whorl. Older fall armyworm larvae often have an inverted Y on the head.",
+      "kn": "ಸುಳಿಯಲ್ಲಿ ತೆಳು ಕೆರೆತ, ಹರಿದ ರಂಧ್ರ ಮತ್ತು ಹಿಕ್ಕೆ ಕಾಣುತ್ತದೆ. ದೊಡ್ಡ ಹುಳದ ತಲೆಯಲ್ಲಿ ತಲೆಕೆಳಗಿನ Y ಗುರುತು ಇರಬಹುದು.",
+      "hi": "भुट्टे की फसल की गोभ में खुरचन, टेढ़े छेद और मोटी बीट मिलती है। बड़ी सूंडी के सिर पर उलटा Y दिख सकता है।"
+    },
+    "action": {
+      "en": "Inspect several whorls for live young larvae. Remove egg masses with gloves. Confirm the local action threshold and crop stage before spraying.",
+      "kn": "ಹಲವು ಸುಳಿಗಳಲ್ಲಿ ಜೀವಂತ ಮರಿಹುಳು ನೋಡಿ. ಕೈಗವಸು ಹಾಕಿ ಮೊಟ್ಟೆ ಗುಂಪು ತೆಗೆದು ಕ್ರಮದ ಮಿತಿ ವಿಚಾರಿಸಿ.",
+      "hi": "कई गोभ में छोटी जीवित सूंडी देखें। दस्ताने पहनकर अंडों के समूह हटाएँ और स्थानीय सीमा जाँचें।"
+    },
+    "guide": "https://agritech.tnau.ac.in/crop_protection/maize/crop_prot_maize_fall_armyworm.html",
+    "rates": [
+      {
+        "target": {
+          "en": "Fall armyworm · Spodoptera frugiperda",
+          "kn": "ಫಾಲ್ ಸೈನಿಕ ಹುಳು · Spodoptera frugiperda",
+          "hi": "फॉल आर्मीवर्म · Spodoptera frugiperda"
+        },
+        "formulation": "Chlorantraniliprole 18.5% SC",
+        "method": "spray",
+        "amount": [
+          200
+        ],
+        "unit": "ml",
+        "water": [
+          500
+        ],
+        "phi": 10,
+        "reentry": null,
+        "note": {
+          "en": "Only at a confirmed local pest threshold. Check crop stage and spray limits on the pack.",
+          "kn": "ಸ್ಥಳೀಯ ಕೀಟ ಹಾನಿ ಮಿತಿ ತಲುಪಿದರೆ ಮಾತ್ರ. ಹಂತ ಮತ್ತು ಸಿಂಪಡಣೆ ಮಿತಿ ಲೇಬಲ್‌ನಲ್ಲಿ ನೋಡಿ.",
+          "hi": "स्थानीय क्षति सीमा पर ही। फसल की अवस्था और छिड़काव सीमा लेबल पर जाँचें।"
+        },
+        "source": "https://www.jau.in/storage/document/dynamic_document/residue_insecticide_30092025_20251226_783.pdf",
+        "reference": "CIB&RC · 09/2025"
+      }
+    ]
+  },
+  "maize/insect-pest-stem-borer-shoot-fly-thrips": {
+    "cropName": "Maize (Corn)",
+    "issueName": "Stem Borer, Shoot Fly & Thrips",
+    "type": "Insect/Pest",
+    "signs": {
+      "en": "A row of holes across an unfolding leaf and tunnels inside the stalk suggest a borer. Shoot fly kills the central shoot. Thrips leave silvery streaks.",
+      "kn": "ತೆರೆಯುವ ಎಲೆಯಲ್ಲಿ ಸಾಲು ತೂತು ಮತ್ತು ಕಾಂಡದಲ್ಲಿ ಸುರಂಗ ಕೊರಕದ ಲಕ್ಷಣ. ನೊಣದಿಂದ ಸುಳಿ ಒಣಗುತ್ತದೆ. ಥ್ರಿಪ್ಸ್ ಬೆಳ್ಳಿ ಗೆರೆ ಬಿಡುತ್ತದೆ.",
+      "hi": "खुलती पत्ती में कतार से छेद और तने में सुरंग छेदक के संकेत हैं। मक्खी से गोभ सूखती है। थ्रिप्स से चाँदी जैसी धारियाँ बनती हैं।"
+    },
+    "action": {
+      "en": "Inspect the whorl, stem base and leaf undersides separately. Dead shoots alone cannot identify the pest.",
+      "kn": "ಸುಳಿ, ಬುಡ ಮತ್ತು ಎಲೆಯ ಕೆಳಭಾಗ ಪ್ರತ್ಯೇಕವಾಗಿ ಪರಿಶೀಲಿಸಿ.",
+      "hi": "गोभ, तने का आधार और पत्ती के नीचे अलग-अलग जाँचें।"
+    },
+    "guide": "https://www.agritech.tnau.ac.in/crop_protection/maize/crop_prot_maize_2.html",
+    "rates": [
+      {
+        "target": {
+          "en": "Spotted and pink stem borers only · Chilo partellus, Sesamia inferens",
+          "kn": "ಚುಕ್ಕೆ ಮತ್ತು ಗುಲಾಬಿ ಕಾಂಡ ಕೊರಕ ಮಾತ್ರ · Chilo partellus, Sesamia inferens",
+          "hi": "केवल धब्बेदार और गुलाबी तना छेदक · Chilo partellus, Sesamia inferens"
+        },
+        "formulation": "Chlorantraniliprole 18.5% SC",
+        "method": "spray",
+        "amount": [
+          200
+        ],
+        "unit": "ml",
+        "water": [
+          500
+        ],
+        "phi": 10,
+        "reentry": 24,
+        "note": {
+          "en": "Only at a confirmed local pest threshold. Check crop stage and spray limits on the pack.",
+          "kn": "ಸ್ಥಳೀಯ ಕೀಟ ಹಾನಿ ಮಿತಿ ತಲುಪಿದರೆ ಮಾತ್ರ. ಹಂತ ಮತ್ತು ಸಿಂಪಡಣೆ ಮಿತಿ ಲೇಬಲ್‌ನಲ್ಲಿ ನೋಡಿ.",
+          "hi": "स्थानीय क्षति सीमा पर ही। फसल की अवस्था और छिड़काव सीमा लेबल पर जाँचें।"
+        },
+        "source": "https://ppqs.gov.in/sites/default/files/chlorantraniliprole_18.5_sc93ffmc_india_private_limited_1.pdf",
+        "reference": "PPQS"
+      }
+    ]
+  },
+  "maize/weed-weeds": {
+    "cropName": "Maize (Corn)",
+    "issueName": "Weeds",
+    "type": "Weed",
+    "signs": {
+      "en": "Grasses and broadleaf weeds crowd young maize rows and compete for light and moisture.",
+      "kn": "ಎಳೆಯ ಮೆಕ್ಕೆಜೋಳದ ಸಾಲಿನಲ್ಲಿ ಹುಲ್ಲು ಮತ್ತು ಅಗಲ ಎಲೆಯ ಕಳೆ ನೀರು ಹಾಗೂ ಬೆಳಕಿಗೆ ಸ್ಪರ್ಧಿಸುತ್ತವೆ.",
+      "hi": "नई मक्का की कतारों में घास और चौड़ी पत्ती वाले खरपतवार पानी और प्रकाश के लिए होड़ करते हैं।"
+    },
+    "action": {
+      "en": "Inspect the seedbed and check for an intercrop. Hoe between rows while weeds are small. Avoid herbicide carryover to sensitive crops.",
+      "kn": "ಮಿಶ್ರ ಬೆಳೆ ಇದೆಯೇ ನೋಡಿ. ಸಣ್ಣ ಕಳೆ ಇರುವಾಗ ಸಾಲಿನ ನಡುವೆ ಕುಂಟೆ ಹೊಡೆಯಿರಿ. ಮುಂದಿನ ಬೆಳೆಯ ಸುರಕ್ಷತೆ ಪರಿಶೀಲಿಸಿ.",
+      "hi": "अंतरफसल देखें। छोटी घास को कतारों के बीच गुड़ाई से हटाएँ। अगली फसल की सुरक्षा जाँचें।"
+    },
+    "guide": "https://www.agritech.tnau.ac.in/agriculture/agri_weedmgt_maize.html",
+    "rates": [
+      {
+        "target": {
+          "en": "Digitaria spp., Echinochloa spp., Eleusine spp., Amaranthus viridis",
+          "kn": "Digitaria spp., Echinochloa spp., Eleusine spp., Amaranthus viridis",
+          "hi": "Digitaria spp., Echinochloa spp., Eleusine spp., Amaranthus viridis"
+        },
+        "formulation": "Atrazine 50% WP",
+        "method": "weed",
+        "amount": [
+          1,
+          2
+        ],
+        "unit": "kg",
+        "water": [
+          500,
+          700
+        ],
+        "phi": null,
+        "reentry": 24,
+        "note": {
+          "en": "Sole maize only. Once within 3 days of sowing. Verify soil type and following crop restrictions.",
+          "kn": "ಮೆಕ್ಕೆಜೋಳ ಏಕ ಬೆಳೆಗೆ ಮಾತ್ರ. ಬಿತ್ತನೆಯ 3 ದಿನದೊಳಗೆ ಒಮ್ಮೆ. ಮಣ್ಣು ಮತ್ತು ಮುಂದಿನ ಬೆಳೆ ನಿರ್ಬಂಧ ನೋಡಿ.",
+          "hi": "केवल एकल मक्का में बुवाई के 3 दिन के भीतर एक बार। मिट्टी और अगली फसल की पाबंदी जाँचें।"
+        },
+        "source": "https://ppqs.gov.in/sites/default/files/atrazine_50_wp93frallis_india_limited_1-merged.pdf",
+        "reference": "PPQS"
+      }
+    ]
+  },
+  "red_gram/insect-pest-pod-borer": {
+    "cropName": "Red Gram (Tur / Arhar)",
+    "issueName": "Pod Borer",
+    "type": "Insect/Pest",
+    "signs": {
+      "en": "Helicoverpa caterpillars chew round pod holes and often feed with part of the body outside. Webbed flowers suggest another borer.",
+      "kn": "ಕಾಯಿಯಲ್ಲಿ ದುಂಡು ತೂತು ಮಾಡಿ ಹುಳು ಅರ್ಧ ದೇಹ ಹೊರಗಿಟ್ಟು ತಿನ್ನುತ್ತದೆ. ಹೂವಿನ ಜಾಲ ಬೇರೆ ಕೊರಕ ಸೂಚಿಸಬಹುದು.",
+      "hi": "हेलिकोवर्पा फली में गोल छेद कर आधा शरीर बाहर रखती है। जाले वाले फूल दूसरे छेदक का संकेत हो सकते हैं।"
+    },
+    "action": {
+      "en": "Check flowers and tender pods for live small larvae. Remove damaged pods and encourage insect-eating birds with perches.",
+      "kn": "ಹೂವು ಮತ್ತು ಎಳೆಕಾಯಿಯಲ್ಲಿ ಮರಿಹುಳು ನೋಡಿ. ಹಾಳಾದ ಕಾಯಿ ತೆಗೆದು ಹಕ್ಕಿ ಕೂರುವ ಕಡ್ಡಿ ಅಳವಡಿಸಿ.",
+      "hi": "फूल और नई फलियों में छोटी सूंडी देखें। खराब फलियाँ हटाएँ और पक्षियों के लिए खूंटियाँ लगाएँ।"
+    },
+    "guide": "https://www.agritech.tnau.ac.in/crop_protection/crop_prot_crop_insect_pul_red%20gram.html",
+    "rates": [
+      {
+        "target": {
+          "en": "Helicoverpa armigera",
+          "kn": "Helicoverpa armigera",
+          "hi": "Helicoverpa armigera"
+        },
+        "formulation": "Indoxacarb 14.5% SC",
+        "method": "spray",
+        "amount": [
+          333
+        ],
+        "unit": "ml",
+        "water": [
+          500,
+          1000
+        ],
+        "phi": 15,
+        "reentry": 48,
+        "note": {
+          "en": "Only at a confirmed local pest threshold. Check crop stage and spray limits on the pack.",
+          "kn": "ಸ್ಥಳೀಯ ಕೀಟ ಹಾನಿ ಮಿತಿ ತಲುಪಿದರೆ ಮಾತ್ರ. ಹಂತ ಮತ್ತು ಸಿಂಪಡಣೆ ಮಿತಿ ಲೇಬಲ್‌ನಲ್ಲಿ ನೋಡಿ.",
+          "hi": "स्थानीय क्षति सीमा पर ही। फसल की अवस्था और छिड़काव सीमा लेबल पर जाँचें।"
+        },
+        "source": "https://ppqs.gov.in/sites/default/files/indoxacarb_14.5_sc_1.pdf",
+        "reference": "PPQS"
+      }
+    ]
+  },
+  "red_gram/fungal-fusarium-wilt-root-rot-collar-rot": {
+    "cropName": "Red Gram (Tur / Arhar)",
+    "issueName": "Fusarium Wilt, Root Rot & Collar Rot",
+    "type": "Fungal",
+    "signs": {
+      "en": "Sudden drooping and brown streaks inside the lower stem suggest wilt. A softened collar or rotting roots suggests a different cause.",
+      "kn": "ಹಠಾತ್ ಬಾಡುವುದು ಮತ್ತು ಕಾಂಡದೊಳಗೆ ಕಂದು ಗೆರೆ ಸೊರಗಿನ ಲಕ್ಷಣ. ಮೃದುವಾದ ಬುಡ ಅಥವಾ ಕೊಳೆತ ಬೇರು ಬೇರೆ ಕಾರಣ ಸೂಚಿಸಬಹುದು.",
+      "hi": "अचानक मुरझाना और तने के भीतर भूरी धारियाँ उकठे का संकेत हैं। नरम गर्दन या सड़ी जड़ का कारण अलग हो सकता है।"
+    },
+    "action": {
+      "en": "Get roots and stem checked. Improve drainage, remove badly affected plants and use a resistant variety for the next sowing.",
+      "kn": "ಬೇರು ಮತ್ತು ಕಾಂಡ ಪರೀಕ್ಷಿಸಿ. ನೀರು ಬಸಿಯುವಂತೆ ಮಾಡಿ. ಬಾಧಿತ ಗಿಡ ತೆಗೆದು ಮುಂದಿನ ಬಾರಿ ನಿರೋಧಕ ತಳಿ ಬಳಸಿ.",
+      "hi": "जड़ और तना जँचवाएँ। जल निकास सुधारें। गंभीर रोगी पौधे हटाएँ। अगली बार प्रतिरोधी किस्म लें।"
+    },
+    "guide": "https://agritech.tnau.ac.in/crop_protection/red_gram_disease/red_gram_d4.html",
+    "rates": [
+      {
+        "target": {
+          "en": "Fusarium wilt and root rot only",
+          "kn": "ಫ್ಯೂಸೇರಿಯಂ ಸೊರಗು ಮತ್ತು ಬೇರು ಕೊಳೆ ಮಾತ್ರ",
+          "hi": "केवल फ्यूजेरियम उकठा और जड़ सड़न"
+        },
+        "formulation": "Carboxin 37.5% + Thiram 37.5% WS",
+        "method": "seed10",
+        "amount": [
+          40
+        ],
+        "unit": "g",
+        "water": [
+          100
+        ],
+        "phi": null,
+        "reentry": null,
+        "note": {
+          "en": "Once before sowing. Keep treated seed out of food and feed.",
+          "kn": "ಬಿತ್ತನೆ ಮುನ್ನ ಒಮ್ಮೆ. ಉಪಚರಿಸಿದ ಬೀಜ ಆಹಾರ ಅಥವಾ ಮೇವಿಗೆ ಬಳಸಬೇಡಿ.",
+          "hi": "बुवाई से पहले एक बार। उपचारित बीज भोजन या चारे में न दें।"
+        },
+        "source": "https://ppqs.gov.in/sites/default/files/carboxin_37.5_thiram_37.5_ws93farysta_lifescience_india_limited_1.pdf",
+        "reference": "PPQS"
+      }
+    ]
+  },
+  "bengal_gram_black_green_gram/fungal-wilt-damping-off-root-rot": {
+    "cropName": "Chickpea (Chana), Black Gram (Urad) & Green Gram (Moong)",
+    "issueName": "Wilt, Damping-off & Root Rot",
+    "type": "Fungal",
+    "signs": {
+      "en": "Seedlings pinched at soil level can topple over. Older wilted plants may show dry roots or brown tissue inside the stem.",
+      "kn": "ಮಣ್ಣಿನ ಬಳಿ ಸೊರಗಿದ ಎಳೆಯ ಸಸಿ ಬೀಳುತ್ತದೆ. ದೊಡ್ಡ ಗಿಡದ ಬೇರು ಒಣಗಿ ಕಾಂಡ ಒಳಗೆ ಕಂದಾಗಬಹುದು.",
+      "hi": "मिट्टी के पास दबे अंकुर गिर सकते हैं। बड़े पौधों में जड़ सूखी या तने के अंदर भूरापन दिख सकता है।"
+    },
+    "action": {
+      "en": "Identify chickpea, black gram or green gram first. Check roots and drainage. Seed treatments differ by pulse and pathogen.",
+      "kn": "ಕಡಲೆ, ಉದ್ದು ಅಥವಾ ಹೆಸರು ಎಂದು ಖಚಿತಪಡಿಸಿ. ಬೇರು ಮತ್ತು ನೀರಿನ ಬಸಿತ ನೋಡಿ. ಬೀಜೋಪಚಾರ ಬೆಳೆ ಹಾಗೂ ರೋಗಕ್ಕೆ ಬೇರೆ.",
+      "hi": "पहले चना, उड़द या मूंग की पहचान करें। जड़ और जल निकास देखें। हर दलहन और रोग का बीज उपचार अलग है।"
+    },
+    "guide": "https://agritech.tnau.ac.in/crop_protection/black_gram_disease/blackgram_d5.html",
+    "rates": [
+      {
+        "target": {
+          "en": "Chickpea only · Fusarium wilt or Rhizoctonia root rot",
+          "kn": "ಕಡಲೆ ಮಾತ್ರ · ಫ್ಯೂಸೇರಿಯಂ ಸೊರಗು ಅಥವಾ ರೈಜೊಕ್ಟೋನಿಯಾ ಬೇರು ಕೊಳೆ",
+          "hi": "केवल चना · फ्यूजेरियम उकठा या राइजोक्टोनिया जड़ सड़न"
+        },
+        "formulation": "Thiophanate methyl 450 g/L + Pyraclostrobin 50 g/L FS",
+        "method": "seed10",
+        "amount": [
+          40
+        ],
+        "unit": "ml",
+        "water": [],
+        "phi": null,
+        "reentry": null,
+        "note": {
+          "en": "Before sowing, use only enough water for uniform seed coverage.",
+          "kn": "ಬಿತ್ತನೆ ಮುನ್ನ ಸಮವಾಗಿ ಬೀಜ ಲೇಪಿಸಲು ಬೇಕಾದಷ್ಟು ನೀರು ಮಾತ್ರ.",
+          "hi": "बुवाई से पहले सिर्फ समान बीज लेप जितना पानी।"
+        },
+        "source": "https://ppqs.gov.in/sites/default/files/thiophanate_methyl_450gl_pyraclostrobin_50gl_fs_1-merged.pdf",
+        "reference": "PPQS"
+      }
+    ]
+  },
+  "bengal_gram_black_green_gram/insect-pest-caterpillars-sucking-pests-aphids-thrips-whiteflies": {
+    "cropName": "Chickpea (Chana), Black Gram (Urad) & Green Gram (Moong)",
+    "issueName": "Caterpillars & Sucking Pests (Aphids, Thrips, Whiteflies)",
+    "type": "Insect/Pest",
+    "signs": {
+      "en": "Chewed leaves, webbed flowers or bored pods point to caterpillars. Sticky, curled or silvered leaves suggest sap feeders.",
+      "kn": "ಎಲೆ ತೂತು, ಹೂವಿನ ಜಾಲ ಅಥವಾ ಕಾಯಿ ತೂತು ಹುಳದ ಲಕ್ಷಣ. ಜಿಗುಟಾದ ಅಥವಾ ಬೆಳ್ಳಿ ಬಣ್ಣದ ಎಲೆ ರಸ ಹೀರುವ ಕೀಟ ಸೂಚಿಸುತ್ತದೆ.",
+      "hi": "कटी पत्तियाँ, जाले वाले फूल या छिदी फली सूंडी के संकेत हैं। चिपचिपी या चाँदी जैसी पत्तियाँ रस चूसक की ओर इशारा करती हैं।"
+    },
+    "action": {
+      "en": "Check the pulse species, flowers and leaf undersides. Count live pests and natural enemies before acting. A borer treatment cannot be assumed to cover sap feeders.",
+      "kn": "ಬೆಳೆ, ಹೂವು ಮತ್ತು ಎಲೆಯ ಕೆಳಗೆ ಪರಿಶೀಲಿಸಿ. ಕೊರಕದ ಔಷಧ ರಸ ಹೀರುವ ಕೀಟಗಳಿಗೆ ಬಳಸಬೇಡಿ.",
+      "hi": "दलहन, फूल और पत्ती की निचली सतह जाँचें। फली छेदक की दवा रस चूसकों पर न लगाएँ।"
+    },
+    "guide": "https://agritech.tnau.ac.in/crop_protection/greenblack/crop_prot_crop_insect_pul_bla_and%20green_6.html",
+    "rates": [
+      {
+        "target": {
+          "en": "Black gram pod borers only · Maruca spp., Spodoptera litura",
+          "kn": "ಉದ್ದಿನ ಕಾಯಿ ಕೊರಕ ಮಾತ್ರ · Maruca spp., Spodoptera litura",
+          "hi": "केवल उड़द की फली छेदक · Maruca spp., Spodoptera litura"
+        },
+        "formulation": "Chlorantraniliprole 18.5% SC",
+        "method": "spray",
+        "amount": [
+          100
+        ],
+        "unit": "ml",
+        "water": [
+          500
+        ],
+        "phi": 20,
+        "reentry": 24,
+        "note": {
+          "en": "Only at a confirmed local pest threshold. Check crop stage and spray limits on the pack.",
+          "kn": "ಸ್ಥಳೀಯ ಕೀಟ ಹಾನಿ ಮಿತಿ ತಲುಪಿದರೆ ಮಾತ್ರ. ಹಂತ ಮತ್ತು ಸಿಂಪಡಣೆ ಮಿತಿ ಲೇಬಲ್‌ನಲ್ಲಿ ನೋಡಿ.",
+          "hi": "स्थानीय क्षति सीमा पर ही। फसल की अवस्था और छिड़काव सीमा लेबल पर जाँचें।"
+        },
+        "source": "https://ppqs.gov.in/sites/default/files/chlorantraniliprole_18.5_sc93ffmc_india_private_limited_1.pdf",
+        "reference": "PPQS"
+      },
+      {
+        "target": {
+          "en": "Chickpea pod borers only · Helicoverpa armigera, Spodoptera spp.",
+          "kn": "ಕಡಲೆ ಕಾಯಿ ಕೊರಕ ಮಾತ್ರ · Helicoverpa armigera, Spodoptera spp.",
+          "hi": "केवल चने की फली छेदक · Helicoverpa armigera, Spodoptera spp."
+        },
+        "formulation": "Chlorantraniliprole 18.5% SC",
+        "method": "spray",
+        "amount": [
+          125
+        ],
+        "unit": "ml",
+        "water": [
+          500
+        ],
+        "phi": 11,
+        "reentry": 24,
+        "note": {
+          "en": "Only at a confirmed local pest threshold. Check crop stage and spray limits on the pack.",
+          "kn": "ಸ್ಥಳೀಯ ಕೀಟ ಹಾನಿ ಮಿತಿ ತಲುಪಿದರೆ ಮಾತ್ರ. ಹಂತ ಮತ್ತು ಸಿಂಪಡಣೆ ಮಿತಿ ಲೇಬಲ್‌ನಲ್ಲಿ ನೋಡಿ.",
+          "hi": "स्थानीय क्षति सीमा पर ही। फसल की अवस्था और छिड़काव सीमा लेबल पर जाँचें।"
+        },
+        "source": "https://ppqs.gov.in/sites/default/files/chlorantraniliprole_18.5_sc93ffmc_india_private_limited_1.pdf",
+        "reference": "PPQS"
+      },
+      {
+        "target": {
+          "en": "Green gram pod borers only · H. armigera, S. litura, Maruca testulalis",
+          "kn": "ಹೆಸರು ಕಾಯಿ ಕೊರಕ ಮಾತ್ರ · H. armigera, S. litura, Maruca testulalis",
+          "hi": "केवल मूंग की फली छेदक · H. armigera, S. litura, Maruca testulalis"
+        },
+        "formulation": "Chlorantraniliprole 18.5% SC",
+        "method": "spray",
+        "amount": [
+          125
+        ],
+        "unit": "ml",
+        "water": [
+          400,
+          600
+        ],
+        "phi": 14,
+        "reentry": null,
+        "note": {
+          "en": "Only at a confirmed local pest threshold. Check crop stage and spray limits on the pack.",
+          "kn": "ಸ್ಥಳೀಯ ಕೀಟ ಹಾನಿ ಮಿತಿ ತಲುಪಿದರೆ ಮಾತ್ರ. ಹಂತ ಮತ್ತು ಸಿಂಪಡಣೆ ಮಿತಿ ಲೇಬಲ್‌ನಲ್ಲಿ ನೋಡಿ.",
+          "hi": "स्थानीय क्षति सीमा पर ही। फसल की अवस्था और छिड़काव सीमा लेबल पर जाँचें।"
+        },
+        "source": "https://www.jau.in/storage/document/dynamic_document/residue_insecticide_30092025_20251226_783.pdf",
+        "reference": "CIB&RC · 09/2025"
+      }
+    ]
+  },
+  "soybean/insect-pest-green-semi-looper-pod-borer-girdle-beetle": {
+    "cropName": "Soybean",
+    "issueName": "Green Semi-looper, Pod Borer & Girdle Beetle",
+    "type": "Insect/Pest",
+    "signs": {
+      "en": "Looping green larvae chew leaves. Two circular cuts around a drooping stem suggest girdle beetle. Pod holes require a separate check.",
+      "kn": "ಹಸಿರು ಹುಳು ಬಾಗುತ್ತಾ ಸಾಗಿ ಎಲೆ ತಿನ್ನುತ್ತದೆ. ಬಾಡಿದ ಕಾಂಡದ ಎರಡು ಉಂಗುರದ ಕಚ್ಚು ಗರ್ಡಲ್ ಜೀರುಂಡೆ ಸೂಚಿಸುತ್ತದೆ.",
+      "hi": "हरी सूंडी कमान बनाकर चलती और पत्तियाँ खाती है। झुकी टहनी पर दो गोल कट गर्डल बीटल के संकेत हैं।"
+    },
+    "action": {
+      "en": "Remove girdled portions below the cuts and inspect pods. Assess fresh defoliation and live larvae before treating.",
+      "kn": "ಕಚ್ಚಿದ ಭಾಗದ ಕೆಳಗೆ ಕೊಂಬೆ ಕತ್ತರಿಸಿ ತೆಗೆದು ಕಾಯಿ ತೂತು ಮತ್ತು ಜೀವಂತ ಹುಳು ಪರಿಶೀಲಿಸಿ.",
+      "hi": "कट के नीचे से प्रभावित टहनी हटाएँ। फलियाँ, ताजा पत्ती नुकसान और जीवित सूंडी देखें।"
+    },
+    "guide": "https://www.icar.gov.in/sites/default/files/2023-02/Weekly%20Advisory%20for%20Soybean%20Farmers%2029th%20August%20-%204th%20September%202022.pdf#page=1",
+    "rates": [
+      {
+        "target": null,
+        "formulation": "Emamectin benzoate 1.9% EC",
+        "method": "spray",
+        "amount": [
+          425
+        ],
+        "unit": "ml",
+        "water": [
+          500
+        ],
+        "phi": 20,
+        "reentry": null,
+        "note": {
+          "en": "Only at a confirmed local pest threshold. Check crop stage and spray limits on the pack.",
+          "kn": "ಸ್ಥಳೀಯ ಕೀಟ ಹಾನಿ ಮಿತಿ ತಲುಪಿದರೆ ಮಾತ್ರ. ಹಂತ ಮತ್ತು ಸಿಂಪಡಣೆ ಮಿತಿ ಲೇಬಲ್‌ನಲ್ಲಿ ನೋಡಿ.",
+          "hi": "स्थानीय क्षति सीमा पर ही। फसल की अवस्था और छिड़काव सीमा लेबल पर जाँचें।"
+        },
+        "source": "https://www.jau.in/storage/document/dynamic_document/residue_insecticide_30092025_20251226_783.pdf",
+        "reference": "CIB&RC · 09/2025"
+      }
+    ]
+  },
+  "soybean/insect-pest-spodoptera-litura-tobacco-caterpillar": {
+    "cropName": "Soybean",
+    "issueName": "Spodoptera litura (Tobacco Caterpillar)",
+    "type": "Insect/Pest",
+    "signs": {
+      "en": "Young tobacco caterpillars scrape leaves in groups, leaving a thin window. Older larvae chew irregular holes after dusk.",
+      "kn": "ಮರಿಹುಳು ಗುಂಪಾಗಿ ಎಲೆ ಕೆರೆದು ಪಾರದರ್ಶಕ ಭಾಗ ಉಳಿಸುತ್ತದೆ. ದೊಡ್ಡ ಹುಳು ಸಂಜೆ ಅನಿಯಮಿತ ತೂತು ಮಾಡುತ್ತದೆ.",
+      "hi": "छोटी तंबाकू सूंडियाँ झुंड में पत्ती खुरचती हैं। बड़ी सूंडियाँ शाम को अनियमित छेद बनाती हैं।"
+    },
+    "action": {
+      "en": "Look under leaves for hairy egg masses. Remove clustered larvae with gloves and assess damage across the plot.",
+      "kn": "ಎಲೆ ಕೆಳಗೆ ಕೂದಲಿನ ಮೊಟ್ಟೆ ಗುಂಪು ನೋಡಿ. ಕೈಗವಸು ಹಾಕಿ ಗುಂಪಿನ ಹುಳು ತೆಗೆದು ಹಾನಿ ಪರಿಶೀಲಿಸಿ.",
+      "hi": "पत्तियों के नीचे रोएँदार अंडे देखें। दस्ताने पहनकर सूंडी के झुंड हटाएँ और पूरे खेत की क्षति देखें।"
+    },
+    "guide": "https://www.icar.gov.in/sites/default/files/2023-02/Weekly%20Advisory%20for%20Soybean%20Farmers%2029th%20August%20-%204th%20September%202022.pdf#page=1",
+    "rates": [
+      {
+        "target": null,
+        "formulation": "Spinetoram 11.7% SC",
+        "method": "spray",
+        "amount": [
+          450
+        ],
+        "unit": "ml",
+        "water": [
+          500,
+          625
+        ],
+        "phi": 30,
+        "reentry": 24,
+        "note": {
+          "en": "Only at a confirmed local pest threshold. Check crop stage and spray limits on the pack.",
+          "kn": "ಸ್ಥಳೀಯ ಕೀಟ ಹಾನಿ ಮಿತಿ ತಲುಪಿದರೆ ಮಾತ್ರ. ಹಂತ ಮತ್ತು ಸಿಂಪಡಣೆ ಮಿತಿ ಲೇಬಲ್‌ನಲ್ಲಿ ನೋಡಿ.",
+          "hi": "स्थानीय क्षति सीमा पर ही। फसल की अवस्था और छिड़काव सीमा लेबल पर जाँचें।"
+        },
+        "source": "https://ppqs.gov.in/sites/default/files/spinetoram_11.7_1-merged.pdf",
+        "reference": "PPQS"
+      }
+    ]
+  },
+  "soybean/weed-weeds-echinochloa-cyperus-rotundus-parthenium": {
+    "cropName": "Soybean",
+    "issueName": "Weeds (Echinochloa, Cyperus rotundus, Parthenium)",
+    "type": "Weed",
+    "signs": {
+      "en": "Barnyard grasses have flat blades. Nutgrass has a triangular stem and underground tubers. Parthenium develops divided leaves.",
+      "kn": "ಊದಲು ಹುಲ್ಲಿಗೆ ಚಪ್ಪಟೆ ಎಲೆ, ತುಂಗೆಗೆ ತ್ರಿಕೋನ ಕಾಂಡ ಹಾಗೂ ಗೆಡ್ಡೆ, ಪಾರ್ಥೇನಿಯಂಗೆ ಸೀಳಿದ ಎಲೆ ಇರುತ್ತವೆ.",
+      "hi": "साँवा की पत्ती चपटी होती है। मोथा का तना तिकोना और नीचे गाँठें होती हैं। गाजर घास की पत्तियाँ कटी होती हैं।"
+    },
+    "action": {
+      "en": "Confirm the weed species and leaf stage. Use gloves for hand weeding. A grass claim alone does not cover sedges or Parthenium.",
+      "kn": "ಕಳೆಯ ಜಾತಿ ಹಾಗೂ ಎಲೆ ಹಂತ ಗುರುತಿಸಿ. ಕೈಗವಸು ಬಳಸಿ. ಹುಲ್ಲಿನ ಔಷಧವನ್ನು ಇತರ ಕಳೆಗಳಿಗೆ ಊಹಿಸಿ ಬಳಸಬೇಡಿ.",
+      "hi": "प्रजाति और पत्ती अवस्था जाँचें। दस्ताने पहनें। केवल घास के लिए दर्ज दवा को दूसरी प्रजातियों पर न लगाएँ।"
+    },
+    "guide": "https://www.agritech.tnau.ac.in/agriculture/agri_weedmgt_soybean.html",
+    "rates": [
+      {
+        "target": {
+          "en": "Echinochloa colonum",
+          "kn": "Echinochloa colonum",
+          "hi": "Echinochloa colonum"
+        },
+        "formulation": "Imazethapyr 10% SL",
+        "method": "weed",
+        "amount": [
+          1000
+        ],
+        "unit": "ml",
+        "water": [
+          500,
+          600
+        ],
+        "phi": 72,
+        "reentry": 24,
+        "note": {
+          "en": "Once at 7–14 days after sowing, weeds at 1–2 leaves. This label requires MSO adjuvant at 2 ml/L.",
+          "kn": "ಬಿತ್ತನೆ ಬಳಿಕ 7–14 ದಿನ, ಕಳೆ 1–2 ಎಲೆ ಹಂತದಲ್ಲಿ ಒಮ್ಮೆ. ಈ ಲೇಬಲ್‌ಗೆ MSO ಸಹಾಯಕ ದ್ರವ 2 ml/L ಅಗತ್ಯ.",
+          "hi": "बुवाई के 7–14 दिन बाद, खरपतवार की 1–2 पत्ती पर एक बार। इस लेबल पर MSO सहायक 2 ml/L जरूरी है।"
+        },
+        "source": "https://ppqs.gov.in/sites/default/files/imazethapyr_10_sl93fbasf_india_limited_1.pdf",
+        "reference": "PPQS"
+      }
+    ]
+  },
+  "groundnut/fungal-tikka-leaf-spot-rust": {
+    "cropName": "Groundnut (Peanut)",
+    "issueName": "Tikka Leaf Spot & Rust",
+    "type": "Fungal",
+    "signs": {
+      "en": "Tikka causes dark round leaf spots, sometimes with a yellow halo. Rust produces raised orange-brown pustules underneath leaves.",
+      "kn": "ಟಿಕ್ಕಾದಲ್ಲಿ ಕೆಲವೊಮ್ಮೆ ಹಳದಿ ಅಂಚಿನ ಕಪ್ಪು ಚುಕ್ಕೆ, ತುಕ್ಕಿನಲ್ಲಿ ಎಲೆ ಕೆಳಗೆ ಕಿತ್ತಳೆ ಕಂದು ಗುಳ್ಳೆ ಕಾಣುತ್ತದೆ.",
+      "hi": "टिक्का में गोल गहरे धब्बे और कभी पीला घेरा बनता है। रतुआ में पत्ती के नीचे नारंगी भूरे उभार बनते हैं।"
+    },
+    "action": {
+      "en": "Inspect lower leaves after wet weather. Remove infected debris after harvest and rotate with a non-host crop.",
+      "kn": "ಮಳೆ ಬಳಿಕ ಕೆಳ ಎಲೆ ನೋಡಿ. ಕೊಯ್ಲಿನ ನಂತರ ರೋಗಿತ ಅವಶೇಷ ತೆಗೆದು ಬೆಳೆ ಪರಿವರ್ತಿಸಿ.",
+      "hi": "बारिश के बाद निचली पत्तियाँ जाँचें। कटाई पर रोगी अवशेष हटाएँ और फसल बदलें।"
+    },
+    "guide": "https://agritech.tnau.ac.in/org_farm/orgfarm_prac_agri_groundnut_diseases.html",
+    "rates": [
+      {
+        "target": null,
+        "formulation": "Carbendazim 12% + Mancozeb 63% WP",
+        "method": "spray",
+        "amount": [
+          500
+        ],
+        "unit": "g",
+        "water": [
+          500
+        ],
+        "phi": 72,
+        "reentry": 24,
+        "note": {
+          "en": "Vegetative to reproductive stage as labelled. Check disease pressure before repeating, maximum 3 sprays.",
+          "kn": "ಲೇಬಲ್ ಪ್ರಕಾರ ಬೆಳವಣಿಗೆಯಿಂದ ಸಂತಾನೋತ್ಪತ್ತಿ ಹಂತದವರೆಗೆ. ಮರುಬಳಕೆ ಮುನ್ನ ರೋಗದ ತೀವ್ರತೆ ನೋಡಿ. ಗರಿಷ್ಠ 3 ಸಿಂಪಡಣೆ.",
+          "hi": "लेबल के अनुसार बढ़वार से प्रजनन अवस्था तक। दोहराने से पहले रोग दबाव देखें। अधिकतम 3 छिड़काव।"
+        },
+        "source": "https://ppqs.gov.in/sites/default/files/carbendazim_12_mancozeb_63_wp93fupl_limited_1.pdf",
+        "reference": "PPQS"
+      }
+    ]
+  },
+  "groundnut/insect-pest-white-grubs-termites": {
+    "cropName": "Groundnut (Peanut)",
+    "issueName": "White Grubs & Termites",
+    "type": "Insect/Pest",
+    "signs": {
+      "en": "Wilting patches can hide C-shaped cream grubs feeding on roots. Termites leave soil galleries and scar pods.",
+      "kn": "ಬಾಡಿದ ಗಿಡದ ಬೇರಿನಲ್ಲಿ C ಆಕಾರದ ಬಿಳಿ ಹುಳು ಇರಬಹುದು. ಗೆದ್ದಲು ಮಣ್ಣಿನ ದಾರಿ ಮತ್ತು ಕಾಯಿಯಲ್ಲಿ ಗಾಯ ಮಾಡುತ್ತದೆ.",
+      "hi": "मुरझाए पौधों की जड़ों पर C आकार की सफेद गिडार दिख सकती है। दीमक मिट्टी की सुरंग और फलियों पर खरोंच बनाती है।"
+    },
+    "action": {
+      "en": "Dig around wilting plants and inspect roots and pods. Plan soil control at planting only where infestation is confirmed.",
+      "kn": "ಗಿಡದ ಸುತ್ತ ಅಗೆದು ಬೇರು ಮತ್ತು ಕಾಯಿ ನೋಡಿ. ಕೀಟ ಖಚಿತವಾದರೆ ಬಿತ್ತನೆ ವೇಳೆ ಮಣ್ಣಿನ ಕ್ರಮ ಯೋಜಿಸಿ.",
+      "hi": "पास में खोदकर जड़ और फली देखें। पुष्टि होने पर बुवाई के समय मिट्टी का उपचार तय करें।"
+    },
+    "guide": "https://www.agritech.tnau.ac.in/crop_protection/groundnut/crop_prot_crop_insect_oil_ground%20nut_12.html",
+    "rates": [
+      {
+        "target": null,
+        "formulation": "Thiamethoxam 0.9% + Fipronil 0.2% GR",
+        "method": "granule",
+        "amount": [
+          12,
+          15
+        ],
+        "unit": "kg",
+        "water": [],
+        "phi": 106,
+        "reentry": 48,
+        "note": {
+          "en": "Single soil application at sowing. Follow the label for the carrier. Never put granules in a sprayer.",
+          "kn": "ಬಿತ್ತನೆ ವೇಳೆ ಮಣ್ಣಿಗೆ ಒಮ್ಮೆ. ಲೇಬಲ್ ಪ್ರಕಾರ ಬಳಸಿ. ಕಣಗಳನ್ನು ಪಂಪಿಗೆ ಹಾಕಬೇಡಿ.",
+          "hi": "बुवाई पर एक बार मिट्टी में। वाहक के लिए लेबल देखें। दाने स्प्रे पंप में न डालें।"
+        },
+        "source": "https://ppqs.gov.in/sites/default/files/thiamethoxam_0.9_fipronil_0.2_gr93fcrystal_crop_protection_ltd_1.pdf",
+        "reference": "PPQS"
+      }
+    ]
+  },
+  "groundnut/insect-pest-spodoptera-litura": {
+    "cropName": "Groundnut (Peanut)",
+    "issueName": "Spodoptera litura",
+    "type": "Insect/Pest",
+    "signs": {
+      "en": "Pale scraped leaflets occur in patches. Larger dark-marked caterpillars hide near the soil by day and eat foliage at night.",
+      "kn": "ಎಲೆ ಕೆರೆದ ಬಿಳಿ ಭಾಗಗಳು ಗುಂಪಾಗಿ ಕಾಣುತ್ತವೆ. ದೊಡ್ಡ ಹುಳು ಹಗಲು ಮಣ್ಣಿನ ಬಳಿ ಅಡಗಿ ರಾತ್ರಿ ತಿನ್ನುತ್ತದೆ.",
+      "hi": "पत्तियों पर सफेद खुरचे हिस्से झुंड में दिखते हैं। बड़ी सूंडी दिन में मिट्टी के पास छिपकर रात में खाती है।"
+    },
+    "action": {
+      "en": "Inspect at dusk. Collect egg masses and webs of damaged leaves containing young larvae with gloves. Check the local threshold.",
+      "kn": "ಸಂಜೆ ಪರಿಶೀಲಿಸಿ. ಕೈಗವಸು ಹಾಕಿ ಮೊಟ್ಟೆ ಮತ್ತು ಮರಿಹುಳು ಇರುವ ಎಲೆ ತೆಗೆದು ಹಾನಿಯ ಮಿತಿ ವಿಚಾರಿಸಿ.",
+      "hi": "शाम को जाँचें। दस्ताने से अंडे और छोटी सूंडी वाली पत्तियाँ हटाएँ। स्थानीय सीमा पूछें।"
+    },
+    "guide": "https://agritech.tnau.ac.in/govt_schemes_services/aas/groundnut_ex1.html",
+    "rates": [
+      {
+        "target": null,
+        "formulation": "Chlorantraniliprole 18.5% SC",
+        "method": "spray",
+        "amount": [
+          150
+        ],
+        "unit": "ml",
+        "water": [
+          500
+        ],
+        "phi": 28,
+        "reentry": 24,
+        "note": {
+          "en": "Only at a confirmed local pest threshold. Check crop stage and spray limits on the pack.",
+          "kn": "ಸ್ಥಳೀಯ ಕೀಟ ಹಾನಿ ಮಿತಿ ತಲುಪಿದರೆ ಮಾತ್ರ. ಹಂತ ಮತ್ತು ಸಿಂಪಡಣೆ ಮಿತಿ ಲೇಬಲ್‌ನಲ್ಲಿ ನೋಡಿ.",
+          "hi": "स्थानीय क्षति सीमा पर ही। फसल की अवस्था और छिड़काव सीमा लेबल पर जाँचें।"
+        },
+        "source": "https://ppqs.gov.in/sites/default/files/chlorantraniliprole_18.5_sc93ffmc_india_private_limited_1.pdf",
+        "reference": "PPQS"
+      }
+    ]
+  },
+  "groundnut/fungal-collar-rot-sclerotium-rolfsii": {
+    "cropName": "Groundnut (Peanut)",
+    "issueName": "Collar Rot & Sclerotium rolfsii",
+    "type": "Fungal",
+    "signs": {
+      "en": "Black powder around a rotting seedling collar suggests collar rot. White threads and mustard-like beads at the base suggest stem rot.",
+      "kn": "ಸಸಿ ಬುಡದ ಕಪ್ಪು ಪುಡಿ ಕಾಲರ್ ಕೊಳೆ ಸೂಚಿಸುತ್ತದೆ. ಬಿಳಿ ಎಳೆ ಮತ್ತು ಸಾಸಿವೆ ತರದ ಕಣ ಕಾಂಡ ಕೊಳೆ ಸೂಚಿಸುತ್ತದೆ.",
+      "hi": "अंकुर की गर्दन पर काला चूर्ण कॉलर सड़न और आधार पर सफेद धागे व सरसों जैसे दाने तना सड़न बताते हैं।"
+    },
+    "action": {
+      "en": "Inspect the stem at soil level and improve drainage. Use clean seed and avoid piling soil or infected debris against stems.",
+      "kn": "ಬುಡ ಪರಿಶೀಲಿಸಿ ನೀರು ಬಸಿಯಲು ಬಿಡಿ. ಸ್ವಚ್ಛ ಬೀಜ ಬಳಸಿ. ಕಾಂಡಕ್ಕೆ ಮಣ್ಣು ಅಥವಾ ರೋಗಿತ ಕಸ ಗುಡ್ಡೆ ಹಾಕಬೇಡಿ.",
+      "hi": "जमीन के पास तना और जल निकास देखें। स्वस्थ बीज लें। तने पर मिट्टी या रोगी कचरा न चढ़ाएँ।"
+    },
+    "guide": "https://agritech.tnau.ac.in/ta/crop_protection/crop_pdf/Groundnut.pdf#page=6",
+    "rates": [
+      {
+        "target": {
+          "en": "Collar and stem rot",
+          "kn": "ಬುಡ ಮತ್ತು ಕಾಂಡ ಕೊಳೆ",
+          "hi": "गर्दन और तना सड़न"
+        },
+        "formulation": "Carboxin 37.5% + Thiram 37.5% WS",
+        "method": "seed10",
+        "amount": [
+          25
+        ],
+        "unit": "g",
+        "water": [
+          100
+        ],
+        "phi": null,
+        "reentry": null,
+        "note": {
+          "en": "Once before sowing. Keep treated seed out of food and feed.",
+          "kn": "ಬಿತ್ತನೆ ಮುನ್ನ ಒಮ್ಮೆ. ಉಪಚರಿಸಿದ ಬೀಜ ಆಹಾರ ಅಥವಾ ಮೇವಿಗೆ ಬಳಸಬೇಡಿ.",
+          "hi": "बुवाई से पहले एक बार। उपचारित बीज भोजन या चारे में न दें।"
+        },
+        "source": "https://ppqs.gov.in/sites/default/files/carboxin_37.5_thiram_37.5_ws93farysta_lifescience_india_limited_1.pdf",
+        "reference": "PPQS"
+      }
+    ]
+  },
+  "castor/insect-pest-spodoptera-litura": {
+    "cropName": "Castor",
+    "issueName": "Spodoptera litura",
+    "type": "Insect/Pest",
+    "signs": {
+      "en": "Young tobacco caterpillars scrape broad castor leaves in groups. Older larvae leave large holes and bare veins.",
+      "kn": "ಮರಿಹುಳು ಗುಂಪಾಗಿ ಹರಳಿನ ಎಲೆ ಕೆರೆಯುತ್ತದೆ. ದೊಡ್ಡ ಹುಳು ರಂಧ್ರ ಮಾಡಿ ನಾಳ ಮಾತ್ರ ಉಳಿಸುತ್ತದೆ.",
+      "hi": "छोटी तंबाकू सूंडी अरंडी की पत्ती झुंड में खुरचती है। बड़ी सूंडी बड़े छेद और केवल नसें छोड़ सकती है।"
+    },
+    "action": {
+      "en": "Look for hairy egg clusters and remove affected leaf portions with gloves. Confirm the species with a local adviser before considering any castor spray.",
+      "kn": "ಕೂದಲಿನ ಮೊಟ್ಟೆ ಮತ್ತು ಬಾಧಿತ ಭಾಗ ಕೈಗವಸಿನಿಂದ ತೆಗೆದು ಹರಳಿಗೆ ಔಷಧ ಆರಿಸುವ ಮುನ್ನ ಕೀಟ ಖಚಿತಪಡಿಸಿ.",
+      "hi": "दस्ताने पहनकर रोएँदार अंडे और प्रभावित भाग हटाएँ। अरंडी पर दवा से पहले प्रजाति जँचवाएँ।"
+    },
+    "guide": "https://agritech.tnau.ac.in/crop_protection/castor/crop_prot_crop_insect_oil_castor_9.html",
+    "rates": []
+  },
+  "cotton/insect-pest-bollworm": {
+    "cropName": "Cotton",
+    "issueName": "Bollworm",
+    "type": "Insect/Pest",
+    "signs": {
+      "en": "Holes and droppings on squares and bolls suggest bollworms. Rosette flowers or damaged seeds inside a closed boll can indicate pink bollworm.",
+      "kn": "ಮೊಗ್ಗು ಮತ್ತು ಕಾಯಿಯ ತೂತು ಹಾಗೂ ಹಿಕ್ಕೆ ಕೊರಕ ಸೂಚಿಸುತ್ತದೆ. ಮುಚ್ಚಿದ ಹೂವು ಅಥವಾ ಒಳಗೆ ಬೀಜ ಹಾನಿ ಗುಲಾಬಿ ಹುಳದ ಲಕ್ಷಣ.",
+      "hi": "कलियों और टिंडों में छेद और बीट देखें। गुलाब जैसे बंद फूल या अंदर बीज की क्षति गुलाबी सुंडी का संकेत हैं।"
+    },
+    "action": {
+      "en": "Open a few damaged bolls and check larvae. Remove damaged fruiting parts. Confirm species and action threshold, especially for pink bollworm.",
+      "kn": "ಹಾಳಾದ ಕಾಯಿ ತೆರೆದು ಹುಳು ನೋಡಿ. ಬಾಧಿತ ಭಾಗ ತೆಗೆದು ಜಾತಿ ಹಾಗೂ ಕ್ರಮದ ಮಿತಿ ಖಚಿತಪಡಿಸಿ.",
+      "hi": "कुछ खराब टिंडे खोलकर सूंडी देखें। प्रभावित भाग हटाएँ और प्रजाति व कार्रवाई सीमा जाँचें।"
+    },
+    "guide": "https://agritech.tnau.ac.in/crop_protection/cotton/crop_prot_crop_insectpest%20_cotton_2.html",
+    "rates": [
+      {
+        "target": {
+          "en": "American and spotted bollworm only",
+          "kn": "ಅಮೆರಿಕನ್ ಮತ್ತು ಚುಕ್ಕೆ ಕಾಯಿ ಕೊರಕ ಮಾತ್ರ",
+          "hi": "केवल अमेरिकन और चित्तीदार बॉलवर्म"
+        },
+        "formulation": "Chlorantraniliprole 18.5% SC",
+        "method": "spray",
+        "amount": [
+          150
+        ],
+        "unit": "ml",
+        "water": [
+          500
+        ],
+        "phi": 9,
+        "reentry": 24,
+        "note": {
+          "en": "Only at a confirmed local pest threshold. Check crop stage and spray limits on the pack.",
+          "kn": "ಸ್ಥಳೀಯ ಕೀಟ ಹಾನಿ ಮಿತಿ ತಲುಪಿದರೆ ಮಾತ್ರ. ಹಂತ ಮತ್ತು ಸಿಂಪಡಣೆ ಮಿತಿ ಲೇಬಲ್‌ನಲ್ಲಿ ನೋಡಿ.",
+          "hi": "स्थानीय क्षति सीमा पर ही। फसल की अवस्था और छिड़काव सीमा लेबल पर जाँचें।"
+        },
+        "source": "https://ppqs.gov.in/sites/default/files/chlorantraniliprole_18.5_sc93ffmc_india_private_limited_1.pdf",
+        "reference": "PPQS"
+      }
+    ]
+  },
+  "cotton/insect-pest-whitefly-aphids-jassids-thrips": {
+    "cropName": "Cotton",
+    "issueName": "Whitefly, Aphids, Jassids & Thrips",
+    "type": "Insect/Pest",
+    "signs": {
+      "en": "Whiteflies flutter when disturbed. Aphids form sticky colonies. Jassids burn leaf margins and thrips cause silvery scarring.",
+      "kn": "ಬಿಳಿನೊಣ ಹಾರುತ್ತದೆ. ಹೇನು ಜಿಗುಟು ಬಿಡುತ್ತದೆ. ಜಿಗಿಹುಳದಿಂದ ಎಲೆ ಅಂಚು ಸುಡುತ್ತದೆ. ಥ್ರಿಪ್ಸ್ ಬೆಳ್ಳಿ ಕಲೆ ಮಾಡುತ್ತದೆ.",
+      "hi": "सफेद मक्खी उड़ती है। माहू चिपचिपे समूह बनाते हैं। हरा तेला किनारे जलाता है और थ्रिप्स से चाँदी जैसे निशान होते हैं।"
+    },
+    "action": {
+      "en": "Check undersides at several heights. Count live pests and predators, avoid excess nitrogen and protect flowering plants from drift.",
+      "kn": "ವಿವಿಧ ಎಲೆಗಳ ಕೆಳಗೆ ಕೀಟ ಮತ್ತು ಮಿತ್ರಕೀಟ ಎಣಿಸಿ. ಅಧಿಕ ಸಾರಜನಕ ತಪ್ಪಿಸಿ. ಹೂವಿಗೆ ಸಿಂಪಡಣೆ ತಾಗದಿರಲಿ.",
+      "hi": "अलग ऊँचाई की पत्तियों के नीचे कीट और मित्रकीट गिनें। अधिक नाइट्रोजन और फूलों पर फुहार से बचें।"
+    },
+    "guide": "https://agritech.tnau.ac.in/crop_protection/pdf/InsectPestsofCottonandtheirManagement.pdf#page=21",
+    "rates": [
+      {
+        "target": null,
+        "formulation": "Buprofezin 25% SC",
+        "method": "spray",
+        "amount": [
+          1000
+        ],
+        "unit": "ml",
+        "water": [
+          500,
+          750
+        ],
+        "phi": 20,
+        "reentry": 24,
+        "note": {
+          "en": "40–80 days after sowing or transplanting. Only if the pest threshold is reached.",
+          "kn": "ಬಿತ್ತನೆ ಅಥವಾ ನಾಟಿ ಬಳಿಕ 40–80 ದಿನ. ಹಾನಿಯ ಮಿತಿ ತಲುಪಿದರೆ ಮಾತ್ರ.",
+          "hi": "बुवाई या रोपाई के 40–80 दिन बाद, क्षति सीमा पहुँचने पर ही।"
+        },
+        "source": "https://ppqs.gov.in/sites/default/files/buprofezin_25_sc93frallis_india_limited_1.pdf",
+        "reference": "PPQS"
+      }
+    ]
+  },
+  "cotton/insect-pest-spodoptera-litura": {
+    "cropName": "Cotton",
+    "issueName": "Spodoptera litura",
+    "type": "Insect/Pest",
+    "signs": {
+      "en": "Clusters of small larvae strip the green layer from cotton leaves. Older larvae move out and make uneven holes.",
+      "kn": "ಮರಿಹುಳು ಹತ್ತಿ ಎಲೆ ಮೇಲಿನ ಹಸಿರು ಪದರ ಕೆರೆಯುತ್ತದೆ. ದೊಡ್ಡವು ಹರಡಿ ಅಸಮ ತೂತು ಮಾಡುತ್ತವೆ.",
+      "hi": "छोटी सूंडियाँ कपास की पत्ती की हरी परत खुरचती हैं। बड़ी सूंडियाँ फैलकर टेढ़े छेद करती हैं।"
+    },
+    "action": {
+      "en": "Check lower leaves and adjacent weeds at dusk. Remove egg masses and groups of young larvae. Identify the caterpillar before treating.",
+      "kn": "ಸಂಜೆ ಕೆಳ ಎಲೆ ಹಾಗೂ ಕಳೆ ನೋಡಿ. ಮೊಟ್ಟೆ ಮತ್ತು ಮರಿಹುಳು ಗುಂಪು ತೆಗೆದು ಜಾತಿ ಖಚಿತಪಡಿಸಿ.",
+      "hi": "शाम को निचली पत्तियाँ और आसपास की घास जाँचें। अंडे व छोटी सूंडियाँ हटाकर प्रजाति पहचानें।"
+    },
+    "guide": "https://agritech.tnau.ac.in/crop_protection/cotton/crop_prot_crop_insectpest%20_cotton_8.html",
+    "rates": [
+      {
+        "target": null,
+        "formulation": "Chlorantraniliprole 18.5% SC",
+        "method": "spray",
+        "amount": [
+          150
+        ],
+        "unit": "ml",
+        "water": [
+          500
+        ],
+        "phi": 9,
+        "reentry": 24,
+        "note": {
+          "en": "Only at a confirmed local pest threshold. Check crop stage and spray limits on the pack.",
+          "kn": "ಸ್ಥಳೀಯ ಕೀಟ ಹಾನಿ ಮಿತಿ ತಲುಪಿದರೆ ಮಾತ್ರ. ಹಂತ ಮತ್ತು ಸಿಂಪಡಣೆ ಮಿತಿ ಲೇಬಲ್‌ನಲ್ಲಿ ನೋಡಿ.",
+          "hi": "स्थानीय क्षति सीमा पर ही। फसल की अवस्था और छिड़काव सीमा लेबल पर जाँचें।"
+        },
+        "source": "https://ppqs.gov.in/sites/default/files/chlorantraniliprole_18.5_sc93ffmc_india_private_limited_1.pdf",
+        "reference": "PPQS"
+      }
+    ]
+  },
+  "sugarcane/insect-pest-early-shoot-borer-white-grubs-termites": {
+    "cropName": "Sugarcane",
+    "issueName": "Early Shoot Borer, White Grubs & Termites",
+    "type": "Insect/Pest",
+    "signs": {
+      "en": "A dry central shoot that pulls free can indicate early shoot borer. Chewed roots point to grubs and hollowed setts with soil tunnels to termites.",
+      "kn": "ಸುಲಭವಾಗಿ ಬರುವ ಒಣ ಸುಳಿ ಕೊರಕ ಸೂಚಿಸುತ್ತದೆ. ಕತ್ತರಿಸಿದ ಬೇರು ಬಿಳಿಹುಳು, ಟೊಳ್ಳಾದ ತುಂಡು ಮತ್ತು ಮಣ್ಣಿನ ದಾರಿ ಗೆದ್ದಲಿನ ಲಕ್ಷಣ.",
+      "hi": "सूखी गोभ आसानी से निकले तो अगेती छेदक देखें। कटी जड़ें गिडार और खोखले टुकड़ों में मिट्टी की सुरंग दीमक का संकेत हैं।"
+    },
+    "action": {
+      "en": "Inspect the shoot base, roots and setts separately. Plan planting-time treatment only for the confirmed target. Do not spray these soil rates on leaves.",
+      "kn": "ಬುಡ, ಬೇರು, ಕಬ್ಬಿನ ತುಂಡು ಪ್ರತ್ಯೇಕ ನೋಡಿ. ನಾಟಿ ವೇಳೆಯ ಮಣ್ಣಿನ ಪ್ರಮಾಣ ಎಲೆಗೆ ಸಿಂಪಡಿಸಬೇಡಿ.",
+      "hi": "गोभ, जड़ और बीज गन्ना अलग जाँचें। रोपाई के मिट्टी उपचार को पत्तियों पर न छिड़कें।"
+    },
+    "guide": "https://agritech.tnau.ac.in/crop_protection/crop_prot_crop_insectpest%20_sugarcane_1.html",
+    "rates": [
+      {
+        "target": {
+          "en": "Early shoot borer · Chilo infuscatellus",
+          "kn": "ಆರಂಭಿಕ ಸುಳಿ ಕೊರಕ · Chilo infuscatellus",
+          "hi": "अगेती तना छेदक · Chilo infuscatellus"
+        },
+        "formulation": "Chlorantraniliprole 18.5% SC",
+        "method": "drench",
+        "amount": [
+          375
+        ],
+        "unit": "ml",
+        "water": [
+          1000
+        ],
+        "phi": 208,
+        "reentry": 24,
+        "note": {
+          "en": "At planting, apply to setts or soil only. Select a single target. Do not combine rates.",
+          "kn": "ನಾಟಿ ಸಮಯದಲ್ಲಿ ಬೀಜದ ತುಂಡು ಅಥವಾ ಮಣ್ಣಿಗೆ ಮಾತ್ರ. ಒಂದು ಗುರಿ ಆರಿಸಿ. ಪ್ರಮಾಣ ಸೇರಿಸಬೇಡಿ.",
+          "hi": "रोपाई पर केवल बीज गन्ने या मिट्टी में। एक लक्ष्य चुनें। मात्राएँ न जोड़ें।"
+        },
+        "source": "https://ppqs.gov.in/sites/default/files/chlorantraniliprole_18.5_sc93ffmc_india_private_limited_1.pdf",
+        "reference": "PPQS"
+      },
+      {
+        "target": {
+          "en": "Termites · Odontotermes obesus, Microtermes obesi",
+          "kn": "ಗೆದ್ದಲು · Odontotermes obesus, Microtermes obesi",
+          "hi": "दीमक · Odontotermes obesus, Microtermes obesi"
+        },
+        "formulation": "Chlorantraniliprole 18.5% SC",
+        "method": "drench",
+        "amount": [
+          500,
+          625
+        ],
+        "unit": "ml",
+        "water": [
+          1000
+        ],
+        "phi": 208,
+        "reentry": 24,
+        "note": {
+          "en": "At planting, apply to setts or soil only. Select a single target. Do not combine rates.",
+          "kn": "ನಾಟಿ ಸಮಯದಲ್ಲಿ ಬೀಜದ ತುಂಡು ಅಥವಾ ಮಣ್ಣಿಗೆ ಮಾತ್ರ. ಒಂದು ಗುರಿ ಆರಿಸಿ. ಪ್ರಮಾಣ ಸೇರಿಸಬೇಡಿ.",
+          "hi": "रोपाई पर केवल बीज गन्ने या मिट्टी में। एक लक्ष्य चुनें। मात्राएँ न जोड़ें।"
+        },
+        "source": "https://ppqs.gov.in/sites/default/files/chlorantraniliprole_18.5_sc93ffmc_india_private_limited_1.pdf",
+        "reference": "PPQS"
+      }
+    ]
+  },
+  "sugarcane/weed-broad-spectrum-weeds-nutgrass-parthenium": {
+    "cropName": "Sugarcane",
+    "issueName": "Broad-spectrum Weeds (Nutgrass, Parthenium)",
+    "type": "Weed",
+    "signs": {
+      "en": "Nutgrass regrows from chains of tubers and has triangular stems. Parthenium has divided leaves and small white flower heads.",
+      "kn": "ತುಂಗೆಗೆ ತ್ರಿಕೋನ ಕಾಂಡ ಮತ್ತು ಸರಣಿ ಗೆಡ್ಡೆ ಇರುತ್ತದೆ. ಪಾರ್ಥೇನಿಯಂಗೆ ಸೀಳಿದ ಎಲೆ ಮತ್ತು ಬಿಳಿ ಹೂ ಇವೆ.",
+      "hi": "मोथा में तिकोना तना और गाँठों की शृंखला होती है। गाजर घास की पत्ती कटी और फूल छोटे सफेद होते हैं।"
+    },
+    "action": {
+      "en": "Confirm the weed before spraying. Remove tubers during cultivation. Avoid bare skin contact with Parthenium and prevent seed set.",
+      "kn": "ಕಳೆ ಗುರುತಿಸಿ. ಉಳುಮೆಯಲ್ಲಿ ಗೆಡ್ಡೆ ತೆಗೆಯಿರಿ. ಪಾರ್ಥೇನಿಯಂ ಬರಿಗೈಯಿಂದ ಮುಟ್ಟಬೇಡಿ. ಬೀಜ ಕಟ್ಟಲು ಬಿಡಬೇಡಿ.",
+      "hi": "खरपतवार पहचानें। गुड़ाई में गाँठें निकालें। गाजर घास नंगे हाथ न छुएँ और बीज न बनने दें।"
+    },
+    "guide": "https://agritech.tnau.ac.in/agriculture/agri_weedmgt_sugarcane.html",
+    "rates": [
+      {
+        "target": {
+          "en": "Cyperus rotundus",
+          "kn": "Cyperus rotundus",
+          "hi": "Cyperus rotundus"
+        },
+        "formulation": "Halosulfuron methyl 75% WG",
+        "method": "weed",
+        "amount": [
+          80,
+          90
+        ],
+        "unit": "g",
+        "water": [
+          375
+        ],
+        "phi": 294,
+        "reentry": null,
+        "note": {
+          "en": "Confirm growth stage and adjuvant requirements on the exact pack before use. Check the long harvest interval.",
+          "kn": "ಹಂತ ಮತ್ತು ಸಹಾಯಕ ದ್ರವದ ಅಗತ್ಯ ಲೇಬಲ್‌ನಲ್ಲಿ ಪರಿಶೀಲಿಸಿ. ದೀರ್ಘ ಕೊಯ್ಲು ಅವಧಿ ಗಮನಿಸಿ.",
+          "hi": "अवस्था और सहायक की जरूरत पैक पर जाँचें। लंबा कटाई अंतराल ध्यान में रखें।"
+        },
+        "source": "https://new.jau.in/storage/document/dynamic_document/residue_herbicides_30092025_20251226_782.pdf",
+        "reference": "CIB&RC · 09/2025"
+      }
+    ]
+  },
+  "sugarcane/fungal-root-rot-wilt": {
+    "cropName": "Sugarcane",
+    "issueName": "Root Rot & Wilt",
+    "type": "Fungal",
+    "signs": {
+      "en": "Yellowing, shrivelled stalks, dark roots and internal discolouration can accompany wilt. Root insects and drought may look similar.",
+      "kn": "ಹಳದಿ ಎಲೆ, ಸುಕ್ಕಾದ ಕಾಂಡ, ಕಪ್ಪು ಬೇರು ಮತ್ತು ಕಾಂಡದೊಳಗೆ ಬಣ್ಣ ಬದಲಾವಣೆ ಕಾಣುತ್ತದೆ.",
+      "hi": "पीली पत्तियाँ, सिकुड़ा गन्ना, काली जड़ और तने के अंदर रंग बदलना दिख सकता है।"
+    },
+    "action": {
+      "en": "Ask for a stalk and root examination. Improve drainage. Keep affected stools out of ratoon and planting material. A foliar spray cannot restore dead roots.",
+      "kn": "ಕಾಂಡ ಮತ್ತು ಬೇರು ಪರೀಕ್ಷಿಸಿ. ನೀರು ಬಸಿಯಲು ಬಿಡಿ. ಬಾಧಿತ ಗಿಡ ಕೂಳೆ ಅಥವಾ ಬೀಜಕ್ಕೆ ಉಳಿಸಬೇಡಿ. ಸತ್ತ ಬೇರು ಸಿಂಪಡಣೆಯಿಂದ ಚೇತರಿಸದು.",
+      "hi": "जड़ और तना जँचवाएँ। जल निकास ठीक करें। रोगी ठूँठ को पेड़ी या बीज के लिए न रखें। मृत जड़ों को स्प्रे नहीं बचाता।"
+    },
+    "guide": "https://agritech.tnau.ac.in/expert_system/sugar/faq.html",
+    "rates": []
+  },
+  "jute/fungal-seedling-blight": {
+    "cropName": "Jute",
+    "issueName": "Seedling Blight",
+    "type": "Fungal",
+    "signs": {
+      "en": "Dark lesions on the first leaves spread towards the stem. The seedling may dry and collapse in wet patches.",
+      "kn": "ಮೊದಲ ಎಲೆಗಳ ಕಪ್ಪು ಕಲೆ ಕಾಂಡಕ್ಕೆ ಹರಡಿ ಒದ್ದೆ ಭಾಗದಲ್ಲಿ ಸಸಿ ಒಣಗಿ ಬೀಳಬಹುದು.",
+      "hi": "पहली पत्तियों से गहरे धब्बे तने तक फैलते हैं। गीली जगह में पौध सूखकर गिर सकती है।"
+    },
+    "action": {
+      "en": "Check the seedbed after rain. Drain standing water, avoid overcrowding and start the next sowing with healthy seed.",
+      "kn": "ಮಳೆ ಬಳಿಕ ನೀರು ಹೊರಹಾಕಿ. ದಟ್ಟ ಬಿತ್ತನೆ ತಪ್ಪಿಸಿ. ಮುಂದಿನ ಬಿತ್ತನೆಗೆ ಆರೋಗ್ಯಕರ ಬೀಜ ಬಳಸಿ.",
+      "hi": "बारिश के बाद रुका पानी निकालें। घनी बुवाई से बचें और अगली बुवाई में स्वस्थ बीज लें।"
+    },
+    "guide": "https://jute.dac.gov.in/pdf/CropProductionTechnology.pdf#page=7",
+    "rates": [
+      {
+        "target": null,
+        "formulation": "Carbendazim 50% WP",
+        "method": "seed10",
+        "amount": [
+          20
+        ],
+        "unit": "g",
+        "water": [
+          1000
+        ],
+        "phi": null,
+        "reentry": null,
+        "note": {
+          "en": "Wet slurry seed treatment before sowing only.",
+          "kn": "ಬಿತ್ತನೆ ಮುನ್ನ ಒದ್ದೆ ಬೀಜೋಪಚಾರ ಮಾತ್ರ.",
+          "hi": "केवल बुवाई से पहले गीला बीज लेप।"
+        },
+        "source": "https://eudyan.hp.gov.in/cms/media/gbzlmgt0/fungicides-registered-under-insecticide-registration-act-1968-upto-31-03-2025.pdf",
+        "reference": "CIB&RC · 03/2025"
+      }
+    ]
+  },
+  "tomato/fungal-early-blight-late-blight": {
+    "cropName": "Tomato",
+    "issueName": "Early Blight & Late Blight",
+    "type": "Fungal",
+    "signs": {
+      "en": "Early blight forms target rings on lower leaves. Late blight spreads quickly as wet brown patches with white growth along the underside edges in humid weather.",
+      "kn": "ಆರಂಭಿಕ ಅಂಗಮಾರಿಯಲ್ಲಿ ಕೆಳ ಎಲೆಗೆ ಉಂಗುರ ಕಲೆ. ತಡ ಅಂಗಮಾರಿಯಲ್ಲಿ ಒದ್ದೆ ಕಂದು ಕಲೆ ವೇಗವಾಗಿ ಹರಡಿ ಕೆಳಗೆ ಬಿಳಿ ಅಂಚು ಕಾಣುತ್ತದೆ.",
+      "hi": "अगेती झुलसा में नीचे की पत्तियों पर गोल छल्ले बनते हैं। पछेती झुलसा में गीले भूरे धब्बे तेजी से फैलते हैं और नीचे सफेद किनारा दिखता है।"
+    },
+    "action": {
+      "en": "Check leaves and fruit daily in cool wet weather. Keep foliage dry, stake plants and get rapid confirmation of suspected late blight.",
+      "kn": "ತಂಪು ಮಳೆಯಲ್ಲಿ ದಿನವೂ ನೋಡಿ. ಎಲೆ ಒಣಗಿರಲಿ. ಗಿಡಕ್ಕೆ ಆಧಾರ ಕೊಡಿ. ತಡ ಅಂಗಮಾರಿ ಬೇಗ ಖಚಿತಪಡಿಸಿ.",
+      "hi": "ठंडे नम मौसम में रोज देखें। पत्तियाँ सूखी रखें, सहारा दें और पछेती झुलसा की जल्द पुष्टि कराएँ।"
+    },
+    "guide": "https://agritech.tnau.ac.in/horticulture/pdf/tech_bulletin/national/IPM-Schedule-for-vegetables.pdf#page=33",
+    "rates": [
+      {
+        "target": null,
+        "formulation": "Azoxystrobin 18.2% + Difenoconazole 11.4% SC",
+        "method": "litre",
+        "amount": [
+          1
+        ],
+        "unit": "ml",
+        "water": [
+          500
+        ],
+        "phi": 5,
+        "reentry": 24,
+        "note": {
+          "en": "At first signs. A second spray only if needed and permitted after 10–15 days.",
+          "kn": "ಮೊದಲ ಲಕ್ಷಣದಲ್ಲಿ. ಅಗತ್ಯ ಮತ್ತು ಅನುಮತಿ ಇದ್ದರೆ ಮಾತ್ರ 10–15 ದಿನದ ಬಳಿಕ ಎರಡನೇ ಸಿಂಪಡಣೆ.",
+          "hi": "पहले लक्षण पर। जरूरत और अनुमति हो तभी 10–15 दिन बाद दूसरी बार।"
+        },
+        "source": "https://ppqs.gov.in/sites/default/files/azoxystrobin_18.2_difenoconazole_11.4_sc93fsyngenta_india_limited_1-merged.pdf",
+        "reference": "PPQS"
+      }
+    ]
+  },
+  "tomato/insect-pest-fruit-borer-tobacco-caterpillar": {
+    "cropName": "Tomato",
+    "issueName": "Fruit Borer & Tobacco Caterpillar",
+    "type": "Insect/Pest",
+    "signs": {
+      "en": "A round fruit hole with a feeding larva suggests Helicoverpa. Groups scraping leaves first may be tobacco caterpillar.",
+      "kn": "ಕಾಯಿಯಲ್ಲಿ ದುಂಡು ರಂಧ್ರ ಮತ್ತು ಒಳಗೆ ಹುಳು ಹಣ್ಣಿನ ಕೊರಕ ಸೂಚಿಸುತ್ತದೆ. ಗುಂಪಾಗಿ ಎಲೆ ಕೆರೆಯುವವು ತಂಬಾಕು ಹುಳವಾಗಬಹುದು.",
+      "hi": "फल में गोल छेद और अंदर सूंडी हेलिकोवर्पा का संकेत है। झुंड में पत्ती खुरचने वाली तंबाकू सूंडी हो सकती है।"
+    },
+    "action": {
+      "en": "Inspect flowers and green fruit. Collect damaged fruit and egg masses. Confirm the caterpillar before choosing a spray.",
+      "kn": "ಹೂ ಮತ್ತು ಹಸಿರು ಕಾಯಿ ನೋಡಿ. ಬಾಧಿತ ಕಾಯಿ ಮತ್ತು ಮೊಟ್ಟೆ ತೆಗೆದು ಹುಳು ಗುರುತಿಸಿ.",
+      "hi": "फूल और हरे फल देखें। क्षतिग्रस्त फल और अंडे हटाकर सूंडी पहचानें।"
+    },
+    "guide": "https://www.agritech.tnau.ac.in/crop_protection/tomato/tomato_1.html",
+    "rates": [
+      {
+        "target": {
+          "en": "Fruit borer · Helicoverpa armigera",
+          "kn": "ಕಾಯಿ ಕೊರಕ · Helicoverpa armigera",
+          "hi": "फल छेदक · Helicoverpa armigera"
+        },
+        "formulation": "Chlorantraniliprole 18.5% SC",
+        "method": "spray",
+        "amount": [
+          150
+        ],
+        "unit": "ml",
+        "water": [
+          500
+        ],
+        "phi": 3,
+        "reentry": 24,
+        "note": {
+          "en": "Only at a confirmed local pest threshold. Check crop stage and spray limits on the pack.",
+          "kn": "ಸ್ಥಳೀಯ ಕೀಟ ಹಾನಿ ಮಿತಿ ತಲುಪಿದರೆ ಮಾತ್ರ. ಹಂತ ಮತ್ತು ಸಿಂಪಡಣೆ ಮಿತಿ ಲೇಬಲ್‌ನಲ್ಲಿ ನೋಡಿ.",
+          "hi": "स्थानीय क्षति सीमा पर ही। फसल की अवस्था और छिड़काव सीमा लेबल पर जाँचें।"
+        },
+        "source": "https://ppqs.gov.in/sites/default/files/chlorantraniliprole_18.5_sc93ffmc_india_private_limited_1.pdf",
+        "reference": "PPQS"
+      }
+    ]
+  },
+  "tomato/fungal-damping-off-fusarium-wilt": {
+    "cropName": "Tomato",
+    "issueName": "Damping-off & Fusarium Wilt",
+    "type": "Fungal",
+    "signs": {
+      "en": "Nursery seedlings narrow and fall at soil level in damping-off. One-sided yellowing and brown vessels in older plants can indicate Fusarium wilt.",
+      "kn": "ಸಸಿ ಮಣ್ಣಿನ ಮಟ್ಟದಲ್ಲಿ ಸಣ್ಣಗಾಗಿ ಬೀಳುತ್ತದೆ. ದೊಡ್ಡ ಗಿಡದ ಒಂದು ಬದಿಯಲ್ಲಿ ಹಳದಿ ಬಣ್ಣ ಮತ್ತು ಒಳಗೆ ಕಂದು ನಾಳ ಸೊರಗು ಸೂಚಿಸುತ್ತದೆ.",
+      "hi": "आर्द्रगलन में पौध जमीन के पास पतली होकर गिरती है। एक तरफ पीलापन और भूरी वाहिकाएँ फ्यूजेरियम का संकेत हो सकती हैं।"
+    },
+    "action": {
+      "en": "Use clean trays, well-drained media and healthy transplants. Remove collapsed seedlings. Have wilt diagnosed before any soil treatment.",
+      "kn": "ಸ್ವಚ್ಛ ತಟ್ಟೆ, ನೀರು ಬಸಿಯುವ ಮಣ್ಣು ಮತ್ತು ಆರೋಗ್ಯಕರ ಸಸಿ ಬಳಸಿ. ಬಿದ್ದ ಸಸಿ ತೆಗೆದು ಬೇರು ರೋಗ ಪರೀಕ್ಷಿಸಿ.",
+      "hi": "साफ ट्रे, जल निकास और स्वस्थ पौध रखें। गिरी पौध हटाएँ। मिट्टी के उपचार से पहले जाँच कराएँ।"
+    },
+    "guide": "https://www.agritech.tnau.ac.in/crop_protection/tomato_diseases_1.html",
+    "rates": [
+      {
+        "target": {
+          "en": "Fusarium wilt prevention only",
+          "kn": "ಫ್ಯೂಸೇರಿಯಂ ಸೊರಗು ತಡೆಗೆ ಮಾತ್ರ",
+          "hi": "केवल फ्यूजेरियम उकठा रोकथाम"
+        },
+        "formulation": "Trichoderma viride 1.5% WP (IIHR TV-5, ITCC 6889)",
+        "method": "seed",
+        "amount": [
+          20
+        ],
+        "unit": "g",
+        "water": [],
+        "phi": null,
+        "reentry": null,
+        "note": {
+          "en": "One part of a combined programme. The same label also requires nursery treatment at 50 g/m² and soil treatment before transplanting at 5 kg/ha with 5 t/ha of farmyard manure. Confirm the full programme first.",
+          "kn": "ಸಂಯುಕ್ತ ಕ್ರಮದ ಭಾಗ. ಇದೇ ಲೇಬಲ್ ಪ್ರಕಾರ ಸಸಿಮಡಿ 50 g/m² ಮತ್ತು ನಾಟಿ ಮುನ್ನ ಮಣ್ಣಿಗೆ 5 kg/ha ಜೊತೆಗೆ ಕೊಟ್ಟಿಗೆ ಗೊಬ್ಬರ 5 t/ha ಅಗತ್ಯ. ಪೂರ್ಣ ಕ್ರಮ ಖಚಿತಪಡಿಸಿ.",
+          "hi": "संयुक्त कार्यक्रम का भाग। इसी लेबल में नर्सरी 50 g/m² और रोपाई से पहले मिट्टी में 5 kg/ha के साथ 5 t/ha गोबर की खाद भी जरूरी है। पूरा कार्यक्रम जाँचें।"
+        },
+        "source": "https://ppqs.gov.in/sites/default/files/trichoderma_viride_1.5_wp_iihr_tv-5_strain_accession_no._itcc_no_6889_1.pdf",
+        "reference": "PPQS"
+      }
+    ]
+  },
+  "tomato/weed-weeds": {
+    "cropName": "Tomato",
+    "issueName": "Weeds",
+    "type": "Weed",
+    "signs": {
+      "en": "Fast-growing grasses and spreading broadleaf weeds crowd the base of tomato transplants.",
+      "kn": "ಹುಲ್ಲು ಹಾಗೂ ಹರಡುವ ಅಗಲ ಎಲೆ ಕಳೆ ಟೊಮೆಟೊ ಸಸಿಯ ಬುಡವನ್ನು ಆವರಿಸುತ್ತವೆ.",
+      "hi": "घास और फैलने वाले चौड़ी पत्ती के खरपतवार टमाटर की पौध को घेरते हैं।"
+    },
+    "action": {
+      "en": "Use mulch or shallow hoeing away from roots. Check the tomato variety, weed species and transplant date before selecting a herbicide.",
+      "kn": "ಹೊದಿಕೆ ಹಾಕಿ ಅಥವಾ ಬೇರಿಗೆ ತಾಗದಂತೆ ಕಳೆ ತೆಗೆಯಿರಿ. ತಳಿ, ಕಳೆ ಮತ್ತು ನಾಟಿ ದಿನ ನೋಡಿ.",
+      "hi": "मल्च लगाएँ या जड़ों से दूर हल्की गुड़ाई करें। किस्म, खरपतवार और रोपाई की तारीख जाँचें।"
+    },
+    "guide": "https://agritech.tnau.ac.in/agriculture/agri_weedmgt_horticrops_tomato.html",
+    "rates": [
+      {
+        "target": {
+          "en": "Trianthema portulacastrum, Amaranthus viridis, Eleusine indica",
+          "kn": "Trianthema portulacastrum, Amaranthus viridis, Eleusine indica",
+          "hi": "Trianthema portulacastrum, Amaranthus viridis, Eleusine indica"
+        },
+        "formulation": "Metribuzin 70% WP",
+        "method": "weed",
+        "amount": [
+          750
+        ],
+        "unit": "g",
+        "water": [
+          750,
+          1000
+        ],
+        "phi": 30,
+        "reentry": null,
+        "note": {
+          "en": "One week before transplanting OR 15 days afterwards. Confirm variety tolerance first.",
+          "kn": "ನಾಟಿಗೆ ಒಂದು ವಾರ ಮೊದಲು ಅಥವಾ 15 ದಿನ ಬಳಿಕ. ತಳಿಯ ಸಹನೆ ಖಚಿತಪಡಿಸಿ.",
+          "hi": "रोपाई से एक सप्ताह पहले या 15 दिन बाद। पहले किस्म की सहनशीलता जाँचें।"
+        },
+        "source": "https://new.jau.in/storage/document/dynamic_document/residue_herbicides_30092025_20251226_782.pdf",
+        "reference": "CIB&RC · 09/2025"
+      }
+    ]
+  },
+  "chilli/fungal-powdery-mildew-anthracnose-fruit-rot": {
+    "cropName": "Chilli",
+    "issueName": "Powdery Mildew, Anthracnose & Fruit Rot",
+    "type": "Fungal",
+    "signs": {
+      "en": "Powdery mildew leaves pale upper patches and white powder underneath. Anthracnose causes sunken fruit spots with dark rings or pink masses.",
+      "kn": "ಬೂದಿ ರೋಗದಲ್ಲಿ ಮೇಲೆ ಹಳದಿ ಕಲೆ, ಕೆಳಗೆ ಬಿಳಿ ಪುಡಿ. ಆಂಥ್ರಾಕ್ನೋಸ್‌ನಲ್ಲಿ ಹಣ್ಣಿನ ಮೇಲೆ ಕುಳಿತ ಕಪ್ಪು ಉಂಗುರದ ಕಲೆ.",
+      "hi": "चूर्णिल आसिता में ऊपर पीले धब्बे और नीचे सफेद चूर्ण होता है। एन्थ्रेक्नोज में फल पर धँसे छल्लेदार धब्बे बनते हैं।"
+    },
+    "action": {
+      "en": "Separate spotted fruits, improve airflow and avoid splash irrigation. Confirm the cause of soft or water-soaked fruit rot.",
+      "kn": "ರೋಗಿತ ಹಣ್ಣು ಬೇರ್ಪಡಿಸಿ ಗಾಳಿಯಾಡಲು ಬಿಡಿ. ನೀರು ಚಿಮುಕಿಸಬೇಡಿ. ಮೆದು ಕೊಳೆಯ ಕಾರಣ ಪರೀಕ್ಷಿಸಿ.",
+      "hi": "दागी फल हटाएँ, हवा का रास्ता रखें और पानी के छींटे रोकें। नरम सड़न की वजह जँचवाएँ।"
+    },
+    "guide": "https://agritech.tnau.ac.in/horticulture/pdf/tech_bulletin/national/IPM-Schedule-for-vegetables.pdf#page=41",
+    "rates": [
+      {
+        "target": {
+          "en": "Powdery mildew and anthracnose only",
+          "kn": "ಬೂದಿ ರೋಗ ಮತ್ತು ಆಂಥ್ರಾಕ್ನೋಸ್ ಮಾತ್ರ",
+          "hi": "केवल चूर्णिल आसिता और एन्थ्रेक्नोज"
+        },
+        "formulation": "Azoxystrobin 18.2% + Difenoconazole 11.4% SC",
+        "method": "litre",
+        "amount": [
+          1
+        ],
+        "unit": "ml",
+        "water": [
+          500
+        ],
+        "phi": 5,
+        "reentry": 24,
+        "note": {
+          "en": "At first signs. A second spray only if needed and permitted after 10–15 days.",
+          "kn": "ಮೊದಲ ಲಕ್ಷಣದಲ್ಲಿ. ಅಗತ್ಯ ಮತ್ತು ಅನುಮತಿ ಇದ್ದರೆ ಮಾತ್ರ 10–15 ದಿನದ ಬಳಿಕ ಎರಡನೇ ಸಿಂಪಡಣೆ.",
+          "hi": "पहले लक्षण पर। जरूरत और अनुमति हो तभी 10–15 दिन बाद दूसरी बार।"
+        },
+        "source": "https://ppqs.gov.in/sites/default/files/azoxystrobin_18.2_difenoconazole_11.4_sc93fsyngenta_india_limited_1-merged.pdf",
+        "reference": "PPQS"
+      }
+    ]
+  },
+  "chilli/insect-pest-thrips-black-thrips-whitefly-aphids": {
+    "cropName": "Chilli",
+    "issueName": "Thrips, Black Thrips, Whitefly & Aphids",
+    "type": "Insect/Pest",
+    "signs": {
+      "en": "Thrips scar leaves and flowers and can curl tender leaves upwards. Aphids cluster on tips. Whiteflies rise when leaves move.",
+      "kn": "ಥ್ರಿಪ್ಸ್ ಹೂ ಮತ್ತು ಎಲೆ ಕೆರೆದು ಎಲೆ ಮೇಲಕ್ಕೆ ಮುದುಡಿಸುತ್ತದೆ. ತುದಿಯಲ್ಲಿ ಹೇನು, ಎಲೆ ಅಲುಗಿಸಿದಾಗ ಬಿಳಿನೊಣ ಕಾಣುತ್ತದೆ.",
+      "hi": "थ्रिप्स से खरोंच और नई पत्तियों में ऊपर की ओर मुड़ाव दिखता है। माहू कोंपल पर और सफेद मक्खी पत्तियों के नीचे मिलती है।"
+    },
+    "action": {
+      "en": "Tap flowers over white paper. Ask an adviser to distinguish black thrips from chilli thrips and check for mites or virus symptoms.",
+      "kn": "ಬಿಳಿ ಕಾಗದಕ್ಕೆ ಹೂ ತಟ್ಟಿ ನೋಡಿ. ಕಪ್ಪು ಥ್ರಿಪ್ಸ್, ಮೆಣಸಿನ ಥ್ರಿಪ್ಸ್, ನುಸಿ ಮತ್ತು ವೈರಸ್ ವ್ಯತ್ಯಾಸ ಖಚಿತಪಡಿಸಿ.",
+      "hi": "फूल सफेद कागज पर थपथपाएँ। काले थ्रिप्स, मिर्च थ्रिप्स, माइट और विषाणु की अलग पहचान कराएँ।"
+    },
+    "guide": "https://www.agritech.tnau.ac.in/crop_protection/chilli/chilli_1.html",
+    "rates": [
+      {
+        "target": {
+          "en": "Chilli thrips only · Scirtothrips dorsalis",
+          "kn": "ಮೆಣಸಿನ ಥ್ರಿಪ್ಸ್ ಮಾತ್ರ · Scirtothrips dorsalis",
+          "hi": "केवल मिर्च थ्रिप्स · Scirtothrips dorsalis"
+        },
+        "formulation": "Cyantraniliprole 10.26% OD",
+        "method": "spray",
+        "amount": [
+          600
+        ],
+        "unit": "ml",
+        "water": [
+          500
+        ],
+        "phi": 3,
+        "reentry": 24,
+        "note": {
+          "en": "Only at a confirmed local pest threshold. Check crop stage and spray limits on the pack.",
+          "kn": "ಸ್ಥಳೀಯ ಕೀಟ ಹಾನಿ ಮಿತಿ ತಲುಪಿದರೆ ಮಾತ್ರ. ಹಂತ ಮತ್ತು ಸಿಂಪಡಣೆ ಮಿತಿ ಲೇಬಲ್‌ನಲ್ಲಿ ನೋಡಿ.",
+          "hi": "स्थानीय क्षति सीमा पर ही। फसल की अवस्था और छिड़काव सीमा लेबल पर जाँचें।"
+        },
+        "source": "https://ppqs.gov.in/sites/default/files/cyantraniliprole_10.26_od93ffmc_india_private_limited_1.pdf",
+        "reference": "PPQS"
+      }
+    ]
+  },
+  "chilli/insect-pest-yellow-mite": {
+    "cropName": "Chilli",
+    "issueName": "Yellow Mite",
+    "type": "Insect/Pest",
+    "signs": {
+      "en": "Young leaves curl downward, thicken and turn brittle. Bronzing may appear under leaves and shoots may stop growing.",
+      "kn": "ಎಳೆ ಎಲೆ ಕೆಳಕ್ಕೆ ಮುದುಡಿ ದಪ್ಪವಾಗಿ ಮುರಿಯುತ್ತದೆ. ಕೆಳಗೆ ಕಂಚಿನ ಬಣ್ಣ ಮತ್ತು ಚಿಗುರು ಬೆಳವಣಿಗೆ ಕುಂಠಿತವಾಗಬಹುದು.",
+      "hi": "नई पत्तियाँ नीचे मुड़कर मोटी और भुरभुरी होती हैं। नीचे कांस्य रंग आ सकता है और बढ़वार रुकती है।"
+    },
+    "action": {
+      "en": "Use magnification to inspect tender undersides. Distinguish mites from thrips and leaf curl virus before treating.",
+      "kn": "ಭೂತಗನ್ನಡಿಯಿಂದ ಎಳೆ ಎಲೆ ಕೆಳಗೆ ನೋಡಿ. ಥ್ರಿಪ್ಸ್ ಮತ್ತು ವೈರಸ್‌ನಿಂದ ನುಸಿಯನ್ನು ಬೇರ್ಪಡಿಸಿ ಗುರುತಿಸಿ.",
+      "hi": "आवर्धक शीशे से नीचे देखें। माइट को थ्रिप्स और पत्ती मोड़क विषाणु से अलग पहचानें।"
+    },
+    "guide": "https://agritech.tnau.ac.in/crop_protection/chilli/chilli_5.html",
+    "rates": [
+      {
+        "target": null,
+        "formulation": "Fenpyroximate 5% SC",
+        "method": "spray",
+        "amount": [
+          300,
+          600
+        ],
+        "unit": "ml",
+        "water": [
+          500,
+          750
+        ],
+        "phi": 3,
+        "reentry": 48,
+        "note": {
+          "en": "Vegetative stage. Check living mites and follow the pack for the rate within this range.",
+          "kn": "ಬೆಳವಣಿಗೆ ಹಂತ. ಜೀವಂತ ನುಸಿ ಪರಿಶೀಲಿಸಿ. ವ್ಯಾಪ್ತಿಯೊಳಗೆ ಲೇಬಲ್ ಪ್ರಮಾಣ ಪಾಲಿಸಿ.",
+          "hi": "बढ़वार की अवस्था। जीवित माइट जाँचें और इस सीमा में पैक की मात्रा मानें।"
+        },
+        "source": "https://ppqs.gov.in/sites/default/files/fenpyroximate_5_sc93frallis_india_limited_1.pdf",
+        "reference": "PPQS"
+      }
+    ]
+  },
+  "potato/fungal-early-blight-late-blight": {
+    "cropName": "Potato",
+    "issueName": "Early Blight & Late Blight",
+    "type": "Fungal",
+    "signs": {
+      "en": "Early blight has brown target rings on older leaves. Late blight forms spreading wet patches, sometimes with white edges below, and can affect tubers.",
+      "kn": "ಆರಂಭಿಕ ಅಂಗಮಾರಿಯಲ್ಲಿ ಹಳೆಯ ಎಲೆಯಲ್ಲಿ ದುಂಡು ಉಂಗುರ. ತಡ ಅಂಗಮಾರಿಯಲ್ಲಿ ಒದ್ದೆ ಕಲೆ ಹರಡಿ ಗೆಡ್ಡೆಗೂ ತಗುಲಬಹುದು.",
+      "hi": "अगेती झुलसा में पुरानी पत्ती पर छल्ले बनते हैं। पछेती झुलसा के गीले धब्बे तेजी से फैलकर कंद तक जा सकते हैं।"
+    },
+    "action": {
+      "en": "Inspect low, damp parts of the field first. Remove volunteer potatoes and seek prompt diagnosis if lesions spread overnight.",
+      "kn": "ತೇವದ ತಗ್ಗು ಭಾಗ ಮೊದಲು ನೋಡಿ. ತಾನಾಗಿ ಬೆಳೆದ ಆಲೂ ಸಸಿ ತೆಗೆದು ಕಲೆ ಬೇಗ ಹರಡಿದರೆ ತಕ್ಷಣ ಸಲಹೆ ಪಡೆಯಿರಿ.",
+      "hi": "नम निचले हिस्से पहले जाँचें। खुद उगे आलू हटाएँ। रात भर में धब्बे फैलें तो तुरंत जाँच कराएँ।"
+    },
+    "guide": "https://agritech.tnau.ac.in/crop_protection/crop_prot_crop%20diseases_veg_potato_1.html",
+    "rates": [
+      {
+        "target": null,
+        "formulation": "Carbendazim 12% + Mancozeb 63% WP",
+        "method": "spray",
+        "amount": [
+          1750
+        ],
+        "unit": "g",
+        "water": [
+          500
+        ],
+        "phi": 47,
+        "reentry": 24,
+        "note": {
+          "en": "Vegetative to reproductive stage as labelled. Check disease pressure before repeating, maximum 3 sprays.",
+          "kn": "ಲೇಬಲ್ ಪ್ರಕಾರ ಬೆಳವಣಿಗೆಯಿಂದ ಸಂತಾನೋತ್ಪತ್ತಿ ಹಂತದವರೆಗೆ. ಮರುಬಳಕೆ ಮುನ್ನ ರೋಗದ ತೀವ್ರತೆ ನೋಡಿ. ಗರಿಷ್ಠ 3 ಸಿಂಪಡಣೆ.",
+          "hi": "लेबल के अनुसार बढ़वार से प्रजनन अवस्था तक। दोहराने से पहले रोग दबाव देखें। अधिकतम 3 छिड़काव।"
+        },
+        "source": "https://ppqs.gov.in/sites/default/files/carbendazim_12_mancozeb_63_wp93fupl_limited_1.pdf",
+        "reference": "PPQS"
+      }
+    ]
+  },
+  "potato/fungal-black-scurf-rhizoctonia-solani": {
+    "cropName": "Potato",
+    "issueName": "Black Scurf (Rhizoctonia solani)",
+    "type": "Fungal",
+    "signs": {
+      "en": "Hard black flecks stick to the tuber like dried soil but resist washing. Emerging shoots may have sunken brown sores.",
+      "kn": "ಗೆಡ್ಡೆಗೆ ಒಣ ಮಣ್ಣಿನಂತೆ ಕಪ್ಪು ಕಣ ಅಂಟಿ ತೊಳೆದರೂ ಹೋಗುವುದಿಲ್ಲ. ಮೊಳಕೆಯಲ್ಲಿ ಕುಳಿತ ಕಂದು ಗಾಯ ಇರಬಹುದು.",
+      "hi": "कंद पर सूखी मिट्टी जैसे काले सख्त कण धोने से नहीं हटते। अंकुर पर धँसे भूरे घाव हो सकते हैं।"
+    },
+    "action": {
+      "en": "Sort seed tubers before planting. Reject heavily affected lots, use certified planting material and rotate fields.",
+      "kn": "ಬೀಜದ ಗೆಡ್ಡೆ ವಿಂಗಡಿಸಿ. ಹೆಚ್ಚು ಬಾಧಿತ ಗೆಡ್ಡೆ ತಿರಸ್ಕರಿಸಿ. ಪ್ರಮಾಣಿತ ಗೆಡ್ಡೆ ಬಳಸಿ ಬೆಳೆ ಪರಿವರ್ತಿಸಿ.",
+      "hi": "बीज कंद छाँटें। गंभीर रोगी खेप हटाएँ। प्रमाणित कंद लें और फसल चक्र अपनाएँ।"
+    },
+    "guide": "https://agritech.tnau.ac.in/crop_protection/crop_prot_crop%20diseases_veg_potato_4.html",
+    "rates": [
+      {
+        "target": null,
+        "formulation": "Carboxin 37.5% + Thiram 37.5% WS",
+        "method": "tuber",
+        "amount": [
+          25
+        ],
+        "unit": "g",
+        "water": [
+          10000
+        ],
+        "phi": null,
+        "reentry": null,
+        "note": {
+          "en": "Treat seed tubers once before planting. Never use treated tubers for food or feed.",
+          "kn": "ನಾಟಿ ಮುನ್ನ ಬೀಜದ ಗೆಡ್ಡೆಗೆ ಒಮ್ಮೆ. ಆಹಾರ ಅಥವಾ ಮೇವಿಗೆ ಬಳಸಬೇಡಿ.",
+          "hi": "रोपाई से पहले बीज कंद पर एक बार। उपचारित कंद भोजन या चारे में न दें।"
+        },
+        "source": "https://ppqs.gov.in/sites/default/files/carboxin_37.5_thiram_37.5_ws93farysta_lifescience_india_limited_1.pdf",
+        "reference": "PPQS"
+      }
+    ]
+  },
+  "potato/weed-weeds": {
+    "cropName": "Potato",
+    "issueName": "Weeds",
+    "type": "Weed",
+    "signs": {
+      "en": "Weeds emerge on ridges and between rows before the potato canopy closes.",
+      "kn": "ಆಲೂ ಎಲೆ ಹರಡುವ ಮುನ್ನ ಸಾಲು ಮತ್ತು ಬದು ಮೇಲೆ ಕಳೆ ಬೆಳೆಯುತ್ತದೆ.",
+      "hi": "आलू की पत्तियाँ फैलने से पहले मेड़ों और कतारों में खरपतवार उगते हैं।"
+    },
+    "action": {
+      "en": "Check the planting date, variety tolerance and whether shoots have emerged. Combine early weeding with earthing up without damaging stolons.",
+      "kn": "ನಾಟಿ ದಿನ, ತಳಿಯ ಸಹನೆ ಮತ್ತು ಮೊಳಕೆ ಬಂದಿದೆಯೇ ನೋಡಿ. ಗೆಡ್ಡೆಯ ತಂತಿ ಹಾನಿಯಾಗದಂತೆ ಕಳೆ ತೆಗೆದು ಮಣ್ಣು ಏರಿಸಿ.",
+      "hi": "रोपाई की तारीख, किस्म और अंकुरण जाँचें। भूमिगत तनों को बचाते हुए निराई और मिट्टी चढ़ाएँ।"
+    },
+    "guide": "https://agritech.tnau.ac.in/crop_protection/crop_pdf/potato.pdf#page=15",
+    "rates": [
+      {
+        "target": {
+          "en": "Chenopodium album, Parthenium hysterophorus, Phalaris minor",
+          "kn": "Chenopodium album, Parthenium hysterophorus, Phalaris minor",
+          "hi": "Chenopodium album, Parthenium hysterophorus, Phalaris minor"
+        },
+        "formulation": "Metribuzin 70% WP",
+        "method": "weed",
+        "amount": [
+          750
+        ],
+        "unit": "g",
+        "water": [
+          750,
+          1000
+        ],
+        "phi": 30,
+        "reentry": null,
+        "note": {
+          "en": "Pre-emergence option 3–4 days after planting. Confirm variety tolerance first.",
+          "kn": "ನೆಟ್ಟ 3–4 ದಿನ ಬಳಿಕ ಮೊಳಕೆ ಮುನ್ನ. ತಳಿಯ ಸಹನೆ ಖಚಿತಪಡಿಸಿ.",
+          "hi": "रोपाई के 3–4 दिन बाद अंकुर निकलने से पहले। किस्म की सहनशीलता जाँचें।"
+        },
+        "source": "https://new.jau.in/storage/document/dynamic_document/residue_herbicides_30092025_20251226_782.pdf",
+        "reference": "CIB&RC · 09/2025"
+      }
+    ]
+  },
+  "brinjal/insect-pest-whitefly-jassids": {
+    "cropName": "Brinjal (Eggplant)",
+    "issueName": "Whitefly & Jassids",
+    "type": "Insect/Pest",
+    "signs": {
+      "en": "White adults fly off and flat immature stages stay under leaves. Jassids move sideways and cause yellow or scorched margins.",
+      "kn": "ಬಿಳಿನೊಣ ಹಾರಿ ಮರಿಗಳು ಎಲೆಯ ಕೆಳಗೆ ಉಳಿಯುತ್ತವೆ. ಜಿಗಿಹುಳು ಅಡ್ಡವಾಗಿ ಚಲಿಸಿ ಎಲೆ ಅಂಚು ಹಳದಿ ಮಾಡುತ್ತದೆ.",
+      "hi": "सफेद मक्खी उड़ती है और चपटे शिशु नीचे रहते हैं। तेला तिरछा चलता है और किनारे झुलसते हैं।"
+    },
+    "action": {
+      "en": "Inspect several lower and middle leaves. Protect natural enemies and look for virus symptoms separately.",
+      "kn": "ಕೆಳ ಮತ್ತು ಮಧ್ಯದ ಎಲೆ ನೋಡಿ. ಮಿತ್ರಕೀಟ ಉಳಿಸಿ. ವೈರಸ್ ಲಕ್ಷಣ ಪ್ರತ್ಯೇಕ ಪರೀಕ್ಷಿಸಿ.",
+      "hi": "नीचे और बीच की पत्तियाँ देखें। मित्रकीट बचाएँ और विषाणु के लक्षण अलग जाँचें।"
+    },
+    "guide": "https://www.agritech.tnau.ac.in/govt_schemes_services/aas/brinjal_ex.html",
+    "rates": [
+      {
+        "target": {
+          "en": "Whitefly · Bemisia tabaci",
+          "kn": "ಬಿಳಿನೊಣ · Bemisia tabaci",
+          "hi": "सफेद मक्खी · Bemisia tabaci"
+        },
+        "formulation": "Cyantraniliprole 10.26% OD",
+        "method": "spray",
+        "amount": [
+          900
+        ],
+        "unit": "ml",
+        "water": [
+          500
+        ],
+        "phi": 3,
+        "reentry": 24,
+        "note": {
+          "en": "Only at a confirmed local pest threshold. Check crop stage and spray limits on the pack.",
+          "kn": "ಸ್ಥಳೀಯ ಕೀಟ ಹಾನಿ ಮಿತಿ ತಲುಪಿದರೆ ಮಾತ್ರ. ಹಂತ ಮತ್ತು ಸಿಂಪಡಣೆ ಮಿತಿ ಲೇಬಲ್‌ನಲ್ಲಿ ನೋಡಿ.",
+          "hi": "स्थानीय क्षति सीमा पर ही। फसल की अवस्था और छिड़काव सीमा लेबल पर जाँचें।"
+        },
+        "source": "https://ppqs.gov.in/sites/default/files/cyantraniliprole_10.26_od93ffmc_india_private_limited_1.pdf",
+        "reference": "PPQS"
+      }
+    ]
+  },
+  "brinjal/insect-pest-shoot-fruit-borer-aphids-leaf-miner": {
+    "cropName": "Brinjal (Eggplant)",
+    "issueName": "Shoot & Fruit Borer, Aphids, Leaf Miner",
+    "type": "Insect/Pest",
+    "signs": {
+      "en": "Drooping shoot tips or plugged fruit holes suggest a borer. Aphids form colonies and leaf miners leave winding pale tunnels.",
+      "kn": "ಬಾಡಿದ ಚಿಗುರು ಅಥವಾ ಮುಚ್ಚಿದ ಕಾಯಿ ತೂತು ಕೊರಕದ ಲಕ್ಷಣ. ಹೇನು ಗುಂಪಾಗಿ ಇರುತ್ತದೆ. ಎಲೆ ಸುರಂಗ ಹುಳು ಬಿಳಿ ಬಾಗಿದ ಗೆರೆ ಮಾಡುತ್ತದೆ.",
+      "hi": "झुकी टहनी या बंद छेद वाला फल छेदक का संकेत है। माहू समूह बनाता है और पत्ती सुरंगक टेढ़ी सफेद सुरंग छोड़ता है।"
+    },
+    "action": {
+      "en": "Clip bored shoots and collect damaged fruit. Check whether live pests are in shoots, on leaves or inside leaf mines.",
+      "kn": "ಕೊರೆದ ಚಿಗುರು ಕತ್ತರಿಸಿ ಬಾಧಿತ ಕಾಯಿ ತೆಗೆಯಿರಿ. ಕೀಟ ಯಾವ ಭಾಗದಲ್ಲಿದೆ ನೋಡಿ.",
+      "hi": "छिदी टहनियाँ काटें और खराब फल हटाएँ। जीवित कीट का स्थान जाँचें।"
+    },
+    "guide": "https://www.agritech.tnau.ac.in/crop_protection/brinjal/brinjal_1.html",
+    "rates": [
+      {
+        "target": {
+          "en": "Shoot and fruit borer, cotton aphid only",
+          "kn": "ಚಿಗುರು ಮತ್ತು ಕಾಯಿ ಕೊರಕ, ಹತ್ತಿ ಹೇನು ಮಾತ್ರ",
+          "hi": "केवल तना और फल छेदक, कपास माहू"
+        },
+        "formulation": "Cyantraniliprole 10.26% OD",
+        "method": "spray",
+        "amount": [
+          900
+        ],
+        "unit": "ml",
+        "water": [
+          500
+        ],
+        "phi": 3,
+        "reentry": 24,
+        "note": {
+          "en": "Only at a confirmed local pest threshold. Check crop stage and spray limits on the pack.",
+          "kn": "ಸ್ಥಳೀಯ ಕೀಟ ಹಾನಿ ಮಿತಿ ತಲುಪಿದರೆ ಮಾತ್ರ. ಹಂತ ಮತ್ತು ಸಿಂಪಡಣೆ ಮಿತಿ ಲೇಬಲ್‌ನಲ್ಲಿ ನೋಡಿ.",
+          "hi": "स्थानीय क्षति सीमा पर ही। फसल की अवस्था और छिड़काव सीमा लेबल पर जाँचें।"
+        },
+        "source": "https://ppqs.gov.in/sites/default/files/cyantraniliprole_10.26_od93ffmc_india_private_limited_1.pdf",
+        "reference": "PPQS"
+      }
+    ]
+  },
+  "okra_bhindi/insect-pest-aphids-jassids": {
+    "cropName": "Okra (Bhindi)",
+    "issueName": "Aphids & Jassids",
+    "type": "Insect/Pest",
+    "signs": {
+      "en": "Sticky tender shoots and curled tips suggest aphids. Yellow margins that curl and dry suggest jassids.",
+      "kn": "ಜಿಗುಟಾದ ಮುದುಡಿದ ತುದಿ ಹೇನು ಸೂಚಿಸುತ್ತದೆ. ಹಳದಿ ಅಂಚು ಮುದುಡಿ ಒಣಗಿದರೆ ಜಿಗಿಹುಳು ಇರಬಹುದು.",
+      "hi": "चिपचिपी मुड़ी कोंपल माहू और पीले मुड़ते सूखे किनारे तेला दर्शाते हैं।"
+    },
+    "action": {
+      "en": "Check leaf undersides for live insects and ladybirds. Confirm the pest and check the picking date before any spray.",
+      "kn": "ಎಲೆ ಕೆಳಗೆ ಕೀಟ ಮತ್ತು ಗುಲಗುಂಜಿ ಹುಳು ನೋಡಿ. ಸಿಂಪಡಣೆ ಮುನ್ನ ಕೀಟ ಹಾಗೂ ಕಾಯಿ ಕೀಳುವ ದಿನ ಖಚಿತಪಡಿಸಿ.",
+      "hi": "पत्तियों के नीचे कीट और मित्र भृंग देखें। छिड़काव से पहले कीट और तुड़ाई की तारीख जाँचें।"
+    },
+    "guide": "https://agritech.tnau.ac.in/crop_protection/bendi/bendi_8.html",
+    "rates": [
+      {
+        "target": {
+          "en": "Aphid · Aphis gossypii",
+          "kn": "ಹೇನು · Aphis gossypii",
+          "hi": "माहू · Aphis gossypii"
+        },
+        "formulation": "Cyantraniliprole 10.26% OD",
+        "method": "spray",
+        "amount": [
+          900
+        ],
+        "unit": "ml",
+        "water": [
+          500
+        ],
+        "phi": 3,
+        "reentry": 24,
+        "note": {
+          "en": "Only at a confirmed local pest threshold. Check crop stage and spray limits on the pack.",
+          "kn": "ಸ್ಥಳೀಯ ಕೀಟ ಹಾನಿ ಮಿತಿ ತಲುಪಿದರೆ ಮಾತ್ರ. ಹಂತ ಮತ್ತು ಸಿಂಪಡಣೆ ಮಿತಿ ಲೇಬಲ್‌ನಲ್ಲಿ ನೋಡಿ.",
+          "hi": "स्थानीय क्षति सीमा पर ही। फसल की अवस्था और छिड़काव सीमा लेबल पर जाँचें।"
+        },
+        "source": "https://ppqs.gov.in/sites/default/files/cyantraniliprole_10.26_od93ffmc_india_private_limited_1.pdf",
+        "reference": "PPQS"
+      }
+    ]
+  },
+  "cabbage/insect-pest-aphids": {
+    "cropName": "Cabbage",
+    "issueName": "Aphids",
+    "type": "Insect/Pest",
+    "signs": {
+      "en": "Grey waxy or green aphid clusters hide under curled leaves and between inner head leaves.",
+      "kn": "ಮೇಣದಂತಹ ಬೂದು ಅಥವಾ ಹಸಿರು ಹೇನು ಗುಂಪು ಮುದುಡಿದ ಎಲೆ ಮತ್ತು ಒಳಗಿನ ಎಲೆಗಳ ನಡುವೆ ಅಡಗಿರುತ್ತದೆ.",
+      "hi": "धूसर मोमी या हरे माहू मुड़ी पत्तियों के नीचे और पत्तागोभी की भीतरी परतों में छिपते हैं।"
+    },
+    "action": {
+      "en": "Check the heart and wrapper leaves before heads close. Preserve ladybirds and remove heavily infested residues after harvest.",
+      "kn": "ತಲೆ ಕಟ್ಟುವ ಮುನ್ನ ಮಧ್ಯ ಮತ್ತು ಹೊರ ಎಲೆ ನೋಡಿ. ಮಿತ್ರಕೀಟ ಉಳಿಸಿ. ಕೊಯ್ಲಿನ ಬಳಿಕ ಬಾಧಿತ ಅವಶೇಷ ತೆಗೆದುಹಾಕಿ.",
+      "hi": "सिर बनने से पहले बीच और बाहर की पत्तियाँ देखें। मित्र भृंग बचाएँ और रोगी अवशेष हटाएँ।"
+    },
+    "guide": "https://agritech.tnau.ac.in/crop_protection/colecrop/cole_7.html",
+    "rates": [
+      {
+        "target": {
+          "en": "Brevicoryne brassicae, Lipaphis erysimi",
+          "kn": "Brevicoryne brassicae, Lipaphis erysimi",
+          "hi": "Brevicoryne brassicae, Lipaphis erysimi"
+        },
+        "formulation": "Cyantraniliprole 10.26% OD",
+        "method": "spray",
+        "amount": [
+          600
+        ],
+        "unit": "ml",
+        "water": [
+          500
+        ],
+        "phi": 5,
+        "reentry": 24,
+        "note": {
+          "en": "Only at a confirmed local pest threshold. Check crop stage and spray limits on the pack.",
+          "kn": "ಸ್ಥಳೀಯ ಕೀಟ ಹಾನಿ ಮಿತಿ ತಲುಪಿದರೆ ಮಾತ್ರ. ಹಂತ ಮತ್ತು ಸಿಂಪಡಣೆ ಮಿತಿ ಲೇಬಲ್‌ನಲ್ಲಿ ನೋಡಿ.",
+          "hi": "स्थानीय क्षति सीमा पर ही। फसल की अवस्था और छिड़काव सीमा लेबल पर जाँचें।"
+        },
+        "source": "https://ppqs.gov.in/sites/default/files/cyantraniliprole_10.26_od93ffmc_india_private_limited_1.pdf",
+        "reference": "PPQS"
+      }
+    ]
+  },
+  "cabbage/insect-pest-diamondback-moth-cabbage-looper-spodoptera-litura": {
+    "cropName": "Cabbage",
+    "issueName": "Diamondback Moth, Cabbage Looper & Spodoptera litura",
+    "type": "Insect/Pest",
+    "signs": {
+      "en": "Diamondback larvae leave thin window patches and wriggle when disturbed. Loopers arch their bodies. Tobacco caterpillars scrape in groups.",
+      "kn": "ವಜ್ರಬೆನ್ನಿನ ಹುಳು ತೆಳು ಕಲೆ ಮಾಡಿ ಮುಟ್ಟಿದರೆ ಒದ್ದಾಡುತ್ತದೆ. ಲೂಪರ್ ಬಾಗುತ್ತದೆ. ತಂಬಾಕು ಹುಳು ಗುಂಪಾಗಿ ಕೆರೆಯುತ್ತದೆ.",
+      "hi": "हीरक पृष्ठ सूंडी पतली खिड़कियाँ बनाती और छूने पर छटपटाती है। लूपर कमान बनाती है। तंबाकू सूंडी झुंड में खाती है।"
+    },
+    "action": {
+      "en": "Inspect undersides and the developing head. Remove egg clusters. Confirm the species and avoid repeating the same insecticide group.",
+      "kn": "ಎಲೆ ಕೆಳಗೆ ಮತ್ತು ತಲೆ ಪರಿಶೀಲಿಸಿ. ಮೊಟ್ಟೆ ತೆಗೆದು ಜಾತಿ ಖಚಿತಪಡಿಸಿ. ಒಂದೇ ಔಷಧ ಗುಂಪು ಮರುಬಳಕೆ ತಪ್ಪಿಸಿ.",
+      "hi": "नीचे और बनती गोभी जाँचें। अंडे हटाएँ। प्रजाति पहचानें और एक ही कीटनाशी समूह न दोहराएँ।"
+    },
+    "guide": "https://agritech.tnau.ac.in/crop_protection/colecrop/cole_1.html",
+    "rates": [
+      {
+        "target": {
+          "en": "Diamondback moth and tobacco caterpillar only",
+          "kn": "ವಜ್ರಬೆನ್ನಿನ ಹುಳು ಮತ್ತು ತಂಬಾಕು ಹುಳು ಮಾತ್ರ",
+          "hi": "केवल हीरक पृष्ठ पतंगा और तंबाकू सूंडी"
+        },
+        "formulation": "Cyantraniliprole 10.26% OD",
+        "method": "spray",
+        "amount": [
+          600
+        ],
+        "unit": "ml",
+        "water": [
+          500
+        ],
+        "phi": 5,
+        "reentry": 24,
+        "note": {
+          "en": "Only at a confirmed local pest threshold. Check crop stage and spray limits on the pack.",
+          "kn": "ಸ್ಥಳೀಯ ಕೀಟ ಹಾನಿ ಮಿತಿ ತಲುಪಿದರೆ ಮಾತ್ರ. ಹಂತ ಮತ್ತು ಸಿಂಪಡಣೆ ಮಿತಿ ಲೇಬಲ್‌ನಲ್ಲಿ ನೋಡಿ.",
+          "hi": "स्थानीय क्षति सीमा पर ही। फसल की अवस्था और छिड़काव सीमा लेबल पर जाँचें।"
+        },
+        "source": "https://ppqs.gov.in/sites/default/files/cyantraniliprole_10.26_od93ffmc_india_private_limited_1.pdf",
+        "reference": "PPQS"
+      }
+    ]
+  },
+  "cauliflower/insect-pest-diamondback-moth-tobacco-caterpillar": {
+    "cropName": "Cauliflower",
+    "issueName": "Diamondback Moth & Tobacco Caterpillar",
+    "type": "Insect/Pest",
+    "signs": {
+      "en": "Tiny green larvae and window-like feeding under leaves suggest diamondback moth. Larger clustered feeders may be tobacco caterpillar.",
+      "kn": "ಎಲೆ ಕೆಳಗಿನ ಸಣ್ಣ ಹಸಿರು ಹುಳು ಮತ್ತು ತೆಳು ಕಲೆ ವಜ್ರಬೆನ್ನಿನ ಹುಳದ ಲಕ್ಷಣ. ಗುಂಪಿನ ದೊಡ್ಡ ಹುಳು ತಂಬಾಕು ಹುಳವಾಗಬಹುದು.",
+      "hi": "नीचे छोटी हरी सूंडी और झिल्ली जैसे निशान हीरक पृष्ठ पतंगे के संकेत हैं। बड़ी झुंड वाली तंबाकू सूंडी हो सकती है।"
+    },
+    "action": {
+      "en": "Check wrapper leaves and curds for droppings. Remove egg clusters and confirm the pest before treating a marketable curd.",
+      "kn": "ಹೊರ ಎಲೆ ಮತ್ತು ಹೂಕೋಸಿನಲ್ಲಿ ಹಿಕ್ಕೆ ನೋಡಿ. ಮೊಟ್ಟೆ ತೆಗೆದು ಕೀಟ ಖಚಿತಪಡಿಸಿ.",
+      "hi": "बाहरी पत्तियाँ और फूल में बीट देखें। अंडे हटाएँ और प्रजाति जाँचें।"
+    },
+    "guide": "https://agritech.tnau.ac.in/crop_protection/colecrop/cole_1.html",
+    "rates": [
+      {
+        "target": {
+          "en": "Diamondback moth · Plutella xylostella",
+          "kn": "ವಜ್ರಬೆನ್ನಿನ ಹುಳು · Plutella xylostella",
+          "hi": "हीरक पृष्ठ पतंगा · Plutella xylostella"
+        },
+        "formulation": "Spinosad 2.5% SC",
+        "method": "spray",
+        "amount": [
+          600,
+          700
+        ],
+        "unit": "ml",
+        "water": [
+          500
+        ],
+        "phi": 3,
+        "reentry": 24,
+        "note": {
+          "en": "Only at a confirmed local pest threshold. Check crop stage and spray limits on the pack.",
+          "kn": "ಸ್ಥಳೀಯ ಕೀಟ ಹಾನಿ ಮಿತಿ ತಲುಪಿದರೆ ಮಾತ್ರ. ಹಂತ ಮತ್ತು ಸಿಂಪಡಣೆ ಮಿತಿ ಲೇಬಲ್‌ನಲ್ಲಿ ನೋಡಿ.",
+          "hi": "स्थानीय क्षति सीमा पर ही। फसल की अवस्था और छिड़काव सीमा लेबल पर जाँचें।"
+        },
+        "source": "https://ppqs.gov.in/sites/default/files/spinosad_2.5_sc93fdow_agrosciences_india_p_ltd_1.pdf",
+        "reference": "PPQS"
+      }
+    ]
+  },
+  "onion/insect-pest-spodoptera-litura": {
+    "cropName": "Onion",
+    "issueName": "Spodoptera litura",
+    "type": "Insect/Pest",
+    "signs": {
+      "en": "Tobacco caterpillars scrape onion foliage and later chew ragged holes. Fine silvery streaks alone suggest thrips instead.",
+      "kn": "ತಂಬಾಕು ಹುಳು ಈರುಳ್ಳಿ ಎಲೆ ಕೆರೆದು ಅಸಮ ತೂತು ಮಾಡುತ್ತದೆ. ಬೆಳ್ಳಿ ಗೆರೆ ಮಾತ್ರ ಇದ್ದರೆ ಥ್ರಿಪ್ಸ್ ಇರಬಹುದು.",
+      "hi": "तंबाकू सूंडी प्याज की पत्ती खुरचकर टेढ़े छेद करती है। केवल चाँदी जैसी धारियाँ थ्रिप्स हो सकती हैं।"
+    },
+    "action": {
+      "en": "Check inside hollow leaves and near the soil after dusk. Remove egg clusters. Do not transfer an onion thrips dose to caterpillars.",
+      "kn": "ಸಂಜೆ ಟೊಳ್ಳಾದ ಎಲೆಯೊಳಗೆ ಮತ್ತು ನೆಲದ ಬಳಿ ನೋಡಿ. ಮೊಟ್ಟೆ ತೆಗೆಯಿರಿ. ಥ್ರಿಪ್ಸ್ ಪ್ರಮಾಣ ಹುಳಕ್ಕೆ ಬಳಸಬೇಡಿ.",
+      "hi": "शाम को खोखली पत्ती के भीतर और मिट्टी पास देखें। अंडे हटाएँ। थ्रिप्स की मात्रा सूंडी के लिए न लें।"
+    },
+    "guide": "https://www.dogr.res.in/images/onionagropedia/pestcal.pdf#page=1",
+    "rates": []
+  },
+  "onion/weed-grassy-broadleaf-weeds": {
+    "cropName": "Onion",
+    "issueName": "Grassy & Broadleaf Weeds",
+    "type": "Weed",
+    "signs": {
+      "en": "Grasses with narrow blades and broadleaf weeds crowd slow-growing onion transplants.",
+      "kn": "ಈರುಳ್ಳಿ ಸಸಿ ನಡುವೆ ಕಿರಿದಾದ ಹುಲ್ಲು ಮತ್ತು ಅಗಲ ಎಲೆಯ ಕಳೆ ಬೆಳೆಯುತ್ತದೆ.",
+      "hi": "धीमी बढ़ती प्याज के बीच पतली घास और चौड़ी पत्ती के खरपतवार उगते हैं।"
+    },
+    "action": {
+      "en": "Check the transplant date and identify grass species. Use shallow hand weeding near bulbs. A selective grass treatment leaves broadleaf weeds.",
+      "kn": "ನಾಟಿ ದಿನ ಮತ್ತು ಹುಲ್ಲಿನ ಜಾತಿ ನೋಡಿ. ಗೆಡ್ಡೆ ಹತ್ತಿರ ನಿಧಾನವಾಗಿ ಕಳೆ ತೆಗೆಯಿರಿ. ಹುಲ್ಲಿನ ಔಷಧ ಅಗಲ ಎಲೆ ಕಳೆ ತೆಗೆಯದು.",
+      "hi": "रोपाई की तारीख और घास की जाति पहचानें। कंद के पास हल्की निराई करें। घास की दवा चौड़ी पत्ती पर काम नहीं करती।"
+    },
+    "guide": "https://agritech.tnau.ac.in/agriculture/agri_weedmgt_horticrops_onion.html",
+    "rates": [
+      {
+        "target": {
+          "en": "Digitaria spp., Eleusine indica, Dactyloctenium aegyptium, Eragrostis spp.",
+          "kn": "Digitaria spp., Eleusine indica, Dactyloctenium aegyptium, Eragrostis spp.",
+          "hi": "Digitaria spp., Eleusine indica, Dactyloctenium aegyptium, Eragrostis spp."
+        },
+        "formulation": "Quizalofop ethyl 5% EC",
+        "method": "weed",
+        "amount": [
+          750,
+          1000
+        ],
+        "unit": "ml",
+        "water": [
+          375,
+          450
+        ],
+        "phi": 7,
+        "reentry": 24,
+        "note": {
+          "en": "Transplanted onion only, once 13–27 days after transplanting.",
+          "kn": "ನಾಟಿ ಈರುಳ್ಳಿಗೆ ಮಾತ್ರ. ನಾಟಿಯ 13–27 ದಿನ ಬಳಿಕ ಒಮ್ಮೆ.",
+          "hi": "केवल रोपी प्याज में रोपाई के 13–27 दिन बाद एक बार।"
+        },
+        "source": "https://ppqs.gov.in/sites/default/files/quizalofop_ethyl_5_ec93fcrystal_crop_protection_ltd_1.pdf",
+        "reference": "PPQS"
+      }
+    ]
+  },
+  "cucumber/fungal-downy-mildew": {
+    "cropName": "Cucumber",
+    "issueName": "Downy Mildew",
+    "type": "Fungal",
+    "signs": {
+      "en": "Yellow angular patches stop at the leaf veins. A grey-purple downy layer may show beneath them in a damp morning.",
+      "kn": "ಎಲೆ ನಾಳಗಳ ನಡುವೆ ಕೋನದ ಹಳದಿ ಕಲೆ ಮತ್ತು ತೇವದ ಬೆಳಗ್ಗೆ ಕೆಳಗೆ ಬೂದು ನೇರಳೆ ಪದರ ಕಾಣುತ್ತದೆ.",
+      "hi": "नसों के बीच कोणदार पीले धब्बे दिखते हैं। नम सुबह नीचे धूसर बैंगनी रोएँ दिख सकते हैं।"
+    },
+    "action": {
+      "en": "Inspect older leaves early in the day. Improve ventilation, irrigate at the base and remove badly affected leaves when dry.",
+      "kn": "ಬೆಳಗ್ಗೆ ಹಳೆಯ ಎಲೆ ನೋಡಿ. ಗಾಳಿಯಾಡಲು ಬಿಡಿ. ಬುಡಕ್ಕೆ ನೀರು ಹಾಕಿ. ಒಣ ಸಮಯದಲ್ಲಿ ಹಾನಿಯಾದ ಎಲೆ ತೆಗೆಯಿರಿ.",
+      "hi": "सुबह पुरानी पत्तियाँ देखें। हवा का रास्ता रखें, जड़ में पानी दें और सूखे समय बुरी पत्तियाँ हटाएँ।"
+    },
+    "guide": "https://agritech.tnau.ac.in/horticulture/pdf/tech_bulletin/national/IPM-Schedule-for-vegetables.pdf#page=50",
+    "rates": [
+      {
+        "target": null,
+        "formulation": "Azoxystrobin 4.8% + Chlorothalonil 40% SC",
+        "method": "litre",
+        "amount": [
+          3
+        ],
+        "unit": "ml",
+        "water": [
+          500
+        ],
+        "phi": 3,
+        "reentry": 24,
+        "note": {
+          "en": "At first signs. A second spray only if needed and permitted after 10–15 days.",
+          "kn": "ಮೊದಲ ಲಕ್ಷಣದಲ್ಲಿ. ಅಗತ್ಯ ಮತ್ತು ಅನುಮತಿ ಇದ್ದರೆ ಮಾತ್ರ 10–15 ದಿನದ ಬಳಿಕ ಎರಡನೇ ಸಿಂಪಡಣೆ.",
+          "hi": "पहले लक्षण पर। जरूरत और अनुमति हो तभी 10–15 दिन बाद दूसरी बार।"
+        },
+        "source": "https://ppqs.gov.in/sites/default/files/azoxystrobin_4.8_chlorothalonil_40.0_sc93fsyngenta_india_limited_1-merged.pdf",
+        "reference": "PPQS"
+      }
+    ]
+  },
+  "tea/insect-pest-red-spider-mite-tea-mosquito-bug": {
+    "cropName": "Tea",
+    "issueName": "Red Spider Mite & Tea Mosquito Bug",
+    "type": "Insect/Pest",
+    "signs": {
+      "en": "Bronzed mature leaves with tiny moving mites suggest red spider mite. Dark punctures and dried young shoots suggest tea mosquito bug.",
+      "kn": "ಹಳೆಯ ಎಲೆ ಕಂಚಾಗಿ ಸಣ್ಣ ನುಸಿ ಕಾಣುತ್ತದೆ. ಎಳೆ ಚಿಗುರಿನ ಕಪ್ಪು ಚುಕ್ಕೆ ಮತ್ತು ಒಣಗುವಿಕೆ ಚಹಾ ಸೊಳ್ಳೆ ತಿಗಣೆ ಸೂಚಿಸುತ್ತದೆ.",
+      "hi": "पुरानी पत्ती पर कांस्य रंग और छोटी माइट देखें। नई कोंपल पर काले बिंदु और सूखापन चाय मच्छर बग के संकेत हैं।"
+    },
+    "action": {
+      "en": "Inspect the plucking table and maintenance leaves separately. Confirm the estate’s current Tea Board programme, region, residue limits and plucking interval before treatment.",
+      "kn": "ಚಿಗುರು ಮತ್ತು ಹಳೆಯ ಎಲೆ ಬೇರೆ ನೋಡಿ. ಚಹಾ ಮಂಡಳಿ ನಿಯಮ, ಪ್ರದೇಶ, ಶೇಷ ಮಿತಿ ಹಾಗೂ ಕೊಯ್ಲಿನ ಅವಧಿ ಖಚಿತಪಡಿಸಿ.",
+      "hi": "नई और पुरानी पत्तियाँ अलग जाँचें। चाय बोर्ड के क्षेत्रीय नियम, अवशेष सीमा और तुड़ाई अंतराल जाँचें।"
+    },
+    "guide": "https://teaboard.gov.in/pdf/PPC_Version_19_April_2026_pdf9891.pdf#page=22",
+    "rates": [
+      {
+        "target": {
+          "en": "Red spider mite only",
+          "kn": "ಕೆಂಪು ಜೇಡ ನುಸಿ ಮಾತ್ರ",
+          "hi": "केवल लाल मकड़ी माइट"
+        },
+        "formulation": "Fenazaquin 10% EC",
+        "method": "spray",
+        "amount": [
+          1000
+        ],
+        "unit": "ml",
+        "water": [
+          400
+        ],
+        "phi": 7,
+        "reentry": null,
+        "note": {
+          "en": "Only the 400 L/ha water volume matches the Tea Board April 2026 code on page 22. Check the current estate programme before use.",
+          "kn": "ಏಪ್ರಿಲ್ 2026 ಚಹಾ ಮಂಡಳಿ ಸಂಹಿತೆ ಪುಟ 22ಕ್ಕೆ 400 L/ha ನೀರು ಮಾತ್ರ ಹೊಂದಿದೆ. ಬಳಕೆ ಮುನ್ನ ಪ್ರಸ್ತುತ ತೋಟದ ನಿಯಮ ಪರಿಶೀಲಿಸಿ.",
+          "hi": "चाय बोर्ड अप्रैल 2026 संहिता पृष्ठ 22 से केवल 400 L/ha पानी मेल खाता है। बाग के मौजूदा नियम जाँचें।"
+        },
+        "source": "https://www.jau.in/storage/document/dynamic_document/residue_insecticide_30092025_20251226_783.pdf",
+        "reference": "CIB&RC · 09/2025"
+      }
+    ]
+  },
+  "coffee/insect-pest-whiteflies-mealybugs-sucking-pests": {
+    "cropName": "Coffee",
+    "issueName": "Whiteflies, Mealybugs & Sucking Pests",
+    "type": "Insect/Pest",
+    "signs": {
+      "en": "Whiteflies scatter from leaf undersides. Cottony insects on nodes, roots or berries and ant trails suggest mealybugs. Sticky deposits can turn black.",
+      "kn": "ಎಲೆ ಕೆಳಗೆ ಬಿಳಿನೊಣ ಹಾರುತ್ತದೆ. ಗಂಟು, ಬೇರು ಅಥವಾ ಕಾಯಿಯಲ್ಲಿ ಹತ್ತಿಯಂತಹ ಕೀಟ ಮತ್ತು ಇರುವೆ ಸಾಲು ಹಿಟ್ಟಿನ ತಿಗಣೆ ಸೂಚಿಸುತ್ತದೆ.",
+      "hi": "सफेद मक्खी नीचे से उड़ती है। गाँठ, जड़ या फल पर रूई जैसे कीट और चींटियों की कतार मिलीबग का संकेत हैं।"
+    },
+    "action": {
+      "en": "Check roots, shoots and berries separately. Manage ant trails, regulate shade and conserve natural enemies. Ask the Coffee Board adviser to identify the species.",
+      "kn": "ಬೇರು, ಚಿಗುರು, ಕಾಯಿ ನೋಡಿ. ಇರುವೆ ನಿಯಂತ್ರಿಸಿ, ನೆರಳು ಸರಿಪಡಿಸಿ. ಕಾಫಿ ಮಂಡಳಿಯಿಂದ ಜಾತಿ ಖಚಿತಪಡಿಸಿ.",
+      "hi": "जड़, टहनी और फल अलग देखें। चींटियों और छाया का प्रबंधन करें। कॉफी बोर्ड से प्रजाति पहचानें।"
+    },
+    "guide": "https://www.agritech.tnau.ac.in/crop_protection/coffeepest/coffee_%204.html",
+    "rates": []
+  },
+  "coconut/insect-pest-white-grubs-termites": {
+    "cropName": "Coconut",
+    "issueName": "White Grubs & Termites",
+    "type": "Insect/Pest",
+    "signs": {
+      "en": "Yellowing and a thinning crown can follow root loss. Look for C-shaped white grubs by damaged roots or mud galleries on the palm.",
+      "kn": "ಬೇರು ಹಾನಿಯಿಂದ ಎಲೆ ಹಳದಿಯಾಗಿ ಗರಿ ಕಡಿಮೆಯಾಗಬಹುದು. ಬೇರು ಬಳಿ ಬಿಳಿ ಹುಳು ಅಥವಾ ಕಾಂಡದ ಮೇಲೆ ಮಣ್ಣಿನ ದಾರಿ ನೋಡಿ.",
+      "hi": "जड़ की हानि से पत्तियाँ पीली और मुकुट पतला हो सकता है। जड़ों में सफेद गिडार या तने पर मिट्टी की सुरंग देखें।"
+    },
+    "action": {
+      "en": "Inspect the basin without cutting roots. Remove dead woody debris and improve drainage. Get a palm-specific diagnosis before any soil application.",
+      "kn": "ಬೇರು ಕತ್ತರಿಸದೆ ಪಾತಿ ಪರಿಶೀಲಿಸಿ. ಸತ್ತ ಮರದ ಕಸ ತೆಗೆದು ನೀರು ಬಸಿಯಲು ಬಿಡಿ. ತೆಂಗಿಗೆ ತಜ್ಞರ ಸಲಹೆ ಪಡೆಯಿರಿ.",
+      "hi": "जड़ न काटें। थाला जाँचें, मृत लकड़ी हटाएँ और जल निकास सुधारें। विशेषज्ञ से पुष्टि कराएँ।"
+    },
+    "guide": "https://www.agritech.tnau.ac.in/crop_protection/coconut/crop_prot_crop_insect_oil_coconut_9.html",
+    "rates": []
+  },
+  "banana/fungal-fusarium-wilt-root-rot": {
+    "cropName": "Banana",
+    "issueName": "Fusarium Wilt & Root Rot",
+    "type": "Fungal",
+    "signs": {
+      "en": "Older leaves yellow from the edges and collapse around the pseudostem. Brown internal vessels can indicate Fusarium. Soft roots suggest rot.",
+      "kn": "ಹಳೆಯ ಎಲೆ ಅಂಚಿನಿಂದ ಹಳದಿಯಾಗಿ ಕಾಂಡದ ಸುತ್ತ ಬೀಳುತ್ತದೆ. ಕಂದು ನಾಳ ಸೊರಗು, ಮೃದು ಬೇರು ಕೊಳೆ ಸೂಚಿಸುತ್ತದೆ.",
+      "hi": "पुरानी पत्तियाँ किनारे से पीली होकर तने के चारों ओर झुकती हैं। अंदर भूरी नसें उकठे का संकेत हैं।"
+    },
+    "action": {
+      "en": "Keep soil, tools and suckers from the affected block separate. Ask for diagnosis, improve drainage and use clean planting material. Sprays cannot cure established vascular wilt.",
+      "kn": "ಮಣ್ಣು, ಉಪಕರಣ ಮತ್ತು ಮರಿಸಸಿ ಬೇರ್ಪಡಿಸಿ. ನೀರು ಬಸಿಯಲು ಬಿಡಿ. ಆರೋಗ್ಯಕರ ಸಸಿ ಬಳಸಿ. ನಾಳದ ಸೊರಗು ಸಿಂಪಡಣೆಯಿಂದ ವಾಸಿಯಾಗದು.",
+      "hi": "प्रभावित भाग की मिट्टी, औजार और पौधे अलग रखें। जल निकास और स्वस्थ पौध रखें। जमे हुए उकठे को स्प्रे ठीक नहीं करता।"
+    },
+    "guide": "https://www.agritech.tnau.ac.in/crop_protection/banana_diseases/crop_prot_crop%20diseases_fruits_banana_7.html",
+    "rates": []
+  },
+  "grape/fungal-downy-mildew-plasmopara-viticola": {
+    "cropName": "Grapes",
+    "issueName": "Downy Mildew (Plasmopara viticola)",
+    "type": "Fungal",
+    "signs": {
+      "en": "Oil-like yellow spots appear above leaves. White down develops below after humid nights. Flower clusters may brown and dry.",
+      "kn": "ಮೇಲೆ ಎಣ್ಣೆಯಂತಹ ಹಳದಿ ಕಲೆ, ತೇವದ ರಾತ್ರಿ ಬಳಿಕ ಕೆಳಗೆ ಬಿಳಿ ತುಪ್ಪಟ. ಹೂಗುಚ್ಛ ಕಂದಾಗಿ ಒಣಗಬಹುದು.",
+      "hi": "ऊपर तेल जैसे पीले धब्बे और नम रात बाद नीचे सफेद रोएँ दिखते हैं। फूल गुच्छे सूख सकते हैं।"
+    },
+    "action": {
+      "en": "Inspect after rain, open the canopy and avoid prolonged leaf wetness. Confirm export residue requirements before selecting a fungicide.",
+      "kn": "ಮಳೆ ಬಳಿಕ ನೋಡಿ. ಬಳ್ಳಿಗೆ ಗಾಳಿಯಾಡಲಿ. ಎಲೆ ತೇವ ಕಡಿಮೆ ಮಾಡಿ. ರಫ್ತು ಶೇಷ ಮಿತಿ ಖಚಿತಪಡಿಸಿ.",
+      "hi": "बारिश बाद देखें। बेल में हवा आने दें। पत्तियाँ देर तक गीली न रखें। निर्यात अवशेष सीमा जाँचें।"
+    },
+    "guide": "https://agritech.tnau.ac.in/crop_protection/grapes_diseases_1.html",
+    "rates": [
+      {
+        "target": null,
+        "formulation": "Azoxystrobin 8.3% + Mancozeb 66.7% WG",
+        "method": "spray",
+        "amount": [
+          1500
+        ],
+        "unit": "g",
+        "water": [
+          500,
+          750
+        ],
+        "phi": 21,
+        "reentry": 24,
+        "note": {
+          "en": "Adjust water for canopy within this range. Check export restrictions and maximum sprays on the pack.",
+          "kn": "ಬಳ್ಳಿಗೆ ತಕ್ಕಂತೆ ಈ ವ್ಯಾಪ್ತಿಯಲ್ಲಿ ನೀರು ಬಳಸಿ. ರಫ್ತು ನಿರ್ಬಂಧ ಮತ್ತು ಗರಿಷ್ಠ ಸಿಂಪಡಣೆ ನೋಡಿ.",
+          "hi": "बेल के अनुसार इस सीमा में पानी रखें। निर्यात प्रतिबंध और अधिकतम छिड़काव जाँचें।"
+        },
+        "source": "https://ppqs.gov.in/sites/default/files/azoxystrobin_8.3_mancozeb_66.7_wg93fupl_limited_1-merged.pdf",
+        "reference": "PPQS"
+      }
+    ]
+  },
+  "grape/fungal-powdery-mildew": {
+    "cropName": "Grapes",
+    "issueName": "Powdery Mildew",
+    "type": "Fungal",
+    "signs": {
+      "en": "Grey-white powder lies on leaves, shoots or berries. Infected berries may show a net of scars or split open.",
+      "kn": "ಎಲೆ, ಚಿಗುರು ಮತ್ತು ದ್ರಾಕ್ಷಿ ಕಾಯಿಯಲ್ಲಿ ಬಿಳಿ ಬೂದಿ ಪದರ. ಕಾಯಿ ಜಾಲದಂತೆ ಗಾಯವಾಗಿ ಬಿರಿಯಬಹುದು.",
+      "hi": "पत्ती, टहनी या दाने पर धूसर सफेद चूर्ण दिखता है। दानों में जालीदार दाग या दरार आ सकती है।"
+    },
+    "action": {
+      "en": "Look inside shaded bunches. Train the canopy for airflow and check export restrictions and the planned harvest date.",
+      "kn": "ನೆರಳಿನ ಗೊಂಚಲು ನೋಡಿ. ಬಳ್ಳಿಗೆ ಗಾಳಿಯಾಡಲಿ. ರಫ್ತು ನಿಯಮ ಹಾಗೂ ಕೊಯ್ಲಿನ ದಿನ ನೋಡಿ.",
+      "hi": "छायादार गुच्छे देखें। बेल खुली रखें। निर्यात नियम और कटाई की तारीख जाँचें।"
+    },
+    "guide": "https://agritech.tnau.ac.in/crop_protection/grapes_diseases_2.html",
+    "rates": [
+      {
+        "target": null,
+        "formulation": "Azoxystrobin 8.3% + Mancozeb 66.7% WG",
+        "method": "spray",
+        "amount": [
+          1500
+        ],
+        "unit": "g",
+        "water": [
+          500,
+          750
+        ],
+        "phi": 21,
+        "reentry": 24,
+        "note": {
+          "en": "Adjust water for canopy within this range. Check export restrictions and maximum sprays on the pack.",
+          "kn": "ಬಳ್ಳಿಗೆ ತಕ್ಕಂತೆ ಈ ವ್ಯಾಪ್ತಿಯಲ್ಲಿ ನೀರು ಬಳಸಿ. ರಫ್ತು ನಿರ್ಬಂಧ ಮತ್ತು ಗರಿಷ್ಠ ಸಿಂಪಡಣೆ ನೋಡಿ.",
+          "hi": "बेल के अनुसार इस सीमा में पानी रखें। निर्यात प्रतिबंध और अधिकतम छिड़काव जाँचें।"
+        },
+        "source": "https://ppqs.gov.in/sites/default/files/azoxystrobin_8.3_mancozeb_66.7_wg93fupl_limited_1-merged.pdf",
+        "reference": "PPQS"
+      }
+    ]
+  },
+  "mango/fungal-powdery-mildew": {
+    "cropName": "Mango",
+    "issueName": "Powdery Mildew",
+    "type": "Fungal",
+    "signs": {
+      "en": "White powder covers flower stalks, blossoms and tiny fruit. Flowers may dry and drop. Check for hoppers as another cause.",
+      "kn": "ಹೂಗೊಂಚಲು ಹಾಗೂ ಎಳೆಕಾಯಿಯಲ್ಲಿ ಬಿಳಿ ಪುಡಿ. ಹೂ ಒಣಗಿ ಉದುರಬಹುದು. ಜಿಗಿಹುಳು ಇದೆಯೇ ನೋಡಿ.",
+      "hi": "मंजरी, फूल और छोटे फल पर सफेद चूर्ण आता है। फूल सूखकर झड़ते हैं। फुदके भी देखें।"
+    },
+    "action": {
+      "en": "Inspect several panicles and improve canopy airflow. Avoid exposing bees and open bloom to sprays. Confirm the permitted stage on the pack.",
+      "kn": "ಹಲವು ಗೊಂಚಲು ನೋಡಿ ಗಾಳಿಯಾಡಲಿ. ಜೇನುನೊಣ ಮತ್ತು ಅರಳಿದ ಹೂವಿಗೆ ಸಿಂಪಡಣೆ ತಾಗದಂತೆ ಮಾಡಿ. ಹಂತ ಖಚಿತಪಡಿಸಿ.",
+      "hi": "कई मंजरियाँ देखें। हवा का रास्ता रखें। मधुमक्खी और खुले फूलों पर फुहार न पड़ने दें। लेबल की अवस्था जाँचें।"
+    },
+    "guide": "https://agritech.tnau.ac.in/crop_protection/mango_2.html",
+    "rates": [
+      {
+        "target": null,
+        "formulation": "Carbendazim 12% + Mancozeb 63% WP",
+        "method": "litre",
+        "amount": [
+          1.5
+        ],
+        "unit": "g",
+        "water": [],
+        "phi": 7,
+        "reentry": 24,
+        "note": {
+          "en": "0.15% formulation in water. Coverage depends on canopy. Protect bees and avoid open bloom.",
+          "kn": "ನೀರಿನಲ್ಲಿ 0.15% ಉತ್ಪನ್ನ. ಮರದ ಗಾತ್ರಕ್ಕೆ ತಕ್ಕ ನೀರು. ಜೇನುನೊಣ ಮತ್ತು ಅರಳಿದ ಹೂವಿಗೆ ತಾಗದಿರಲಿ.",
+          "hi": "पानी में 0.15% उत्पाद। पेड़ के फैलाव के अनुसार पानी। मधुमक्खी और खुले फूल बचाएँ।"
+        },
+        "source": "https://ppqs.gov.in/sites/default/files/carbendazim_12_mancozeb_63_wp93fupl_limited_1.pdf",
+        "reference": "PPQS"
+      }
+    ]
+  },
+  "mango/insect-pest-mango-hoppers": {
+    "cropName": "Mango",
+    "issueName": "Mango Hoppers",
+    "type": "Insect/Pest",
+    "signs": {
+      "en": "Wedge-shaped insects jump from disturbed panicles. Sticky honeydew, black sooty growth and flower drop can follow.",
+      "kn": "ಹೂಗೊಂಚಲು ಅಲುಗಿಸಿದರೆ ಜಿಗಿಹುಳು ಹಾರುತ್ತದೆ. ಜಿಗುಟು, ಕಪ್ಪು ಮಸಿ ಮತ್ತು ಹೂ ಉದುರುವಿಕೆ ಕಾಣಬಹುದು.",
+      "hi": "मंजरी हिलाने पर कील जैसे फुदके कूदते हैं। चिपचिपाहट, काली फफूंद और फूल झड़ना दिख सकता है।"
+    },
+    "action": {
+      "en": "Tap several panicles to count live hoppers. Protect pollinators and avoid spraying open flowers. Get the local action threshold.",
+      "kn": "ಹಲವು ಗೊಂಚಲು ತಟ್ಟಿ ಕೀಟ ಎಣಿಸಿ. ಜೇನುನೊಣ ಉಳಿಸಿ. ಅರಳಿದ ಹೂವಿಗೆ ಸಿಂಪಡಿಸಬೇಡಿ. ಕ್ರಮದ ಮಿತಿ ವಿಚಾರಿಸಿ.",
+      "hi": "कई मंजरियाँ थपथपाकर फुदके गिनें। परागणकर्ता बचाएँ। खुले फूल पर न छिड़कें। स्थानीय सीमा पूछें।"
+    },
+    "guide": "https://www.agritech.tnau.ac.in/horticulture/pdf/tech_bulletin/national/IPM-Mango-Revised-Sept2011.pdf#page=5",
+    "rates": [
+      {
+        "target": null,
+        "formulation": "Buprofezin 25% SC",
+        "method": "litre",
+        "amount": [
+          1,
+          2
+        ],
+        "unit": "ml",
+        "water": [],
+        "phi": 20,
+        "reentry": 24,
+        "note": {
+          "en": "5–15 L water per tree according to canopy. Confirm the flowering to fruiting stage. Avoid open bloom and bee activity.",
+          "kn": "ಮರದ ಗಾತ್ರಕ್ಕೆ 5–15 L ನೀರು ಪ್ರತಿ ಮರಕ್ಕೆ. ಹೂವಿನಿಂದ ಕಾಯಿ ಹಂತ ಖಚಿತಪಡಿಸಿ. ಹೂ ಅರಳಿದಾಗ ಅಥವಾ ಜೇನುನೊಣ ಇದ್ದಾಗ ಬೇಡ.",
+          "hi": "फैलाव अनुसार 5–15 L पानी प्रति पेड़। फूल से फल अवस्था जाँचें। खुले फूलों या मधुमक्खियों की मौजूदगी में न दें।"
+        },
+        "source": "https://ppqs.gov.in/sites/default/files/buprofezin_25_sc93frallis_india_limited_1.pdf",
+        "reference": "PPQS"
+      }
+    ]
+  },
+  "pomegranate/fungal-leaf-fruit-spot": {
+    "cropName": "Pomegranate",
+    "issueName": "Leaf & Fruit Spot",
+    "type": "Fungal",
+    "signs": {
+      "en": "Small dark leaf spots and sunken fruit lesions may be fungal. Oily lesions with cracks can indicate bacterial blight.",
+      "kn": "ಕಪ್ಪು ಎಲೆ ಚುಕ್ಕೆ ಮತ್ತು ಹಣ್ಣಿನಲ್ಲಿ ಕುಳಿತ ಗಾಯ ಶಿಲೀಂಧ್ರವಾಗಬಹುದು. ಎಣ್ಣೆಯಂತಹ ಬಿರುಕು ಬ್ಯಾಕ್ಟೀರಿಯಾ ಸೂಚಿಸಬಹುದು.",
+      "hi": "पत्तियों के गहरे धब्बे और फल के धँसे घाव फफूंद से हो सकते हैं। तैलीय फटे दाग जीवाणु झुलसा हो सकते हैं।"
+    },
+    "action": {
+      "en": "Have lesions checked before choosing a fungicide. Remove diseased fruit, keep tools clean and avoid splashing water between trees.",
+      "kn": "ಶಿಲೀಂಧ್ರನಾಶಕ ಆರಿಸುವ ಮುನ್ನ ಪರೀಕ್ಷಿಸಿ. ಹಾಳಾದ ಹಣ್ಣು ತೆಗೆದು ಉಪಕರಣ ಸ್ವಚ್ಛವಿಡಿ. ನೀರು ಚಿಮುಕಿಸಬೇಡಿ.",
+      "hi": "पहले जाँच कराएँ। रोगी फल हटाएँ, औजार साफ रखें और पेड़ों के बीच पानी के छींटे रोकें।"
+    },
+    "guide": "https://agritech.tnau.ac.in/crop_protection/pomegranate_2.html",
+    "rates": [
+      {
+        "target": {
+          "en": "Fungal leaf and fruit spots only",
+          "kn": "ಶಿಲೀಂಧ್ರದ ಎಲೆ ಮತ್ತು ಹಣ್ಣಿನ ಚುಕ್ಕೆ ಮಾತ್ರ",
+          "hi": "केवल फफूंद जनित पत्ती और फल धब्बे"
+        },
+        "formulation": "Metalaxyl-M 4% + Mancozeb 64% WP",
+        "method": "litre",
+        "amount": [
+          2.5
+        ],
+        "unit": "g",
+        "water": [],
+        "phi": 5,
+        "reentry": 24,
+        "note": {
+          "en": "At onset. The label lists 500 L/ha or a volume adjusted for tree age. Confirm before treating.",
+          "kn": "ಆರಂಭದಲ್ಲಿ. ಲೇಬಲ್‌ನಲ್ಲಿ 500 L/ha ಅಥವಾ ಮರದ ವಯಸ್ಸಿಗೆ ತಕ್ಕ ನೀರು. ಬಳಕೆ ಮುನ್ನ ಖಚಿತಪಡಿಸಿ.",
+          "hi": "शुरुआत में। लेबल पर 500 L/ha या पेड़ की आयु अनुसार पानी। पहले पुष्टि करें।"
+        },
+        "source": "https://ppqs.gov.in/sites/default/files/metalaxyl-m_4_mancozeb_64_wp93fsyngenta_india_limited_1.pdf",
+        "reference": "PPQS"
+      }
+    ]
+  },
+  "pomegranate/insect-pest-thrips-aphids": {
+    "cropName": "Pomegranate",
+    "issueName": "Thrips & Aphids",
+    "type": "Insect/Pest",
+    "signs": {
+      "en": "Thrips scar fruits near the crown and leave silver streaks. Aphids cluster on tender tips and leave sticky honeydew.",
+      "kn": "ಥ್ರಿಪ್ಸ್ ಹಣ್ಣಿನ ತುದಿಯ ಬಳಿ ಗಾಯ ಹಾಗೂ ಬೆಳ್ಳಿ ಗೆರೆ ಬಿಡುತ್ತದೆ. ಹೇನು ಚಿಗುರಿನಲ್ಲಿ ಗುಂಪಾಗಿ ಜಿಗುಟು ಬಿಡುತ್ತದೆ.",
+      "hi": "थ्रिप्स फल के मुकुट पास खरोंच और चाँदी की धारियाँ बनाते हैं। माहू नई कोंपल पर चिपचिपे समूह बनाते हैं।"
+    },
+    "action": {
+      "en": "Tap flowers over white paper and inspect curled tips. Identify one target before selecting a rate. Protect bees.",
+      "kn": "ಬಿಳಿ ಕಾಗದಕ್ಕೆ ಹೂ ತಟ್ಟಿ ಮುದುಡಿದ ತುದಿ ನೋಡಿ. ಪ್ರಮಾಣ ಆರಿಸುವ ಮುನ್ನ ಕೀಟ ಖಚಿತಪಡಿಸಿ. ಜೇನುನೊಣ ಉಳಿಸಿ.",
+      "hi": "सफेद कागज पर फूल थपथपाएँ। मुड़ी कोंपल देखें। मात्रा से पहले कीट पहचानें। मधुमक्खियाँ बचाएँ।"
+    },
+    "guide": "https://www.agritech.tnau.ac.in/crop_protection/pome_pest/pome_5.html",
+    "rates": [
+      {
+        "target": {
+          "en": "Thrips · Scirtothrips dorsalis",
+          "kn": "ಥ್ರಿಪ್ಸ್ · Scirtothrips dorsalis",
+          "hi": "थ्रिप्स · Scirtothrips dorsalis"
+        },
+        "formulation": "Cyantraniliprole 10.26% OD",
+        "method": "spray",
+        "amount": [
+          750
+        ],
+        "unit": "ml",
+        "water": [
+          1000
+        ],
+        "phi": 5,
+        "reentry": 24,
+        "note": {
+          "en": "Only at a confirmed local pest threshold. Check crop stage and spray limits on the pack.",
+          "kn": "ಸ್ಥಳೀಯ ಕೀಟ ಹಾನಿ ಮಿತಿ ತಲುಪಿದರೆ ಮಾತ್ರ. ಹಂತ ಮತ್ತು ಸಿಂಪಡಣೆ ಮಿತಿ ಲೇಬಲ್‌ನಲ್ಲಿ ನೋಡಿ.",
+          "hi": "स्थानीय क्षति सीमा पर ही। फसल की अवस्था और छिड़काव सीमा लेबल पर जाँचें।"
+        },
+        "source": "https://ppqs.gov.in/sites/default/files/cyantraniliprole_10.26_od93ffmc_india_private_limited_1.pdf",
+        "reference": "PPQS"
+      },
+      {
+        "target": {
+          "en": "Aphids · Aphis punicae",
+          "kn": "ಹೇನು · Aphis punicae",
+          "hi": "माहू · Aphis punicae"
+        },
+        "formulation": "Cyantraniliprole 10.26% OD",
+        "method": "spray",
+        "amount": [
+          900
+        ],
+        "unit": "ml",
+        "water": [
+          1000
+        ],
+        "phi": 5,
+        "reentry": 24,
+        "note": {
+          "en": "Only at a confirmed local pest threshold. Check crop stage and spray limits on the pack.",
+          "kn": "ಸ್ಥಳೀಯ ಕೀಟ ಹಾನಿ ಮಿತಿ ತಲುಪಿದರೆ ಮಾತ್ರ. ಹಂತ ಮತ್ತು ಸಿಂಪಡಣೆ ಮಿತಿ ಲೇಬಲ್‌ನಲ್ಲಿ ನೋಡಿ.",
+          "hi": "स्थानीय क्षति सीमा पर ही। फसल की अवस्था और छिड़काव सीमा लेबल पर जाँचें।"
+        },
+        "source": "https://ppqs.gov.in/sites/default/files/cyantraniliprole_10.26_od93ffmc_india_private_limited_1.pdf",
+        "reference": "PPQS"
+      }
+    ]
+  },
+  "apple/fungal-scab-fly-speck-bitter-rot": {
+    "cropName": "Apple",
+    "issueName": "Scab, Fly Speck & Bitter Rot",
+    "type": "Fungal",
+    "signs": {
+      "en": "Scab starts as olive velvety patches and turns corky. Flyspeck forms tiny black dots in groups. Bitter rot causes widening sunken lesions.",
+      "kn": "ಸ್ಕ್ಯಾಬ್‌ನಲ್ಲಿ ಆಲಿವ್ ಬಣ್ಣದ ಮೃದುವಾದ ಕಲೆ ಗಟ್ಟಿಯಾಗುತ್ತದೆ. ಫ್ಲೈಸ್ಪೆಕ್‌ನಲ್ಲಿ ಕಪ್ಪು ಚುಕ್ಕೆ ಗುಂಪು. ಕಹಿ ಕೊಳೆ ಕುಳಿತ ಗಾಯ ಮಾಡುತ್ತದೆ.",
+      "hi": "स्कैब में जैतूनी मखमली दाग खुरदरे हो जाते हैं। फ्लाईस्पेक में काले बिंदु समूह में और कड़वी सड़न में धँसे दाग फैलते हैं।"
+    },
+    "action": {
+      "en": "Identify the lesion type. Collect mummified fruit and fallen leaves. Check local orchard warnings and the harvest date.",
+      "kn": "ಗಾಯ ಗುರುತಿಸಿ. ಒಣ ಹಣ್ಣು ಮತ್ತು ಬಿದ್ದ ಎಲೆ ತೆಗೆಯಿರಿ. ತೋಟದ ಎಚ್ಚರಿಕೆ ಹಾಗೂ ಕೊಯ್ಲಿನ ದಿನ ನೋಡಿ.",
+      "hi": "दाग पहचानें। सूखे फल व गिरी पत्तियाँ हटाएँ। स्थानीय बाग चेतावनी और तुड़ाई तारीख जाँचें।"
+    },
+    "guide": "https://agritech.tnau.ac.in/crop_protection/apple_1.html",
+    "rates": [
+      {
+        "target": {
+          "en": "Apple scab only",
+          "kn": "ಸೇಬಿನ ಸ್ಕ್ಯಾಬ್ ಮಾತ್ರ",
+          "hi": "केवल सेब स्कैब"
+        },
+        "formulation": "Difenoconazole 25% EC",
+        "method": "litre100",
+        "amount": [
+          15
+        ],
+        "unit": "ml",
+        "water": [],
+        "phi": 14,
+        "reentry": 24,
+        "note": {
+          "en": "At first signs. A second spray only if needed and permitted after 10–15 days.",
+          "kn": "ಮೊದಲ ಲಕ್ಷಣದಲ್ಲಿ. ಅಗತ್ಯ ಮತ್ತು ಅನುಮತಿ ಇದ್ದರೆ ಮಾತ್ರ 10–15 ದಿನದ ಬಳಿಕ ಎರಡನೇ ಸಿಂಪಡಣೆ.",
+          "hi": "पहले लक्षण पर। जरूरत और अनुमति हो तभी 10–15 दिन बाद दूसरी बार।"
+        },
+        "source": "https://ppqs.gov.in/sites/default/files/difenoconazole_25_ec93fsyngenta_india_limited_1.pdf",
+        "reference": "PPQS"
+      }
+    ]
+  },
+  "apple/growth-regulator-post-harvest-ripening-control": {
+    "cropName": "Apple",
+    "issueName": "Post-Harvest Ripening Control",
+    "type": "Growth Regulator",
+    "signs": {
+      "en": "Softening and loss of green background colour may be normal ripening. Wet sunken spots, odour or mould suggest decay.",
+      "kn": "ಮೆದುವಾಗಿ ಹಸಿರು ಕಡಿಮೆಯಾಗುವುದು ಹಣ್ಣಾಗುವ ಸೂಚನೆ. ಒದ್ದೆ ಗಾಯ, ವಾಸನೆ ಅಥವಾ ಬೂಷ್ಟು ಕೊಳೆಯ ಲಕ್ಷಣ.",
+      "hi": "नरमी और हरे रंग का घटना पकने का संकेत है। गीले धँसे दाग, गंध या फफूंद सड़न बताते हैं।"
+    },
+    "action": {
+      "en": "Sort out damaged fruit. Check maturity, cultivar and storage temperature with a packhouse specialist. Ripening control is a storage decision, not a field spray.",
+      "kn": "ಹಾಳಾದ ಹಣ್ಣು ಬೇರ್ಪಡಿಸಿ. ತಳಿ, ಪಕ್ವತೆ ಮತ್ತು ಶೇಖರಣೆಯ ಉಷ್ಣತೆ ತಜ್ಞರೊಂದಿಗೆ ಪರಿಶೀಲಿಸಿ. ಹೊಲದಲ್ಲಿ ಸಿಂಪಡಿಸಬೇಡಿ.",
+      "hi": "खराब फल अलग करें। किस्म, परिपक्वता और तापमान भंडारण विशेषज्ञ से जाँचें। खेत में छिड़काव न करें।"
+    },
+    "guide": "https://extension.psu.edu/fruit-harvest-determining-apple-fruit-maturity-and-optimal-harvest-date",
+    "rates": []
+  },
+  "rose/fungal-powdery-mildew": {
+    "cropName": "Rose (Ornamental)",
+    "issueName": "Powdery Mildew",
+    "type": "Fungal",
+    "signs": {
+      "en": "White powder coats new leaves, stems and buds. Young leaves may twist and buds may open poorly.",
+      "kn": "ಹೊಸ ಎಲೆ, ಕಾಂಡ ಮತ್ತು ಮೊಗ್ಗಿನಲ್ಲಿ ಬಿಳಿ ಪುಡಿ. ಎಲೆ ತಿರುಚಿ ಮೊಗ್ಗು ಸರಿಯಾಗಿ ಅರಳದಿರಬಹುದು.",
+      "hi": "नई पत्तियों, तनों और कलियों पर सफेद चूर्ण दिखता है। पत्तियाँ मुड़ती और कलियाँ कम खुलती हैं।"
+    },
+    "action": {
+      "en": "Prune infected tips, space plants for airflow and avoid excess nitrogen. Confirm that the crop is ornamental only.",
+      "kn": "ಬಾಧಿತ ತುದಿ ಕತ್ತರಿಸಿ ಗಾಳಿಯಾಡಲು ಅಂತರ ಕೊಡಿ. ಅಧಿಕ ಸಾರಜನಕ ತಪ್ಪಿಸಿ. ಅಲಂಕಾರಿಕ ಗುಲಾಬಿಗೆ ಮಾತ್ರ.",
+      "hi": "रोगी सिरे काटें। हवा के लिए दूरी रखें। अधिक नाइट्रोजन न दें। केवल सजावटी गुलाब के लिए।"
+    },
+    "guide": "https://ipm.ucanr.edu/legacy_assets/pdf/pestnotes/pnpowderymildewornamentals.pdf#page=1",
+    "rates": [
+      {
+        "target": null,
+        "formulation": "Bupirimate 26.7% w/w EC",
+        "method": "spray",
+        "amount": [
+          4000
+        ],
+        "unit": "ml",
+        "water": [
+          1000
+        ],
+        "phi": 5,
+        "reentry": null,
+        "note": {
+          "en": "Ornamental roses only. Do not use these rates on flowers for food, flavouring or tea.",
+          "kn": "ಅಲಂಕಾರಿಕ ಗುಲಾಬಿಗೆ ಮಾತ್ರ. ಆಹಾರ ಅಥವಾ ಚಹಾಕ್ಕೆ ಬಳಸುವ ಹೂವಿಗೆ ಈ ಪ್ರಮಾಣ ಬೇಡ.",
+          "hi": "केवल सजावटी गुलाब। खाने, सुगंधित पेय या चाय के फूलों पर ये मात्राएँ न लें।"
+        },
+        "source": "https://eudyan.hp.gov.in/cms/media/gbzlmgt0/fungicides-registered-under-insecticide-registration-act-1968-upto-31-03-2025.pdf",
+        "reference": "CIB&RC · 03/2025"
+      }
+    ]
+  },
+  "rose/insect-pest-red-spider-mites-tetranychus-urticae": {
+    "cropName": "Rose (Ornamental)",
+    "issueName": "Red Spider Mites (Tetranychus urticae)",
+    "type": "Insect/Pest",
+    "signs": {
+      "en": "Fine pale stippling turns bronze. Check under leaves for fine webbing and tiny moving mites with two dark patches.",
+      "kn": "ಸಣ್ಣ ಬಿಳಿ ಚುಕ್ಕೆ ಕಂಚಿನ ಬಣ್ಣಕ್ಕೆ ತಿರುಗುತ್ತದೆ. ಎಲೆ ಕೆಳಗೆ ಜಾಲ ಮತ್ತು ಎರಡು ಕಪ್ಪು ಮಚ್ಚೆಯ ನುಸಿ ನೋಡಿ.",
+      "hi": "हल्के बिंदु कांस्य रंग में बदलते हैं। नीचे जाला और दो गहरे धब्बों वाली माइट देखें।"
+    },
+    "action": {
+      "en": "Use a hand lens and look for predators. Reduce dust and moisture stress. Treat only a confirmed infestation on ornamental roses.",
+      "kn": "ಭೂತಗನ್ನಡಿ ಬಳಸಿ ಮಿತ್ರ ನುಸಿ ನೋಡಿ. ಧೂಳು ಮತ್ತು ನೀರಿನ ಕೊರತೆ ಕಡಿಮೆ ಮಾಡಿ. ಅಲಂಕಾರಿಕ ಗುಲಾಬಿಗೆ ಮಾತ್ರ.",
+      "hi": "आवर्धक शीशे से मित्र माइट देखें। धूल और पानी की कमी घटाएँ। केवल सजावटी गुलाब में पुष्टि के बाद उपचार करें।"
+    },
+    "guide": "https://agritech.tnau.ac.in/crop_protection/rose/rose_4.html",
+    "rates": [
+      {
+        "target": {
+          "en": "Two-spotted mite · Tetranychus urticae",
+          "kn": "ಎರಡು ಮಚ್ಚೆ ನುಸಿ · Tetranychus urticae",
+          "hi": "दो धब्बों वाली माइट · Tetranychus urticae"
+        },
+        "formulation": "Bifenazate 50% WP",
+        "method": "spray",
+        "amount": [
+          750
+        ],
+        "unit": "g",
+        "water": [
+          3000
+        ],
+        "phi": null,
+        "reentry": null,
+        "note": {
+          "en": "Ornamental roses only. Do not use these rates on flowers for food, flavouring or tea.",
+          "kn": "ಅಲಂಕಾರಿಕ ಗುಲಾಬಿಗೆ ಮಾತ್ರ. ಆಹಾರ ಅಥವಾ ಚಹಾಕ್ಕೆ ಬಳಸುವ ಹೂವಿಗೆ ಈ ಪ್ರಮಾಣ ಬೇಡ.",
+          "hi": "केवल सजावटी गुलाब। खाने, सुगंधित पेय या चाय के फूलों पर ये मात्राएँ न लें।"
+        },
+        "source": "https://www.jau.in/storage/document/dynamic_document/residue_insecticide_30092025_20251226_783.pdf",
+        "reference": "CIB&RC · 09/2025"
+      }
+    ]
+  },
+  "stored_grains/storage-pest-rice-weevil-khapra-beetle-lesser-grain-borer": {
+    "cropName": "Stored Grains (Cereals, Millets, Pulses, Spices, Oilseeds)",
+    "issueName": "Rice Weevil, Khapra Beetle & Lesser Grain Borer",
+    "type": "Storage Pest",
+    "signs": {
+      "en": "Round kernel holes, dusty grain, beetles or hairy cast skins suggest storage insects. A grain sample is needed to identify the species.",
+      "kn": "ಕಾಳಿನ ದುಂಡು ತೂತು, ಪುಡಿ, ಜೀರುಂಡೆ ಅಥವಾ ಕೂದಲಿನ ಹಳೆ ಚರ್ಮ ಶೇಖರಣಾ ಕೀಟ ಸೂಚಿಸುತ್ತದೆ.",
+      "hi": "दाने में गोल छेद, चूर्ण, भृंग या रोएँदार केंचुल भंडारण कीट के संकेत हैं।"
+    },
+    "action": {
+      "en": "Isolate suspect stock and contact a licensed storage specialist. Never spray grain or attempt fumigation. Keep people out of any treated or suspect fumigation area.",
+      "kn": "ಧಾನ್ಯ ಬೇರ್ಪಡಿಸಿ ಪರವಾನಗಿ ಪಡೆದ ತಜ್ಞರನ್ನು ಸಂಪರ್ಕಿಸಿ. ಧಾನ್ಯಕ್ಕೆ ಸಿಂಪಡಣೆ ಅಥವಾ ಸ್ವತಃ ಧೂಮೀಕರಣ ಬೇಡ. ಧೂಮೀಕರಣ ಜಾಗಕ್ಕೆ ಹೋಗಬೇಡಿ.",
+      "hi": "खेप अलग रखें और लाइसेंसधारी विशेषज्ञ बुलाएँ। अनाज पर स्प्रे या स्वयं धूमन न करें। धूमन क्षेत्र से दूर रहें।"
+    },
+    "guide": "https://agritech.tnau.ac.in/crop_protection/crop_prot_crop_sto_insect_primary_pest_2.html",
+    "rates": []
+  },
+  "mulberry/mulberry-spot": {
+    "cropName": "Mulberry Leaves",
+    "issueName": "Leaf spot (Cercospora)",
+    "type": "Fungal",
+    "signs": {
+      "en": "Compare older leaves for expanding brown spots with pale centres.",
+      "kn": "ಹಳೆಯ ಎಲೆಗಳಲ್ಲಿ ತಿಳಿ ಮಧ್ಯದ ಕಂದು ಚುಕ್ಕೆ ನೋಡಿ.",
+      "hi": "पुरानी पत्ती पर हल्के केंद्र वाले भूरे दाग देखें।"
+    },
+    "action": {
+      "en": "Collect spotted and fallen leaves separately and reduce splash between rows. Keep affected leaves out of silkworm feed.",
+      "kn": "ಚುಕ್ಕೆ ಇರುವ ಮತ್ತು ಬಿದ್ದ ಎಲೆ ಬೇರ್ಪಡಿಸಿ. ನೀರು ಚಿಮುಕದಂತೆ ಮಾಡಿ. ರೇಷ್ಮೆ ಹುಳಕ್ಕೆ ಕೊಡಬೇಡಿ.",
+      "hi": "दागी और गिरी पत्तियाँ अलग करें। छींटे रोकें। ये पत्तियाँ रेशमकीट को न दें।"
+    },
+    "guide": "https://www.agritech.tnau.ac.in/sericulture/disese%20mgt_mulberry.html",
+    "rates": []
+  },
+  "mulberry/mulberry-mildew": {
+    "cropName": "Mulberry Leaves",
+    "issueName": "Mulberry powdery mildew",
+    "type": "Fungal",
+    "signs": {
+      "en": "Check both surfaces for irregular white powder, especially on mature leaves.",
+      "kn": "ಬಲಿತ ಎಲೆ ಎರಡೂ ಬದಿಯಲ್ಲಿ ಬಿಳಿ ಪುಡಿ ನೋಡಿ.",
+      "hi": "बड़ी पत्तियों के दोनों ओर सफेद चूर्ण देखें।"
+    },
+    "action": {
+      "en": "Separate affected leaf lots, thin crowded shoots and keep the canopy ventilated. Confirm any treatment and feeding interval with a sericulture officer.",
+      "kn": "ಬಾಧಿತ ಎಲೆ ಬೇರ್ಪಡಿಸಿ. ದಟ್ಟ ಚಿಗುರು ತೆಳುವಾಗಿಸಿ ಗಾಳಿಯಾಡಲು ಬಿಡಿ. ಆಹಾರ ನೀಡುವ ಅವಧಿ ರೇಷ್ಮೆ ಅಧಿಕಾರಿಯಿಂದ ಖಚಿತಪಡಿಸಿ.",
+      "hi": "रोगी पत्तियाँ अलग रखें। घनी टहनियाँ छाँटें। उपचार और खिलाने का अंतराल रेशम अधिकारी से पूछें।"
+    },
+    "guide": "https://www.agritech.tnau.ac.in/sericulture/disese%20mgt_mulberry.html",
+    "rates": []
+  },
+  "mulberry/mulberry-rust": {
+    "cropName": "Mulberry Leaves",
+    "issueName": "Leaf rust",
+    "type": "Fungal",
+    "signs": {
+      "en": "Look underneath older leaves for rusty, raised pinpoints.",
+      "kn": "ಹಳೆಯ ಎಲೆ ಕೆಳಗೆ ತುಕ್ಕಿನ ಬಣ್ಣದ ಗುಳ್ಳೆ ನೋಡಿ.",
+      "hi": "पुरानी पत्ती के नीचे जंग जैसे उभार देखें।"
+    },
+    "action": {
+      "en": "Remove affected leaves from feed lots and clear fallen foliage. Inspect neighbouring rows and prevent spray drift into the feed plot.",
+      "kn": "ಬಾಧಿತ ಎಲೆ ಆಹಾರದಿಂದ ಹೊರಗಿಡಿ. ಬಿದ್ದ ಎಲೆ ತೆಗೆಯಿರಿ. ಪಕ್ಕದ ಸಾಲು ನೋಡಿ. ಬೇರೆ ಸಿಂಪಡಣೆ ತಾಗದಿರಲಿ.",
+      "hi": "रोगी पत्तियाँ चारे से अलग करें। गिरी पत्तियाँ हटाएँ। पास की कतार देखें और स्प्रे की फुहार रोकें।"
+    },
+    "guide": "https://www.agritech.tnau.ac.in/sericulture/disese%20mgt_mulberry.html",
+    "rates": []
+  },
+  "mulberry/mulberry-tukra": {
+    "cropName": "Mulberry Leaves",
+    "issueName": "Tukra (pink mealybug)",
+    "type": "Insect/Pest",
+    "signs": {
+      "en": "Shortened shoots with curled leaves and pinkish waxy insects suggest tukra.",
+      "kn": "ಕುಬ್ಜ ಚಿಗುರು, ಮುದುಡಿದ ಎಲೆ ಮತ್ತು ಗುಲಾಬಿ ಕೀಟ ತುಕುರಾ ಸೂಚಿಸುತ್ತದೆ.",
+      "hi": "छोटी गाँठों वाली टहनी, मुड़ी पत्ती और गुलाबी मोमी कीट टुकड़ा के संकेत हैं।"
+    },
+    "action": {
+      "en": "Prune affected tips separately, check ant trails and preserve predators. Do not move infested shoots into the rearing room.",
+      "kn": "ಬಾಧಿತ ತುದಿ ಬೇರೆ ಕತ್ತರಿಸಿ. ಇರುವೆ ಸಾಲು ನೋಡಿ. ಮಿತ್ರಕೀಟ ಉಳಿಸಿ. ಬಾಧಿತ ಚಿಗುರನ್ನು ಹುಳು ಸಾಕಣೆ ಮನೆಗೆ ತರಬೇಡಿ.",
+      "hi": "प्रभावित सिरे अलग काटें। चींटियों की कतार देखें और मित्रकीट बचाएँ। संक्रमित टहनियाँ पालन कक्ष में न लाएँ।"
+    },
+    "guide": "https://www.agritech.tnau.ac.in/sericulture/pest%20mgt_mulberry.html",
+    "rates": []
+  }
+}
