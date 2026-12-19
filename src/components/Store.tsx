@@ -1,0 +1,394 @@
+'use client'
+import {
+  createContext,
+  useContext,
+  useEffect,
+  useState,
+  useRef,
+  useMemo,
+  type ReactNode,
+} from 'react'
+import Link from 'next/link'
+import { usePathname } from 'next/navigation'
+import {
+  MessageCircle,
+  ShoppingBag,
+  Globe2,
+  ChevronDown,
+  Menu,
+  X,
+  MapPin,
+  Phone,
+  Clock,
+  ShieldCheck,
+  CheckCircle2,
+  TriangleAlert,
+} from 'lucide-react'
+import { z } from 'zod'
+import en from '@/locales/en.json'
+import kn from '@/locales/kn.json'
+import hi from '@/locales/hi.json'
+import {
+  type Catalog,
+  type Language,
+  type Pickup,
+  type Product,
+  type Pair,
+  type Shop,
+  visibleCatalog,
+  restricted,
+  isCurrent,
+  packs,
+  phoneDigits,
+} from '@/types/agro'
+import { PickupDrawer } from './PickupDrawer'
+type Context = {
+  lang: Language
+  t: typeof en
+  setLang: (l: Language) => void
+  c: Catalog
+  local: boolean
+  shop: Shop
+  whatsappNumber: string
+  canDemo: boolean
+  saveLocal: (d: Catalog) => void
+  notify: (s: string, error?: boolean) => void
+  items: Pickup[]
+  update: (next: Pickup[]) => void
+  open: (state: boolean) => void
+  add: (product: Product, pair: Pair, pack: string) => void
+}
+const ctx = createContext<Context | null>(null)
+export function useStore() {
+  const store = useContext(ctx)
+  if (!store) throw Error('Missing Store')
+  return store
+}
+const savedItems = z
+  .array(
+    z.object({
+      product_id: z.string(),
+      crop_id: z.string(),
+      issue_id: z.string(),
+      pack: z.string(),
+      quantity: z.number().int().min(1).max(99),
+    }),
+  )
+  .max(25)
+const options = { en: 'English', kn: 'ಕನ್ನಡ', hi: 'हिन्दी' }
+export function Store({
+  initial,
+  local,
+  children,
+}: {
+  initial: Catalog
+  local: boolean
+  children: ReactNode
+}) {
+  const [lang, setLanguage] = useState<Language>('en'),
+    [items, setItems] = useState<Pickup[]>([]),
+    [opened, open] = useState(false),
+    [toast, show] = useState({ msg: '', error: false }),
+    [edits, setEdits] = useState<Catalog>(),
+    [canDemo, enable] = useState(false)
+  const timer = useRef<ReturnType<typeof setTimeout> | undefined>(undefined)
+  const notify = (msg: string, error = false) => {
+    clearTimeout(timer.current)
+    show({ msg, error })
+    timer.current = setTimeout(() => show({ msg: '', error: false }), 3800)
+  }
+  const t = { en, kn, hi }[lang]
+  const c = useMemo(() => visibleCatalog(edits || initial, local), [edits, initial, local])
+  const shop = c.shop_settings[0],
+    whatsappNumber = phoneDigits(
+      shop.whatsapp_number || process.env.NEXT_PUBLIC_WHATSAPP_NUMBER || '',
+    )
+  const key = 'pickup-v1-' + (local ? 'local' : process.env.NEXT_PUBLIC_SUPABASE_URL)
+  const setLang = (l: Language) => {
+    setLanguage(l)
+    document.documentElement.lang = l
+    try {
+      localStorage.setItem('language', l)
+    } catch {}
+  }
+  useEffect(() => {
+    const demo =
+      local &&
+      process.env.NEXT_PUBLIC_DEMO_ADMIN !== 'false' &&
+      ['localhost', '127.0.0.1', '[::1]'].includes(location.hostname)
+    enable(demo)
+    try {
+      const l = localStorage.getItem('language')
+      if (l === 'kn' || l === 'hi' || l === 'en') setLang(l)
+      const data = savedItems.safeParse(JSON.parse(localStorage.getItem(key) || '[]'))
+      if (data.success) setItems(data.data)
+      if (demo) {
+        const saved = localStorage.getItem('preview-v1')
+        if (saved) {
+          const previous = JSON.parse(saved) as Catalog
+          if (!localStorage.getItem('contact-defaults-v2')) {
+            const settings = previous.shop_settings[0]
+            settings.owner_name ||= initial.shop_settings[0].owner_name
+            settings.whatsapp_number ||= initial.shop_settings[0].whatsapp_number
+            localStorage.setItem('preview-v1', JSON.stringify(previous))
+            localStorage.setItem('contact-defaults-v2', '1')
+          }
+          setEdits(previous)
+        }
+      }
+    } catch {}
+  }, [key, local, initial])
+  const saveLocal = (d: Catalog) => {
+    if (!canDemo) return
+    localStorage.setItem('preview-v1', JSON.stringify(d))
+    localStorage.setItem('contact-defaults-v2', '1')
+    setEdits(d)
+  }
+  const update = (next: Pickup[]) => {
+    setItems(next)
+    try {
+      localStorage.setItem(key, JSON.stringify(next))
+    } catch {
+      notify('Storage unavailable', true)
+    }
+  }
+  const add = (p: Product, pair: Pair, pack: string) => {
+    if (
+      restricted(p) ||
+      p.is_banned ||
+      (!local && (!isCurrent(p) || !p.in_stock)) ||
+      (packs(p).length && !packs(p).includes(pack))
+    )
+      return
+    const row = {
+      product_id: p.id,
+      crop_id: pair.crop_id,
+      issue_id: pair.issue_id,
+      pack,
+      quantity: 1,
+    }
+    const i = items.findIndex(
+      (x) =>
+        x.product_id === p.id &&
+        x.crop_id === row.crop_id &&
+        x.issue_id === row.issue_id &&
+        x.pack === pack,
+    )
+    if (i < 0 && items.length >= 25) {
+      open(true)
+      return
+    }
+    update(
+      i < 0
+        ? [...items, row]
+        : items.map((x, j) => (i === j ? { ...x, quantity: Math.min(x.quantity + 1, 99) } : x)),
+    )
+    notify(t.added)
+    open(true)
+  }
+  return (
+    <ctx.Provider
+      value={{
+        t,
+        c,
+        shop,
+        local,
+        canDemo,
+        lang,
+        setLang,
+        notify,
+        items,
+        open,
+        update,
+        add,
+        saveLocal,
+        whatsappNumber,
+      }}
+    >
+      <Navbar />
+      <main>{children}</main>
+      <Footer />
+      {opened && <PickupDrawer />}
+      {toast.msg && (
+        <div className={'toast ' + (toast.error ? 'bad' : '')} role="status">
+          {toast.error ? <TriangleAlert /> : <CheckCircle2 />}
+          {toast.msg}
+        </div>
+      )}
+    </ctx.Provider>
+  )
+}
+export function Brand() {
+  const { shop } = useStore()
+  return (
+    <Link className="brand" href="/">
+      <img alt="" width="41" height="41" src="/mark.svg" />
+      <span>
+        {shop.shop_name === 'KrishiCare' ? (
+          <>
+            Krishi<em>Care</em>
+          </>
+        ) : (
+          shop.shop_name
+        )}
+      </span>
+    </Link>
+  )
+}
+export function LanguageToggle() {
+  const { lang, setLang, t } = useStore()
+  return (
+    <label className="lang">
+      <Globe2 size={18} />
+      <span>{options[lang]}</span>
+      <ChevronDown size={14} />
+      <select
+        aria-label={t.language}
+        value={lang}
+        onChange={(e) => setLang(e.target.value as Language)}
+      >
+        {Object.entries(options).map(([key, name]) => (
+          <option key={key} value={key}>
+            {name}
+          </option>
+        ))}
+      </select>
+    </label>
+  )
+}
+export function Navbar() {
+  const { t, items, open, shop, whatsappNumber } = useStore(),
+    [menu, toggle] = useState(false),
+    path = usePathname()
+  const links = [
+    ['/', t.doctor],
+    ['/crops', t.crops],
+    ['/products', t.products],
+    ['/calculator', t.calc],
+    ['/safety', t.safety],
+  ]
+  useEffect(() => toggle(false), [path])
+  return (
+    <header>
+      <div className="wrap nav">
+        <Brand />
+        <nav className={menu ? 'expanded' : ''}>
+          {links.map(([url, title]) => (
+            <Link
+              key={url}
+              onClick={() => toggle(false)}
+              href={url}
+              aria-current={path === url || path.startsWith(url + '/') ? 'page' : undefined}
+            >
+              {title}
+            </Link>
+          ))}
+        </nav>
+        <div className="actions">
+          {whatsappNumber && (
+            <a
+              className="chatShop"
+              target="_blank"
+              rel="noreferrer"
+              href={'https://wa.me/' + whatsappNumber}
+              title={'WhatsApp · ' + shop.owner_name}
+              aria-label={'WhatsApp · ' + shop.owner_name}
+            >
+              <MessageCircle size={20} />
+            </a>
+          )}
+          {!whatsappNumber && shop.phone && (
+            <a className="call" aria-label={shop.phone} href={'tel:' + shop.phone}>
+              <Phone size={18} />
+            </a>
+          )}
+          <LanguageToggle />
+          <button
+            className="btn pickup"
+            aria-label={t.pickup}
+            onClick={() => {
+              toggle(false)
+              open(true)
+            }}
+          >
+            <ShoppingBag size={18} />
+            <span>{t.pickup}</span>
+            <b>{items.reduce((n, i) => n + i.quantity, 0)}</b>
+          </button>
+          <button
+            className="hamb"
+            aria-label="Menu"
+            aria-expanded={menu}
+            onClick={() => toggle(!menu)}
+          >
+            {menu ? <X /> : <Menu />}
+          </button>
+        </div>
+      </div>
+    </header>
+  )
+}
+export function Footer() {
+  const { shop: s, t, whatsappNumber } = useStore()
+  return (
+    <footer>
+      <div className="wrap">
+        <div className="foot">
+          <div>
+            <Brand />
+            <p>{s.owner_name}</p>
+            {whatsappNumber && (
+              <a
+                className="footChat"
+                href={'https://wa.me/' + whatsappNumber}
+                rel="noreferrer"
+                target="_blank"
+              >
+                <MessageCircle /> WhatsApp · +91 {whatsappNumber.slice(2, 7)}{' '}
+                {whatsappNumber.slice(7)}
+              </a>
+            )}
+            <p>
+              {t.license} · {s.license_number || t.missing}
+            </p>
+            <p>GSTIN · {s.gstin || t.missing}</p>
+          </div>
+          <div>
+            <p>
+              <MapPin />
+              {s.address || t.missing}
+            </p>
+            <p>
+              <Clock />
+              {s.opening_hours || t.missing}
+            </p>
+            {s.phone && (
+              <a href={'tel:' + s.phone}>
+                <Phone />
+                {s.phone}
+              </a>
+            )}{' '}
+            {s.maps_url.startsWith('https://') && (
+              <a href={s.maps_url} rel="noreferrer" target="_blank">
+                {t.maps}
+              </a>
+            )}
+          </div>
+          <div>
+            <Link href="/safety">
+              <ShieldCheck />
+              CIBRC · {t.safety}
+            </Link>
+            <p>{t.safe}</p>
+          </div>
+        </div>
+        <div className="emergency">
+          <span>
+            {t.poison} <a href="tel:1800116117">1800 116 117</a>
+          </span>
+          <Link href="/admin">{t.owner}</Link>
+        </div>
+      </div>
+    </footer>
+  )
+}

@@ -1,0 +1,474 @@
+.chatShop,
+.footChat,
+.discard,
+.quickCreate button,
+.pictureCount,
+.zoom,
+.issuePick,
+.photoNav,
+.photoNav button,
+.photoCaption,
+.photoCaption button,
+.adminItem,
+.photoUpload,
+.photoWell,
+.missingPhoto {
+  display: flex;
+  align-items: center;
+}
+.chatShop {
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  color: #126139;
+  background: #e9f8eb;
+  border-radius: 50%;
+}
+.chatShop:hover {
+  background: #d1f1db;
+}
+.footChat {
+  color: #c6efc6;
+  gap: 8px;
+}
+.catalogCopy {
+  white-space: pre-line;
+  overflow-wrap: anywhere;
+  max-width: 82ch;
+  color: #40584c;
+}
+.summaryCopy,
+.adminItem p {
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+.productPhoto {
+  width: 100%;
+  height: 185px;
+  background: #f5f8f4;
+  border-radius: 12px;
+  object-fit: contain;
+}
+.largePhoto {
+  height: 300px;
+}
+.issue.panel,
+.issueDetail {
+  padding: 0;
+  display: flex;
+  min-width: 0;
+}
+.issueSelect {
+  flex-direction: column;
+  align-items: stretch;
+  isolation: isolate;
+}
+.issueInfo {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  gap: 10px;
+  align-items: start;
+}
+.issue .issueInfo h3 {
+  margin: 0;
+  letter-spacing: -0.02em;
+}
+.issueSelect .issueInfo {
+  padding: 18px 19px;
+}
+.issueInfo p {
+  font-size: 14px;
+}
+.issueDetail {
+  align-items: center;
+  gap: 24px;
+  margin: 12px 0 24px;
+}
+.issueDetail .issueMedia {
+  width: min(39%, 315px);
+  flex-shrink: 0;
+}
+.issueDetail .issueInfo {
+  max-width: 620px;
+}
+.issuePick {
+  font-weight: 650;
+  font-size: 14px;
+  justify-content: space-between;
+  width: 100%;
+  border-top: 1px solid var(--line);
+  padding: 14px 0 0;
+  margin-top: auto;
+  color: #126239;
+}
+.issuePick:after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border-radius: 16px;
+  z-index: 0;
+}
+.guideLink,
+.issueMedia {
+  position: relative;
+  z-index: 1;
+  min-width: 0;
+}
+.issueMedia {
+  margin: 0;
+  background: #f7f9f6;
+  border-radius: 15px 15px 0 0;
+  border-bottom: 1px solid #e3eae3;
+}
+.issueDetail .issueMedia {
+  border: 1px solid #dfebdf;
+  border-radius: 15px;
+}
+.sample {
+  display: block;
+  width: 100%;
+  aspect-ratio: 1.82;
+  overflow: hidden;
+  border-radius: 15px 15px 0 0;
+  background: #eef5ed;
+  position: relative;
+  cursor: zoom-in;
+}
+.sample img,
+.sample .missingPhoto {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.sample:has(.missingPhoto) {
+  aspect-ratio: auto;
+  height: 108px;
+}
+.sample.diagram img {
+  object-fit: contain;
+}
+.sample img {
+  transition: transform 0.2s ease-in-out;
+}
+.sample:hover img {
+  transform: scale(1.025);
+}
+.zoom,
+.pictureCount {
+  position: absolute;
+  right: 12px;
+  top: 12px;
+  color: white;
+  box-shadow: 0 2px 6px #102c2026;
+  background: #123627cf;
+  padding: 8px;
+  border-radius: 50%;
+}
+.pictureCount {
+  right: auto;
+  left: 12px;
+  border-radius: 18px;
+  font-size: 12px;
+  padding: 5px 10px;
+  font-weight: 650;
+}
+.photoCaption {
+  justify-content: space-between;
+  gap: 8px;
+  min-height: 32px;
+  padding: 9px 15px 0;
+  font-size: 13px;
+  font-weight: 650;
+  line-height: 1.3;
+  color: #405d48;
+}
+.photoCaption button,
+.photoNav button {
+  flex: none;
+  width: 32px;
+  height: 32px;
+  justify-content: center;
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: 50%;
+  color: var(--green);
+}
+.photoCaption button {
+  margin: -4px 0 -8px;
+}
+.credits {
+  padding: 2px 15px 10px;
+  font-size: 12px;
+  color: #596e5e;
+}
+.credits summary {
+  cursor: pointer;
+  width: max-content;
+}
+.credit {
+  font-size: 12px;
+  line-height: 1.5;
+  overflow-wrap: anywhere;
+  margin-top: 5px;
+}
+.credit a {
+  color: #15643e;
+  text-decoration: underline;
+}
+.gallery {
+  width: min(850px, 96vw);
+  max-height: 92dvh;
+}
+.gallery section {
+  padding: 20px;
+  background: white;
+}
+.inspection {
+  border-radius: 12px;
+  overflow: hidden;
+  background: #f2f6f2;
+}
+.inspection img {
+  height: auto;
+  max-height: 57dvh;
+  min-height: 175px;
+  display: block;
+  object-fit: contain;
+  width: 100%;
+}
+.gallery section > p {
+  font-size: 13px;
+}
+.photoNav {
+  justify-content: center;
+  gap: 16px;
+  font-size: 13px;
+}
+.missingPhoto {
+  flex-direction: column;
+  justify-content: center;
+  gap: 8px;
+  min-height: 88px;
+  color: #5a7566;
+  font-weight: 550;
+  font-size: 13px;
+}
+.quickCreate {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+}
+.quickCreate button {
+  color: #14532d;
+  justify-content: center;
+  gap: 9px;
+  padding: 16px;
+  border-radius: 13px;
+  background: #edf6ed;
+  border: 1px solid #d8e9dc;
+  font-weight: 650;
+}
+.quickCreate button:hover {
+  background: #d9efda;
+}
+.adminItem {
+  min-width: 0;
+  gap: 15px;
+  overflow-wrap: anywhere;
+}
+.adminItem img,
+.adminItem .missingPhoto {
+  width: 68px;
+  height: 60px;
+  min-height: 0;
+  flex-shrink: 0;
+  border-radius: 10px;
+  object-fit: cover;
+  background: #edf6ed;
+}
+.adminItem p {
+  font-size: 13px;
+  -webkit-line-clamp: 2;
+}
+.photoField {
+  border: 1px solid #d6e3d8;
+  border-radius: 14px;
+  padding: 12px 16px;
+  min-width: 0;
+  background: #fafcf9;
+}
+.photoField legend,
+.descriptionField {
+  color: var(--ink);
+  font-weight: 650;
+  font-size: 14px;
+}
+.photoField legend {
+  padding: 0 4px;
+}
+.photoUpload {
+  gap: 15px;
+}
+.photoWell {
+  flex: none;
+  justify-content: center;
+  width: 112px;
+  height: 95px;
+  border: 1px dashed #afc8b5;
+  border-radius: 12px;
+  overflow: hidden;
+  background: #f0f6ee;
+  color: #48815d;
+}
+.photoWell img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+.uploadButton {
+  position: relative;
+  font-size: 13px;
+  min-height: 40px;
+  padding: 8px 11px;
+  overflow: hidden;
+  cursor: pointer;
+}
+.uploadButton:focus-within {
+  outline: 2px solid #1e8443;
+}
+.uploadButton input[type='file'] {
+  opacity: 0;
+  position: absolute;
+  inset: 0;
+  height: 100%;
+  margin: 0;
+  cursor: pointer;
+}
+.uploadOptions {
+  min-width: 0;
+}
+.uploadOptions p,
+.photoField small,
+.descriptionField small {
+  font-size: 12px;
+  display: block;
+  margin-top: 4px;
+  overflow-wrap: anywhere;
+  font-weight: 460;
+  color: #586e5e;
+}
+.discard {
+  background: none;
+  gap: 4px;
+  color: #943a24;
+  font-size: 13px;
+  padding: 6px;
+}
+.urlLabel {
+  display: block;
+  font-size: 13px;
+  margin-top: 10px;
+}
+.descriptionField textarea {
+  min-height: 95px;
+  resize: vertical;
+}
+@media (max-width: 840px) {
+  .issueDetail .issueMedia {
+    width: 41%;
+  }
+  .adminItem img {
+    width: 48px;
+    height: 48px;
+  }
+}
+@media (max-width: 680px) {
+  .issueDetail {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 13px;
+  }
+  .issueDetail .issueMedia {
+    width: 100%;
+  }
+  .issueDetail .issueInfo {
+    padding: 0 2px;
+  }
+  .issueSelect .issueInfo {
+    padding: 16px;
+  }
+  .sample {
+    aspect-ratio: 1.9;
+  }
+  .chatShop {
+    width: 32px;
+    height: 32px;
+  }
+  .quickCreate button {
+    flex-direction: column;
+    padding: 12px 3px;
+    font-size: 13px;
+  }
+  .quickCreate {
+    gap: 7px;
+  }
+  .adminItem {
+    gap: 9px;
+  }
+  .photoField {
+    padding: 12px;
+  }
+  .photoWell {
+    width: 84px;
+    height: 88px;
+  }
+  .gallery section {
+    padding: 15px;
+  }
+  .gallery h3 {
+    font-size: 16px;
+  }
+  .admin .row .secondary {
+    padding: 10px;
+  }
+}
+@media (max-width: 440px) {
+  .nav:has(.chatShop) .brand {
+    font-size: 18px;
+    gap: 5px;
+  }
+  .nav:has(.chatShop) .lang {
+    font-size: 11px;
+    padding: 5px;
+  }
+  .nav:has(.chatShop) {
+    gap: 5px;
+  }
+  .nav:has(.chatShop) .brand span {
+    max-width: 104px;
+  }
+}
+@media (max-width: 365px) {
+  .nav:has(.chatShop) .brand {
+    font-size: 15px;
+  }
+  .nav:has(.chatShop) .brand img {
+    width: 26px;
+  }
+  .chatShop {
+    width: 25px;
+    background: transparent;
+  }
+  .nav:has(.chatShop) .brand span {
+    max-width: 80px;
+  }
+  .actions {
+    gap: 4px;
+  }
+}

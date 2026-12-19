@@ -1,0 +1,436 @@
+'use client'
+import { useEffect, useState, type FormEvent } from 'react'
+import { useRouter } from 'next/navigation'
+import { z } from 'zod'
+import { Plus, Pencil, LogOut, Lock } from 'lucide-react'
+import { database, readCatalog } from '@/lib/db'
+import { errorMessage, saveEditor, quickSave, type Editor } from '@/lib/admin'
+import { isCurrent, type Catalog, type Product, type Inquiry } from '@/types/agro'
+import { useStore } from './Store'
+import { references, smallPhoto } from '@/lib/references'
+import { Photo } from './Photo'
+import { EditForm, Fields, rapid } from './Editor'
+function AdminIssuePhoto({ issue, c }: { issue: Catalog['issues'][number]; c: Catalog }) {
+  const ref = c.crop_issues
+    .filter((row) => row.issue_id === issue.id)
+    .flatMap((u) => references(issue, u.crop_id))[0]
+  const url = issue.image_url || ref?.url
+  return url ? (
+    <Photo src={issue.image_url || smallPhoto(url)} backup={url} alt={issue.name} />
+  ) : null
+}
+const panels = ['Overview', 'Inventory', 'Crops', 'Issues', 'Inquiries', 'Shop settings']
+export function Admin() {
+  const { local, canDemo, saveLocal, notify, c } = useStore(),
+    router = useRouter()
+  const [data, show] = useState<Catalog>(),
+    [inquiries, list] = useState<Inquiry[]>([]),
+    [error, warn] = useState(''),
+    [busy, wait] = useState(false),
+    [panel, tab] = useState(0),
+    [editor, edit] = useState<Editor>(),
+    [query, search] = useState(''),
+    [stock, filter] = useState('All')
+  useEffect(() => {
+    if (local) return
+    const db = database()
+    let signedOut = false
+    const {
+      data: { subscription },
+    } = db.auth.onAuthStateChange((event) => {
+      if (event === 'SIGNED_OUT') {
+        show(undefined)
+        list([])
+        edit(undefined)
+        signedOut = true
+      } else if (event === 'SIGNED_IN') signedOut = false
+    })
+    db.auth.getSession().then(async ({ data: { session } }) => {
+      if (session && !signedOut) await login()
+    })
+    return () => subscription.unsubscribe()
+    // The dashboard checks the session once on mount and clears private state on sign out.
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [local])
+  async function login(e?: FormEvent<HTMLFormElement>) {
+    e?.preventDefault()
+    warn('')
+    wait(true)
+    try {
+      if (local) {
+        if (canDemo) show(JSON.parse(localStorage.getItem('preview-v1') || 'null') || c)
+        return
+      }
+      const db = database()
+      if (e) {
+        const credentials = z
+          .object({ email: z.string().trim().email(), password: z.string().min(1) })
+          .parse(Object.fromEntries(new FormData(e.currentTarget)))
+        const { error } = await db.auth.signInWithPassword(credentials)
+        if (error) throw error
+      }
+      const { data: admin, error } = await db.rpc('is_shop_admin')
+      if (error || !admin) {
+        await db.auth.signOut()
+        throw Error('This account does not have shop access.')
+      }
+      const [catalog, requests] = await Promise.all([
+        readCatalog(db),
+        db.from('inquiries').select('*').order('created_at', { ascending: false }).limit(100),
+      ])
+      if (requests.error) throw requests.error
+      show(catalog)
+      list(requests.data as Inquiry[])
+    } catch (e) {
+      warn(errorMessage(e))
+    } finally {
+      wait(false)
+    }
+  }
+  async function commit(save: () => Promise<Catalog>) {
+    wait(true)
+    warn('')
+    try {
+      const updated = await save()
+      if (local) saveLocal(updated)
+      else router.refresh()
+      show(updated)
+      edit(undefined)
+      notify('Changes saved')
+    } catch (err) {
+      warn(errorMessage(err))
+    } finally {
+      wait(false)
+    }
+  }
+  if (!data)
+    return (
+      <div className="wrap page">
+        <form onSubmit={login} className="panel stack max-w-md mx-auto">
+          <Lock className="text-forest" />
+          <h1>Shop admin</h1>
+          {local ? (
+            <p>
+              {canDemo
+                ? 'Preview mode. Changes stay in this browser and cannot publish products.'
+                : 'Connect Supabase to enable owner access.'}
+            </p>
+          ) : (
+            <>
+              <label>
+                Email
+                <input name="email" required type="email" autoComplete="username" />
+              </label>
+              <label>
+                Password
+                <input name="password" required type="password" autoComplete="current-password" />
+              </label>
+            </>
+          )}
+          {error && <p className="warn">{error}</p>}
+          <button disabled={busy || (local && !canDemo)} className="btn">
+            {local ? 'Open demo dashboard' : 'Sign in'}
+          </button>
+        </form>
+      </div>
+    )
+  const save = (e: FormEvent<HTMLFormElement>) => {
+    e.preventDefault()
+    const fields = new FormData(e.currentTarget)
+    const target = editor || { kind: 'shop' as const, item: data.shop_settings[0] }
+    commit(() => saveEditor(local, data, target, fields))
+  }
+  function change(p: Product, change: FormData | boolean) {
+    commit(() => quickSave(local, data!, p, change))
+  }
+  const contains = (v: string) => v.toLowerCase().includes(query.trim().toLowerCase())
+  const filtered = data.products.filter(
+    (p) =>
+      contains(
+        [p.active_ingredient, p.manufacturer, p.brand_name, p.category, p.cibrc_reg_no].join(' '),
+      ) &&
+      (stock === 'All' ||
+        (stock === 'In stock' && p.in_stock) ||
+        (stock === 'Out of stock' && !p.in_stock) ||
+        (stock === 'Draft' && !isCurrent(p))),
+  )
+  const active =
+    editor || (panel === 5 ? { kind: 'shop' as const, item: data.shop_settings[0] } : undefined)
+  return (
+    <div className="wrap page stack admin">
+      <div className="row">
+        <h1>Shop admin</h1>
+        <button
+          className="secondary"
+          onClick={async () => {
+            if (!local) await database().auth.signOut()
+            show(undefined)
+            list([])
+            tab(0)
+            edit(undefined)
+          }}
+        >
+          <LogOut size={16} />
+          Sign out
+        </button>
+      </div>
+      {local && (
+        <p className="notice">
+          Local preview · Edits stay in this browser. Registration checks and live reservations are
+          disabled.
+        </p>
+      )}
+      <div className="chips">
+        {panels.map((s, i) => (
+          <button
+            key={s}
+            aria-pressed={panel === i}
+            onClick={() => {
+              tab(i)
+              search('')
+              filter('All')
+              warn('')
+              edit(undefined)
+            }}
+          >
+            {s}
+          </button>
+        ))}
+      </div>
+      {!active && error && (
+        <p role="alert" className="warn">
+          {error}
+        </p>
+      )}
+      {panel === 0 && (
+        <div className="grid grid-cols-2 lg:grid-cols-4 gap-4">
+          {[
+            data.crops.length,
+            data.issues.length,
+            data.products.length,
+            data.products.filter((p) => !p.in_stock).length,
+          ].map((n, i) => (
+            <div className="panel" key={i}>
+              <p>{['Total crops', 'Diseases & issues', 'Products', 'Out of stock'][i]}</p>
+              <strong className="text-3xl">{n}</strong>
+            </div>
+          ))}
+        </div>
+      )}
+      {panel === 0 && (
+        <section className="quickCreate">
+          <button
+            onClick={() => {
+              tab(2)
+              edit({ kind: 'crop' })
+            }}
+          >
+            <Plus />
+            Add crop
+          </button>
+          <button
+            onClick={() => {
+              tab(3)
+              edit({ kind: 'issue' })
+            }}
+          >
+            <Plus />
+            Add issue
+          </button>
+          <button
+            onClick={() => {
+              tab(1)
+              edit({ kind: 'product' })
+            }}
+          >
+            <Plus />
+            Add product
+          </button>
+        </section>
+      )}
+      {(panel === 4 || panel === 0) && (
+        <section className="panel stack">
+          <div className="row">
+            <h2>Recent WhatsApp inquiries</h2>
+            {!local && (
+              <button className="secondary" disabled={busy} onClick={() => login()}>
+                Refresh
+              </button>
+            )}
+          </div>
+          {!inquiries.length ? (
+            <p>No inquiries yet.</p>
+          ) : (
+            inquiries.slice(0, panel === 0 ? 5 : 100).map((r) => (
+              <div className="line" key={r.id}>
+                <strong>
+                  {r.farmer_name} · {r.farmer_phone}
+                </strong>
+                <p>
+                  {r.crop_name} · {r.issue_name} · {r.quantity} × {r.product_name}
+                </p>
+                <small>
+                  {r.notes} ·{' '}
+                  {new Date(r.created_at!).toLocaleString('en-IN', { timeZone: 'Asia/Kolkata' })}
+                </small>
+              </div>
+            ))
+          )}
+        </section>
+      )}
+      {panel >= 1 && panel <= 3 && (
+        <div className="filters">
+          <input
+            type="search"
+            className="!w-auto flex-1"
+            placeholder="Search…"
+            value={query}
+            onChange={(e) => search(e.target.value)}
+          />
+          {panel === 1 && (
+            <select
+              aria-label="Inventory status"
+              value={stock}
+              onChange={(e) => filter(e.target.value)}
+            >
+              {['All', 'In stock', 'Out of stock', 'Draft'].map((s) => (
+                <option key={s}>{s}</option>
+              ))}
+            </select>
+          )}
+          <button
+            className="btn"
+            onClick={() => {
+              warn('')
+              edit(
+                panel === 1
+                  ? { kind: 'product' }
+                  : panel === 2
+                    ? { kind: 'crop' }
+                    : { kind: 'issue' },
+              )
+            }}
+          >
+            <Plus size={17} />
+            Add {['', 'product', 'crop', 'issue'][panel]}
+          </button>
+        </div>
+      )}
+      {panel === 1 && (
+        <>
+          <p>
+            Changing packaging, brand, registration or manufacturer returns a listing to draft.
+            Review it in Edit to publish again.
+          </p>
+          {!filtered.length && <p>No products found.</p>}
+          {filtered.map((p) => (
+            <form
+              key={p.id + JSON.stringify({ ...p, in_stock: undefined })}
+              className="panel stack"
+              onSubmit={(e) => {
+                e.preventDefault()
+                change(p, new FormData(e.currentTarget))
+              }}
+            >
+              <div className="row">
+                <div className="adminItem">
+                  {p.image_url && (
+                    <Photo src={p.image_url} alt={p.brand_name || p.active_ingredient} />
+                  )}
+                  <div>
+                    <h3>{p.active_ingredient}</h3>
+                    {p.description && <p>{p.description}</p>}
+                  </div>
+                </div>
+                <small>{p.is_banned ? 'Blocked' : isCurrent(p) ? 'Published' : 'Draft'}</small>
+              </div>
+              <div className="formGrid rapid">
+                <Fields keys={rapid} item={p} />
+              </div>
+              <div className="row flex-wrap">
+                <label className="tick">
+                  <input
+                    type="checkbox"
+                    checked={p.in_stock}
+                    disabled={busy || p.is_banned}
+                    onChange={(e) => change(p, e.target.checked)}
+                  />
+                  {p.in_stock ? 'In stock' : 'Out of stock'}
+                </label>
+                <div className="flex gap-2">
+                  <button
+                    className="secondary"
+                    type="button"
+                    onClick={() => {
+                      warn('')
+                      edit({ kind: 'product', item: p })
+                    }}
+                  >
+                    <Pencil size={16} />
+                    Edit
+                  </button>
+                  <button disabled={busy} className="btn">
+                    Save
+                  </button>
+                </div>
+              </div>
+            </form>
+          ))}
+        </>
+      )}
+      {panel === 2 &&
+        data.crops
+          .filter((x) => contains(x.name_en))
+          .map((x) => (
+            <div className="row panel" key={x.id}>
+              <div className="adminItem">
+                {x.image_url && <Photo src={x.image_url} alt={x.name_en} />}
+                <div>
+                  <strong>
+                    {x.name_en} · {x.category}
+                  </strong>
+                  {x.description && <p>{x.description}</p>}
+                </div>
+              </div>
+              <button className="secondary" onClick={() => edit({ kind: 'crop', item: x })}>
+                Edit
+              </button>
+            </div>
+          ))}
+      {panel === 3 &&
+        data.issues
+          .filter((x) => contains(x.name))
+          .map((x) => (
+            <div className="row panel" key={x.id}>
+              <div className="adminItem">
+                <AdminIssuePhoto issue={x} c={data} />
+                <strong>
+                  {x.name} · {x.type}
+                </strong>
+              </div>
+              <button className="secondary" onClick={() => edit({ kind: 'issue', item: x })}>
+                Edit
+              </button>
+            </div>
+          ))}
+      {active && (
+        <EditForm
+          c={data}
+          editor={active}
+          submit={save}
+          busy={busy}
+          local={local}
+          error={error}
+          close={
+            active.kind === 'shop'
+              ? undefined
+              : () => {
+                  edit(undefined)
+                  warn('')
+                }
+          }
+        />
+      )}
+    </div>
+  )
+}

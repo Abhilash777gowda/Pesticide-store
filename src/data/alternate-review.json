@@ -1,0 +1,98 @@
+[
+  {
+    "crop_id": "paddy_rice",
+    "issue": "Yellow Stem Borer, Leaf Folder & Gall Midge",
+    "active_ingredient": "Bacillus thuringiensis var. kurstaki (WP)",
+    "category": "Bio-Insecticide",
+    "dosage": "As per label claim (Leaf Folder)",
+    "phi_days": null
+  },
+  {
+    "crop_id": "maize",
+    "issue": "Stem Borer, Shoot Fly & Thrips",
+    "active_ingredient": "Carbofuran 3% CG",
+    "category": "Insecticide",
+    "dosage": "33.3 kg/ha (check current restriction status)",
+    "phi_days": null
+  },
+  {
+    "crop_id": "maize",
+    "issue": "Armyworm & Fall Armyworm",
+    "active_ingredient": "Bacillus thuringiensis var. kurstaki (WP)",
+    "category": "Bio-Insecticide",
+    "dosage": "As per label claim",
+    "phi_days": null
+  },
+  {
+    "crop_id": "soybean",
+    "issue": "Root Knot Nematode",
+    "active_ingredient": "Azadirachtin / Registered soil nematicide",
+    "category": "Bio-Nematicide",
+    "dosage": "As per label claim",
+    "phi_days": null
+  },
+  {
+    "crop_id": "cotton",
+    "issue": "Whitefly, Aphids, Jassids & Thrips",
+    "active_ingredient": "Diafenthiuron / Acetamiprid 20% SP",
+    "category": "Insecticide",
+    "dosage": "1000 g/ha in 500–750 L water (check exact formulation)",
+    "phi_days": 20
+  },
+  {
+    "crop_id": "sugarcane",
+    "issue": "White Grubs & Termites",
+    "active_ingredient": "Metarhizium anisopliae (Talc/WP)",
+    "category": "Bio-Insecticide",
+    "dosage": "Soil application",
+    "phi_days": null
+  },
+  {
+    "crop_id": "sugarcane",
+    "issue": "White Grubs & Termites",
+    "active_ingredient": "Beauveria bassiana",
+    "category": "Bio-Insecticide",
+    "dosage": "Soil drench",
+    "phi_days": null
+  },
+  {
+    "crop_id": "chilli",
+    "issue": "Thrips & Aphids",
+    "active_ingredient": "Acetamiprid 20% SP",
+    "category": "Insecticide",
+    "dosage": "50–100 g/ha in 500–600 L water",
+    "phi_days": 3
+  },
+  {
+    "crop_id": "chilli",
+    "issue": "Yellow Mite",
+    "active_ingredient": "Diafenthiuron / Registered Miticide",
+    "category": "Acaricide / Insecticide",
+    "dosage": "300–600 g/ha in 500–750 L water",
+    "phi_days": 5
+  },
+  {
+    "crop_id": "brinjal",
+    "issue": "Shoot & Fruit Borer",
+    "active_ingredient": "Bacillus thuringiensis var. kurstaki",
+    "category": "Bio-Insecticide",
+    "dosage": "As per label claim",
+    "phi_days": null
+  },
+  {
+    "crop_id": "tomato",
+    "issue": "Caterpillars & Sucking Pests",
+    "active_ingredient": "Bacillus thuringiensis var. kurstaki",
+    "category": "Bio-Insecticide",
+    "dosage": "As per label claim",
+    "phi_days": null
+  },
+  {
+    "crop_id": "tomato",
+    "issue": "Caterpillars & Sucking Pests",
+    "active_ingredient": "Azadirachtin (Neem-based EC)",
+    "category": "Bio-Insecticide",
+    "dosage": "As per label claim",
+    "phi_days": null
+  }
+]

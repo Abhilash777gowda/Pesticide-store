@@ -1,0 +1,1156 @@
+{
+  "fungal-blast-sheath-blight": {
+    "name": "Blast & Sheath Blight",
+    "items": [
+      {
+        "crops": [
+          "paddy_rice"
+        ],
+        "en": "Rice blast",
+        "hi": "धान का झोंका",
+        "kn": "ಬೆಂಕಿ ರೋಗ",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/b/b0/Rice_blast_symptoms.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Rice_blast_symptoms.jpg",
+        "author": "Donald Groth, Louisiana State University AgCenter, Bugwood.org",
+        "license": "Public domain",
+        "terms": "https://creativecommons.org/publicdomain/mark/1.0/"
+      },
+      {
+        "crops": [
+          "paddy_rice"
+        ],
+        "en": "Sheath blight lesions",
+        "hi": "शीथ ब्लाइट के निशान",
+        "kn": "ಕವಚ ಕೊಳೆ ಕಲೆಗಳು",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/1/15/RiceSheathArk.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:RiceSheathArk.jpg",
+        "author": "Peggy Greb, USDA Agricultural Research Service",
+        "license": "Public domain",
+        "terms": "https://creativecommons.org/publicdomain/mark/1.0/"
+      }
+    ]
+  },
+  "fungal-brown-leaf-spot": {
+    "name": "Brown Leaf Spot",
+    "items": [
+      {
+        "crops": [
+          "paddy_rice"
+        ],
+        "en": "Brown spot on rice",
+        "hi": "धान का भूरा धब्बा",
+        "kn": "ಭತ್ತದ ಕಂದು ಚುಕ್ಕೆ",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/9/9c/Cochliobolus_miyabeanus.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Cochliobolus_miyabeanus.jpg",
+        "author": "Donald Groth, Louisiana State University AgCenter",
+        "license": "CC BY 3.0 US",
+        "terms": "https://creativecommons.org/licenses/by/3.0/us/"
+      }
+    ]
+  },
+  "bacterial-bacterial-leaf-blight": {
+    "name": "Bacterial Leaf Blight",
+    "items": [
+      {
+        "crops": [
+          "paddy_rice"
+        ],
+        "en": "Bacterial leaf blight",
+        "hi": "जीवाणु पत्ती झुलसा",
+        "kn": "ಬ್ಯಾಕ್ಟೀರಿಯಾ ಎಲೆ ಅಂಗಮಾರಿ",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/b/b1/Bacterial_blight_of_rice.jpeg",
+        "source": "https://commons.wikimedia.org/wiki/File:Bacterial_blight_of_rice.jpeg",
+        "author": "Donald Groth, Louisiana State University AgCenter, Bugwood.org",
+        "license": "CC BY 3.0 US",
+        "terms": "https://creativecommons.org/licenses/by/3.0/us/"
+      }
+    ]
+  },
+  "insect-pest-brown-plant-hopper-bph-white-backed-plant-hopper-green-leaf-hopper": {
+    "name": "Brown Plant Hopper (BPH), White Backed Plant Hopper & Green Leaf Hopper",
+    "items": [
+      {
+        "crops": [
+          "paddy_rice"
+        ],
+        "en": "Brown planthopper",
+        "hi": "भूरा फुदका",
+        "kn": "ಕಂದು ಜಿಗಿಹುಳು",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Nilaparvata_lugens_-_Brown_planthopper_-_UGA5190055.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Nilaparvata_lugens_-_Brown_planthopper_-_UGA5190055.jpg",
+        "author": "Natasha Wright, Florida Department of Agriculture and Consumer Services, Bugwood.org",
+        "license": "CC BY 3.0 US",
+        "terms": "https://creativecommons.org/licenses/by/3.0/us/"
+      }
+    ]
+  },
+  "insect-pest-yellow-stem-borer-leaf-folder-gall-midge": {
+    "name": "Yellow Stem Borer, Leaf Folder & Gall Midge",
+    "items": [
+      {
+        "crops": [
+          "paddy_rice"
+        ],
+        "en": "Yellow stem borer",
+        "hi": "पीला तना छेदक",
+        "kn": "ಹಳದಿ ಕಾಂಡಕೊರಕ",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Rice_yellow_stem_borer.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Rice_yellow_stem_borer.jpg",
+        "author": "Md.Farhan Nabil",
+        "license": "CC BY-SA 4.0",
+        "terms": "https://creativecommons.org/licenses/by-sa/4.0/"
+      }
+    ]
+  },
+  "weed-grassy-broadleaf-weeds-transplanted-rice": {
+    "name": "Grassy & Broadleaf Weeds (Transplanted Rice)",
+    "items": [
+      {
+        "crops": [
+          "paddy_rice"
+        ],
+        "en": "Barnyard grass",
+        "hi": "सांवा घास",
+        "kn": "ಕಾಡು ಸಾಮೆ",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/3/39/Echinochloa_crusgalli_plant1_%286974480312%29.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Echinochloa_crusgalli_plant1_(6974480312).jpg",
+        "author": "Harry Rose from South West Rocks, Australia",
+        "license": "CC BY 2.0",
+        "terms": "https://creativecommons.org/licenses/by/2.0/"
+      }
+    ]
+  },
+  "fungal-loose-smut": {
+    "name": "Loose Smut",
+    "items": [
+      {
+        "crops": [
+          "wheat"
+        ],
+        "en": "Loose smut in wheat",
+        "hi": "गेहूँ का अनावृत कंडुआ",
+        "kn": "ಗೋಧಿಯ ಕಾಡಿಗೆ ರೋಗ",
+        "url": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1186%2Fs12870-020-02525-x/MediaObjects/12870_2020_2525_Fig1_HTML.png",
+        "source": "https://doi.org/10.1186/s12870-020-02525-x",
+        "author": "D. Thambugala, J. G. Menzies, R. E. Knox et al. · BMC Plant Biology 20, 314 (2020) · Fig. 1",
+        "license": "CC BY 4.0",
+        "terms": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      {
+        "crops": [
+          "barley"
+        ],
+        "en": "Loose smut in barley",
+        "hi": "जौ का अनावृत कंडुआ",
+        "kn": "ಬಾರ್ಲಿಯ ಕಾಡಿಗೆ ರೋಗ",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Ustilago_nuda_barley%2C_stuifbrand_op_gerst_%281%29.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Ustilago_nuda_barley%2C_stuifbrand_op_gerst_(1).jpg",
+        "author": "Rasbak",
+        "license": "CC BY-SA 3.0",
+        "terms": "https://creativecommons.org/licenses/by-sa/3.0/"
+      }
+    ]
+  },
+  "weed-phalaris-minor-broadleaf-weeds": {
+    "name": "Phalaris minor & Broadleaf Weeds",
+    "items": [
+      {
+        "crops": [
+          "wheat"
+        ],
+        "en": "Phalaris minor",
+        "hi": "गुल्ली डंडा",
+        "kn": "ಫಲಾರಿಸ್ ಮೈನರ್",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/f/f8/Phalaris_minor_in_Jalalpur%2C_Patiala_district_01.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Phalaris_minor_in_Jalalpur%2C_Patiala_district_01.jpg",
+        "author": "Satdeep Gill",
+        "license": "CC BY-SA 4.0",
+        "terms": "https://creativecommons.org/licenses/by-sa/4.0/"
+      }
+    ]
+  },
+  "fungal-soil-borne-diseases-root-rot-wilt": {
+    "name": "Soil-borne Diseases (Root Rot / Wilt)",
+    "items": [
+      {
+        "crops": [
+          "wheat"
+        ],
+        "en": "Take-all root disease",
+        "hi": "गेहूँ का टेक-ऑल रोग",
+        "kn": "ಗೋಧಿ ಬೇರು ರೋಗ",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/b/bf/Take-all.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Take-all.jpg",
+        "author": "William M. Brown Jr.",
+        "license": "CC BY 3.0 US",
+        "terms": "https://creativecommons.org/licenses/by/3.0/us/"
+      }
+    ]
+  },
+  "insect-pest-fall-armyworm-caterpillars": {
+    "name": "Fall Armyworm & Caterpillars",
+    "items": [
+      {
+        "crops": [
+          "maize"
+        ],
+        "en": "Fall armyworm damage",
+        "hi": "फॉल आर्मीवर्म से क्षति",
+        "kn": "ಫಾಲ್ ಆರ್ಮಿವರ್ಮ್ ಹಾನಿ",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/9/91/Zea_mays_damaged_by_Spodoptera_frugiperda_%28200218-0814%29.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Zea_mays_damaged_by_Spodoptera_frugiperda_(200218-0814).jpg",
+        "author": "Wee Hong",
+        "license": "CC BY-SA 4.0",
+        "terms": "https://creativecommons.org/licenses/by-sa/4.0/"
+      }
+    ]
+  },
+  "insect-pest-stem-borer-shoot-fly-thrips": {
+    "name": "Stem Borer, Shoot Fly & Thrips",
+    "items": [
+      {
+        "crops": [
+          "maize"
+        ],
+        "en": "Stem borer damage",
+        "hi": "तना छेदक से क्षति",
+        "kn": "ಕಾಂಡಕೊರಕ ಹಾನಿ",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Stem_Borer_Damage_on_Maize.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Stem_Borer_Damage_on_Maize.jpg",
+        "author": "சிகி பாரதி",
+        "license": "CC BY-SA 4.0",
+        "terms": "https://creativecommons.org/licenses/by-sa/4.0/"
+      }
+    ]
+  },
+  "weed-weeds": {
+    "name": "Weeds",
+    "items": [
+      {
+        "crops": [
+          "maize",
+          "tomato",
+          "potato"
+        ],
+        "en": "Spiny amaranth",
+        "hi": "काँटेदार चौलाई",
+        "kn": "ಮುಳ್ಳು ಹರಿವೆ",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/8/8b/Starr_080607-7239_Amaranthus_spinosus.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Starr_080607-7239_Amaranthus_spinosus.jpg",
+        "author": "Forest & Kim Starr",
+        "license": "CC BY 3.0",
+        "terms": "https://creativecommons.org/licenses/by/3.0/"
+      }
+    ]
+  },
+  "insect-pest-pod-borer": {
+    "name": "Pod Borer",
+    "items": [
+      {
+        "crops": [
+          "red_gram"
+        ],
+        "en": "Pod borer on pigeon pea",
+        "hi": "अरहर की फली का छेदक",
+        "kn": "ತೊಗರಿ ಕಾಯಿ ಕೊರಕ",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/2/29/Cotton_Bollworm%2C_Larva_01.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Cotton_Bollworm%2C_Larva_01.jpg",
+        "author": "Filo gèn'",
+        "license": "CC BY-SA 4.0",
+        "terms": "https://creativecommons.org/licenses/by-sa/4.0/"
+      }
+    ]
+  },
+  "fungal-fusarium-wilt-root-rot-collar-rot": {
+    "name": "Fusarium Wilt, Root Rot & Collar Rot",
+    "items": [
+      {
+        "crops": [
+          "red_gram"
+        ],
+        "en": "Fusarium wilt in pigeon pea",
+        "hi": "अरहर में उकठा",
+        "kn": "ತೊಗರಿ ಸೊರಗು ರೋಗ",
+        "url": "https://www.frontiersin.org/files/Articles/172780/xml-images/fpls-07-00253-g0001.webp",
+        "source": "https://doi.org/10.3389/fpls.2016.00253",
+        "author": "Sharma, Ghosh, Telangre, Rathore, Saifulla, Mahalinga, Saxena & Jain · Frontiers in Plant Science 7, 253 (2016) · Fig. 1",
+        "license": "CC BY 4.0",
+        "terms": "https://creativecommons.org/licenses/by/4.0/"
+      }
+    ]
+  },
+  "fungal-wilt-damping-off-root-rot": {
+    "name": "Wilt, Damping-off & Root Rot",
+    "items": [
+      {
+        "crops": [
+          "bengal_gram_black_green_gram"
+        ],
+        "en": "Root rot in chickpea",
+        "hi": "चने में जड़ सड़न",
+        "kn": "ಕಡಲೆ ಬೇರು ಕೊಳೆ",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Root_rot_in_cicer_arietinum_%28hydro-grown%29.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Root_rot_in_cicer_arietinum_(hydro-grown).jpg",
+        "author": "Bjornwireen",
+        "license": "CC BY-SA 3.0",
+        "terms": "https://creativecommons.org/licenses/by-sa/3.0/"
+      }
+    ]
+  },
+  "insect-pest-caterpillars-sucking-pests-aphids-thrips-whiteflies": {
+    "name": "Caterpillars & Sucking Pests (Aphids, Thrips, Whiteflies)",
+    "items": [
+      {
+        "crops": [
+          "bengal_gram_black_green_gram"
+        ],
+        "en": "Aphids",
+        "hi": "माहू",
+        "kn": "ಸಸ್ಯ ಹೇನು",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Aphis_craccivora_20240510a.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Aphis_craccivora_20240510a.jpg",
+        "author": "Luis Fernández García",
+        "license": "CC BY-SA 4.0",
+        "terms": "https://creativecommons.org/licenses/by-sa/4.0/"
+      }
+    ]
+  },
+  "insect-pest-green-semi-looper-pod-borer-girdle-beetle": {
+    "name": "Green Semi-looper, Pod Borer & Girdle Beetle",
+    "items": [
+      {
+        "crops": [
+          "soybean"
+        ],
+        "en": "Pod borer larva",
+        "hi": "फली छेदक की इल्ली",
+        "kn": "ಕಾಯಿ ಕೊರಕದ ಮರಿಹುಳು",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/b/b4/Helicoverpa_armigera_larva.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Helicoverpa_armigera_larva.jpg",
+        "author": "Gyorgy Csoka, Hungary Forest Research Institute, Bugwood.org",
+        "license": "CC BY 3.0 US",
+        "terms": "https://creativecommons.org/licenses/by/3.0/us/"
+      }
+    ]
+  },
+  "insect-pest-spodoptera-litura-tobacco-caterpillar": {
+    "name": "Spodoptera litura (Tobacco Caterpillar)",
+    "items": [
+      {
+        "crops": [
+          "soybean"
+        ],
+        "en": "Tobacco caterpillar",
+        "hi": "तंबाकू की इल्ली",
+        "kn": "ತಂಬಾಕಿನ ಹುಳು",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/b/b6/Larva_of_Spodoptera_litura_on_leaf.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Larva_of_Spodoptera_litura_on_leaf.jpg",
+        "author": "Wee Hong",
+        "license": "CC BY-SA 4.0",
+        "terms": "https://creativecommons.org/licenses/by-sa/4.0/"
+      }
+    ]
+  },
+  "weed-weeds-echinochloa-cyperus-rotundus-parthenium": {
+    "name": "Weeds (Echinochloa, Cyperus rotundus, Parthenium)",
+    "items": [
+      {
+        "crops": [
+          "soybean"
+        ],
+        "en": "Parthenium",
+        "hi": "गाजर घास",
+        "kn": "ಪಾರ್ಥೇನಿಯಂ",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/8/89/Parthenium_hysterophorus_plant_with_flowers.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Parthenium_hysterophorus_plant_with_flowers.jpg",
+        "author": "Ethel Aardvark",
+        "license": "CC BY 3.0",
+        "terms": "https://creativecommons.org/licenses/by/3.0/"
+      }
+    ]
+  },
+  "fungal-tikka-leaf-spot-rust": {
+    "name": "Tikka Leaf Spot & Rust",
+    "items": [
+      {
+        "crops": [
+          "groundnut"
+        ],
+        "en": "Groundnut rust",
+        "hi": "मूंगफली का रतुआ",
+        "kn": "ಕಡಲೆಕಾಯಿ ತುಕ್ಕು ರೋಗ",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/1/19/Puccinia_arachidis.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Puccinia_arachidis.jpg",
+        "author": "LandCare Ltd., New Zealand",
+        "license": "CC BY-SA 3.0",
+        "terms": "https://creativecommons.org/licenses/by-sa/3.0/"
+      }
+    ]
+  },
+  "insect-pest-white-grubs-termites": {
+    "name": "White Grubs & Termites",
+    "items": [
+      {
+        "crops": [
+          "groundnut",
+          "coconut"
+        ],
+        "en": "Termites",
+        "hi": "दीमक",
+        "kn": "ಗೆದ್ದಲು",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/0/01/Odontotermes_obesus_Termites_Isoptera_%2831%29_01.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Odontotermes_obesus_Termites_Isoptera_(31)_01.jpg",
+        "author": "Nikhil More",
+        "license": "CC BY-SA 4.0",
+        "terms": "https://creativecommons.org/licenses/by-sa/4.0/"
+      }
+    ]
+  },
+  "insect-pest-spodoptera-litura": {
+    "name": "Spodoptera litura",
+    "items": [
+      {
+        "crops": [
+          "groundnut",
+          "castor",
+          "cotton",
+          "onion"
+        ],
+        "en": "Tobacco caterpillar",
+        "hi": "तंबाकू की इल्ली",
+        "kn": "ತಂಬಾಕಿನ ಹುಳು",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Spodoptera_litura_larva.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Spodoptera_litura_larva.jpg",
+        "author": "M. de Lisle",
+        "license": "CC BY-SA 4.0",
+        "terms": "https://creativecommons.org/licenses/by-sa/4.0/"
+      }
+    ]
+  },
+  "fungal-collar-rot-sclerotium-rolfsii": {
+    "name": "Collar Rot & Sclerotium rolfsii",
+    "items": [
+      {
+        "crops": [
+          "groundnut"
+        ],
+        "en": "Collar rot in groundnut",
+        "hi": "मूंगफली में कॉलर सड़न",
+        "kn": "ಕಡಲೆಕಾಯಿ ಬುಡ ಕೊಳೆ",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/3/39/White-mycelial-growth-of-Sclerotium-rolfsii-on-crown-of-peanut-plant-with-sclerotia-forming-on-infected-tissue.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:White-mycelial-growth-of-Sclerotium-rolfsii-on-crown-of-peanut-plant-with-sclerotia-forming-on-infected-tissue.jpg",
+        "author": "Lindsey D. Thiessen, Jason E. Woodward",
+        "license": "CC BY 4.0",
+        "terms": "https://creativecommons.org/licenses/by/4.0/"
+      }
+    ]
+  },
+  "insect-pest-bollworm": {
+    "name": "Bollworm",
+    "items": [
+      {
+        "crops": [
+          "cotton"
+        ],
+        "en": "Bollworm larva",
+        "hi": "डोडा छेदक की इल्ली",
+        "kn": "ಕಾಯಿ ಕೊರಕದ ಮರಿಹುಳು",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/b/b4/Helicoverpa_armigera_larva.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Helicoverpa_armigera_larva.jpg",
+        "author": "Gyorgy Csoka, Hungary Forest Research Institute, Bugwood.org",
+        "license": "CC BY 3.0 US",
+        "terms": "https://creativecommons.org/licenses/by/3.0/us/"
+      }
+    ]
+  },
+  "insect-pest-whitefly-aphids-jassids-thrips": {
+    "name": "Whitefly, Aphids, Jassids & Thrips",
+    "items": [
+      {
+        "crops": [
+          "cotton"
+        ],
+        "en": "Whitefly",
+        "hi": "सफेद मक्खी",
+        "kn": "ಬಿಳಿ ನೊಣ",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/3/3c/Silverleaf_Whitefly_%28Bemisia_tabaci%29_adult.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Silverleaf_Whitefly_(Bemisia_tabaci)_adult.jpg",
+        "author": "Chirag85",
+        "license": "CC BY-SA 4.0",
+        "terms": "https://creativecommons.org/licenses/by-sa/4.0/"
+      }
+    ]
+  },
+  "insect-pest-early-shoot-borer-white-grubs-termites": {
+    "name": "Early Shoot Borer, White Grubs & Termites",
+    "items": [
+      {
+        "crops": [
+          "sugarcane"
+        ],
+        "en": "Termites",
+        "hi": "दीमक",
+        "kn": "ಗೆದ್ದಲು",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/b/ba/Odontotermes_obesus_Termites_Isoptera_%281%29_01.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Odontotermes_obesus_Termites_Isoptera_(1)_01.jpg",
+        "author": "Nikhil More",
+        "license": "CC BY-SA 4.0",
+        "terms": "https://creativecommons.org/licenses/by-sa/4.0/"
+      }
+    ]
+  },
+  "weed-broad-spectrum-weeds-nutgrass-parthenium": {
+    "name": "Broad-spectrum Weeds (Nutgrass, Parthenium)",
+    "items": [
+      {
+        "crops": [
+          "sugarcane"
+        ],
+        "en": "Nutgrass",
+        "hi": "मोथा",
+        "kn": "ಜೇಕು",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Cyperus_rotundus_in_Kadavoor.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Cyperus_rotundus_in_Kadavoor.jpg",
+        "author": "© 2009 Jee & Rani Nature Photography",
+        "license": "CC BY-SA 4.0",
+        "terms": "https://creativecommons.org/licenses/by-sa/4.0/"
+      }
+    ]
+  },
+  "fungal-early-blight-late-blight": {
+    "name": "Early Blight & Late Blight",
+    "items": [
+      {
+        "crops": [
+          "tomato"
+        ],
+        "en": "Tomato early blight",
+        "hi": "टमाटर का अगेती झुलसा",
+        "kn": "ಟೊಮೇಟೊ ಆರಂಭಿಕ ಅಂಗಮಾರಿ",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/70/Early_blight_on_tomato_leaves_%287871930010%29.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Early_blight_on_tomato_leaves_(7871930010).jpg",
+        "author": "Dwight Sipler from Stow, MA, USA",
+        "license": "CC BY 2.0",
+        "terms": "https://creativecommons.org/licenses/by/2.0/"
+      },
+      {
+        "crops": [
+          "potato"
+        ],
+        "en": "Potato late blight",
+        "hi": "आलू का पछेती झुलसा",
+        "kn": "ಆಲೂಗಡ್ಡೆ ತಡ ಅಂಗಮಾರಿ",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/1/14/Phytophthora_infestans_on_potato_leaf.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Phytophthora_infestans_on_potato_leaf.jpg",
+        "author": "Mary Ann Hansen, Virginia Polytechnic Institute and State University, United States",
+        "license": "CC BY 3.0 US",
+        "terms": "https://creativecommons.org/licenses/by/3.0/us/"
+      },
+      {
+        "crops": [
+          "tomato"
+        ],
+        "en": "Tomato late blight",
+        "hi": "टमाटर का पछेती झुलसा",
+        "kn": "ಟೊಮೇಟೊ ತಡ ಅಂಗಮಾರಿ",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/1/10/Phytophthora_infestans_%28late_blight%29_on_tomato.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Phytophthora_infestans_(late_blight)_on_tomato.jpg",
+        "author": "Mary Ann Hansen, Virginia Polytechnic Institute and State University, United States",
+        "license": "CC BY 3.0 US",
+        "terms": "https://creativecommons.org/licenses/by/3.0/us/"
+      }
+    ]
+  },
+  "insect-pest-fruit-borer-tobacco-caterpillar": {
+    "name": "Fruit Borer & Tobacco Caterpillar",
+    "items": [
+      {
+        "crops": [
+          "tomato"
+        ],
+        "en": "Fruit borer on tomato",
+        "hi": "टमाटर का फल छेदक",
+        "kn": "ಟೊಮೇಟೊ ಹಣ್ಣು ಕೊರಕ",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Helicoverpa_armigera_caterpillar_on_a_yellow_tomato_pedicel_01.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Helicoverpa_armigera_caterpillar_on_a_yellow_tomato_pedicel_01.jpg",
+        "author": "Polish.Pav",
+        "license": "CC0",
+        "terms": "https://creativecommons.org/publicdomain/zero/1.0/"
+      }
+    ]
+  },
+  "fungal-damping-off-fusarium-wilt": {
+    "name": "Damping-off & Fusarium Wilt",
+    "items": [
+      {
+        "crops": [
+          "tomato"
+        ],
+        "en": "Fusarium wilt in tomato",
+        "hi": "टमाटर में उकठा",
+        "kn": "ಟೊಮೇಟೊ ಸೊರಗು ರೋಗ",
+        "url": "https://www.mdpi.com/genes/genes-12-01673/article_deploy/html/images/genes-12-01673-g001.png",
+        "source": "https://doi.org/10.3390/genes12111673",
+        "author": "Chitwood-Brown, Vallad, Lee & Hutton · Genes 12, 1673 (2021) · Fig. 1",
+        "license": "CC BY 4.0",
+        "terms": "https://creativecommons.org/licenses/by/4.0/"
+      }
+    ]
+  },
+  "fungal-powdery-mildew-anthracnose-fruit-rot": {
+    "name": "Powdery Mildew, Anthracnose & Fruit Rot",
+    "items": [
+      {
+        "crops": [
+          "chilli"
+        ],
+        "en": "Anthracnose on pepper",
+        "hi": "मिर्च का एन्थ्रेक्नोज",
+        "kn": "ಮೆಣಸಿನಕಾಯಿ ಆಂಥ್ರಾಕ್ನೋಸ್",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Colletortichum_in_Pepper_Plants.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Colletortichum_in_Pepper_Plants.jpg",
+        "author": "StudentOfPlants",
+        "license": "CC0",
+        "terms": "https://creativecommons.org/publicdomain/zero/1.0/"
+      }
+    ]
+  },
+  "insect-pest-thrips-black-thrips-whitefly-aphids": {
+    "name": "Thrips, Black Thrips, Whitefly & Aphids",
+    "items": [
+      {
+        "crops": [
+          "chilli"
+        ],
+        "en": "Whitefly",
+        "hi": "सफेद मक्खी",
+        "kn": "ಬಿಳಿ ನೊಣ",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/3/3c/Silverleaf_Whitefly_%28Bemisia_tabaci%29_adult.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Silverleaf_Whitefly_(Bemisia_tabaci)_adult.jpg",
+        "author": "Chirag85",
+        "license": "CC BY-SA 4.0",
+        "terms": "https://creativecommons.org/licenses/by-sa/4.0/"
+      },
+      {
+        "crops": [
+          "chilli"
+        ],
+        "en": "Thrips",
+        "hi": "थ्रिप्स",
+        "kn": "ಥ್ರಿಪ್ಸ್",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Thrips_tabaci.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Thrips_tabaci.jpg",
+        "author": "Alton N. Sparks, Jr., University of Georgia, Bugwood.org",
+        "license": "CC BY 3.0",
+        "terms": "https://creativecommons.org/licenses/by/3.0/"
+      }
+    ]
+  },
+  "insect-pest-yellow-mite": {
+    "name": "Yellow Mite",
+    "items": [
+      {
+        "crops": [
+          "chilli"
+        ],
+        "en": "Broad mite",
+        "hi": "पीली माइट",
+        "kn": "ಹಳದಿ ನುಸಿ",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/b/b2/Broadmite.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Broadmite.jpg",
+        "author": "David B. Langston",
+        "license": "CC BY 3.0 US",
+        "terms": "https://creativecommons.org/licenses/by/3.0/us/"
+      }
+    ]
+  },
+  "fungal-black-scurf-rhizoctonia-solani": {
+    "name": "Black Scurf (Rhizoctonia solani)",
+    "items": [
+      {
+        "crops": [
+          "potato"
+        ],
+        "en": "Black scurf on potato",
+        "hi": "आलू की काली रूसी",
+        "kn": "ಆಲೂಗಡ್ಡೆ ಕಪ್ಪು ಹುರುಪು",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/8/85/Black_scurf_of_potato_rizoktonioza_ziemniaka.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Black_scurf_of_potato_rizoktonioza_ziemniaka.jpg",
+        "author": "Jerzy Opioła",
+        "license": "CC BY-SA 4.0",
+        "terms": "https://creativecommons.org/licenses/by-sa/4.0/"
+      }
+    ]
+  },
+  "insect-pest-whitefly-jassids": {
+    "name": "Whitefly & Jassids",
+    "items": [
+      {
+        "crops": [
+          "brinjal"
+        ],
+        "en": "Whiteflies under a leaf",
+        "hi": "पत्ती के नीचे सफेद मक्खी",
+        "kn": "ಎಲೆಯ ಕೆಳಗೆ ಬಿಳಿ ನೊಣ",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/e/e8/Bemisia_tabaci_under_leaf_of_eggplant.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Bemisia_tabaci_under_leaf_of_eggplant.jpg",
+        "author": "Wee Hong",
+        "license": "CC BY-SA 4.0",
+        "terms": "https://creativecommons.org/licenses/by-sa/4.0/"
+      }
+    ]
+  },
+  "insect-pest-shoot-fruit-borer-aphids-leaf-miner": {
+    "name": "Shoot & Fruit Borer, Aphids, Leaf Miner",
+    "items": [
+      {
+        "crops": [
+          "brinjal"
+        ],
+        "en": "Brinjal fruit borer",
+        "hi": "बैंगन का फल छेदक",
+        "kn": "ಬದನೆ ಹಣ್ಣು ಕೊರಕ",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/8/8b/Leucinodes_orbonalis_%28Brinjal_Fruit_Borer%29.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Leucinodes_orbonalis_(Brinjal_Fruit_Borer).jpg",
+        "author": "Chirag85",
+        "license": "CC BY-SA 4.0",
+        "terms": "https://creativecommons.org/licenses/by-sa/4.0/"
+      }
+    ]
+  },
+  "insect-pest-aphids-jassids": {
+    "name": "Aphids & Jassids",
+    "items": [
+      {
+        "crops": [
+          "okra_bhindi"
+        ],
+        "en": "Aphids",
+        "hi": "माहू",
+        "kn": "ಸಸ್ಯ ಹೇನು",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Aphis_gossypii.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Aphis_gossypii.jpg",
+        "author": "서홍렬",
+        "license": "CC BY-SA 4.0",
+        "terms": "https://creativecommons.org/licenses/by-sa/4.0/"
+      }
+    ]
+  },
+  "insect-pest-aphids": {
+    "name": "Aphids",
+    "items": [
+      {
+        "crops": [
+          "cabbage"
+        ],
+        "en": "Cabbage aphid",
+        "hi": "पत्ता गोभी का माहू",
+        "kn": "ಎಲೆಕೋಸು ಹೇನು",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Brevicoryne_brassicae.-.lindsey.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Brevicoryne_brassicae.-.lindsey.jpg",
+        "author": "James K. Lindsey",
+        "license": "CC BY-SA 2.5",
+        "terms": "https://creativecommons.org/licenses/by-sa/2.5/"
+      }
+    ]
+  },
+  "insect-pest-diamondback-moth-cabbage-looper-spodoptera-litura": {
+    "name": "Diamondback Moth, Cabbage Looper & Spodoptera litura",
+    "items": [
+      {
+        "crops": [
+          "cabbage"
+        ],
+        "en": "Diamondback moth larva",
+        "hi": "हीरक पृष्ठ पतंगे की इल्ली",
+        "kn": "ವಜ್ರಬೆನ್ನು ಪತಂಗದ ಹುಳು",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/0/00/Plutella_xylostella_caterpillar_on_cabbage.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Plutella_xylostella_caterpillar_on_cabbage.jpg",
+        "author": "Whitney Cranshaw, Colorado State University, Bugwood.org",
+        "license": "CC BY 3.0 US",
+        "terms": "https://creativecommons.org/licenses/by/3.0/us/"
+      }
+    ]
+  },
+  "insect-pest-diamondback-moth-tobacco-caterpillar": {
+    "name": "Diamondback Moth & Tobacco Caterpillar",
+    "items": [
+      {
+        "crops": [
+          "cauliflower"
+        ],
+        "en": "Diamondback moth larva",
+        "hi": "हीरक पृष्ठ पतंगे की इल्ली",
+        "kn": "ವಜ್ರಬೆನ್ನು ಪತಂಗದ ಹುಳು",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/4/40/Plutella_xylostella_caterpillar_on_cabbage_%2802%29.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Plutella_xylostella_caterpillar_on_cabbage_(02).jpg",
+        "author": "Alton N. Sparks, Jr., University of Georgia, Bugwood.org",
+        "license": "CC BY 3.0 US",
+        "terms": "https://creativecommons.org/licenses/by/3.0/us/"
+      }
+    ]
+  },
+  "weed-grassy-broadleaf-weeds": {
+    "name": "Grassy & Broadleaf Weeds",
+    "items": [
+      {
+        "crops": [
+          "onion"
+        ],
+        "en": "Goosegrass",
+        "hi": "जंगली रागी",
+        "kn": "ಕಾಡು ರಾಗಿ",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/77/Eleusine_indica_plant1_%287120802953%29.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Eleusine_indica_plant1_(7120802953).jpg",
+        "author": "Harry Rose from South West Rocks, Australia",
+        "license": "CC BY 2.0",
+        "terms": "https://creativecommons.org/licenses/by/2.0/"
+      }
+    ]
+  },
+  "fungal-downy-mildew": {
+    "name": "Downy Mildew",
+    "items": [
+      {
+        "crops": [
+          "cucumber"
+        ],
+        "en": "Downy mildew on cucumber",
+        "hi": "खीरे की मृदुरोमिल आसिता",
+        "kn": "ಸೌತೆಕಾಯಿ ತುಪ್ಪಟ ರೋಗ",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Downy_mildew_on_leaves_of_Cucumis_sativus.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Downy_mildew_on_leaves_of_Cucumis_sativus.jpg",
+        "author": "Wee Hong",
+        "license": "CC BY-SA 4.0",
+        "terms": "https://creativecommons.org/licenses/by-sa/4.0/"
+      }
+    ]
+  },
+  "insect-pest-red-spider-mite-tea-mosquito-bug": {
+    "name": "Red Spider Mite & Tea Mosquito Bug",
+    "items": [
+      {
+        "crops": [
+          "tea"
+        ],
+        "en": "Tea mosquito bug",
+        "hi": "चाय मच्छर कीट",
+        "kn": "ಚಹಾ ಸೊಳ್ಳೆ ಕೀಟ",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/3/31/Helopeltis_theivora.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Helopeltis_theivora.jpg",
+        "author": "Rison Thumboor",
+        "license": "CC BY-SA 4.0",
+        "terms": "https://creativecommons.org/licenses/by-sa/4.0/"
+      }
+    ]
+  },
+  "insect-pest-whiteflies-mealybugs-sucking-pests": {
+    "name": "Whiteflies, Mealybugs & Sucking Pests",
+    "items": [
+      {
+        "crops": [
+          "coffee"
+        ],
+        "en": "Mealybug",
+        "hi": "मिलीबग",
+        "kn": "ಹಿಟ್ಟಿನ ತಿಗಣೆ",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/2/2c/Planococcus_citri_1455198.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Planococcus_citri_1455198.jpg",
+        "author": "Whitney Cranshaw, Colorado State University, United States",
+        "license": "CC BY 3.0",
+        "terms": "https://creativecommons.org/licenses/by/3.0/"
+      }
+    ]
+  },
+  "fungal-fusarium-wilt-root-rot": {
+    "name": "Fusarium Wilt & Root Rot",
+    "items": [
+      {
+        "crops": [
+          "banana"
+        ],
+        "en": "Fusarium wilt in banana",
+        "hi": "केले का उकठा",
+        "kn": "ಬಾಳೆ ಸೊರಗು ರೋಗ",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Banana-_Panama_wilt.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Banana-_Panama_wilt.jpg",
+        "author": "Plant pests and diseases",
+        "license": "CC0",
+        "terms": "https://creativecommons.org/publicdomain/zero/1.0/"
+      }
+    ]
+  },
+  "fungal-downy-mildew-plasmopara-viticola": {
+    "name": "Downy Mildew (Plasmopara viticola)",
+    "items": [
+      {
+        "crops": [
+          "grape"
+        ],
+        "en": "Downy mildew on grapevine",
+        "hi": "अंगूर की मृदुरोमिल आसिता",
+        "kn": "ದ್ರಾಕ್ಷಿ ತುಪ್ಪಟ ರೋಗ",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/78/Plasmopara_viticola_305150831.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Plasmopara_viticola_305150831.jpg",
+        "author": "Bruce Cook",
+        "license": "CC0",
+        "terms": "https://creativecommons.org/publicdomain/zero/1.0/"
+      }
+    ]
+  },
+  "fungal-powdery-mildew": {
+    "name": "Powdery Mildew",
+    "items": [
+      {
+        "crops": [
+          "grape"
+        ],
+        "en": "Powdery mildew on grapes",
+        "hi": "अंगूर की चूर्णिल आसिता",
+        "kn": "ದ್ರಾಕ್ಷಿ ಬೂದಿ ರೋಗ",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/9/9b/UncinulaNecatorOnGrapes.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:UncinulaNecatorOnGrapes.jpg",
+        "author": "Maccheek · English Wikipedia",
+        "license": "CC BY-SA 3.0",
+        "terms": "https://creativecommons.org/licenses/by-sa/3.0/"
+      },
+      {
+        "crops": [
+          "rose"
+        ],
+        "en": "Powdery mildew on rose",
+        "hi": "गुलाब की चूर्णिल आसिता",
+        "kn": "ಗುಲಾಬಿ ಬೂದಿ ರೋಗ",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Powdery_mildew_in_rose.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Powdery_mildew_in_rose.jpg",
+        "author": "Nivetha.atr",
+        "license": "CC BY-SA 4.0",
+        "terms": "https://creativecommons.org/licenses/by-sa/4.0/"
+      },
+      {
+        "crops": [
+          "mango"
+        ],
+        "en": "Powdery mildew on mango",
+        "hi": "आम की चूर्णिल आसिता",
+        "kn": "ಮಾವಿನ ಬೂದಿ ರೋಗ",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/5/5d/Mango_powdery_mildew_mycelium_leaf_surface_1.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Mango_powdery_mildew_mycelium_leaf_surface_1.jpg",
+        "author": "Scot Nelson, Wayne Nishijima",
+        "license": "Public domain",
+        "terms": "https://creativecommons.org/publicdomain/mark/1.0/"
+      }
+    ]
+  },
+  "insect-pest-mango-hoppers": {
+    "name": "Mango Hoppers",
+    "items": [
+      {
+        "crops": [
+          "mango"
+        ],
+        "en": "Mango leafhopper",
+        "hi": "आम का फुदका",
+        "kn": "ಮಾವಿನ ಜಿಗಿಹುಳು",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Mango_leafhopper.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Mango_leafhopper.jpg",
+        "author": "A. N. Suresh Kumar (arian.suresh)",
+        "license": "CC BY 2.0",
+        "terms": "https://creativecommons.org/licenses/by/4.0/"
+      }
+    ]
+  },
+  "fungal-leaf-fruit-spot": {
+    "name": "Leaf & Fruit Spot",
+    "items": [
+      {
+        "crops": [
+          "pomegranate"
+        ],
+        "en": "Alternaria black spot",
+        "hi": "अल्टरनेरिया काला धब्बा",
+        "kn": "ಆಲ್ಟರ್ನೇರಿಯಾ ಕಪ್ಪು ಚುಕ್ಕೆ",
+        "url": "https://www.mdpi.com/plants/plants-13-02007/article_deploy/html/images/plants-13-02007-g001.png",
+        "source": "https://doi.org/10.3390/plants13142007",
+        "author": "Tirrò, Conti Taguali, Pane, Riolo, Ezra & Cacciola · Plants 13, 2007 (2024) · Fig. 1",
+        "license": "CC BY 4.0",
+        "terms": "https://creativecommons.org/licenses/by/4.0/"
+      }
+    ]
+  },
+  "insect-pest-thrips-aphids": {
+    "name": "Thrips & Aphids",
+    "items": [
+      {
+        "crops": [
+          "pomegranate"
+        ],
+        "en": "Thrips",
+        "hi": "थ्रिप्स",
+        "kn": "ಥ್ರಿಪ್ಸ್",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Thrips.JPG",
+        "source": "https://commons.wikimedia.org/wiki/File:Thrips.JPG",
+        "author": "toony",
+        "license": "CC BY-SA 3.0",
+        "terms": "https://creativecommons.org/licenses/by-sa/3.0/"
+      }
+    ]
+  },
+  "fungal-scab-fly-speck-bitter-rot": {
+    "name": "Scab, Fly Speck & Bitter Rot",
+    "items": [
+      {
+        "crops": [
+          "apple"
+        ],
+        "en": "Apple scab",
+        "hi": "सेब का स्कैब",
+        "kn": "ಸೇಬಿನ ಹುರುಪು ರೋಗ",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/1/15/Apple_with_scab.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Apple_with_scab.jpg",
+        "author": "Margalob",
+        "license": "CC BY-SA 4.0",
+        "terms": "https://creativecommons.org/licenses/by-sa/4.0/"
+      }
+    ]
+  },
+  "growth-regulator-post-harvest-ripening-control": {
+    "name": "Post-Harvest Ripening Control",
+    "items": [
+      {
+        "crops": [
+          "apple"
+        ],
+        "en": "Ripe fruit on the tree",
+        "hi": "पेड़ पर पके फल",
+        "kn": "ಮರದಲ್ಲಿ ಮಾಗಿದ ಹಣ್ಣು",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/1/1d/Ripe_apples_on_tree.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Ripe_apples_on_tree.jpg",
+        "author": "Jengod",
+        "license": "CC BY-SA 3.0",
+        "terms": "https://creativecommons.org/licenses/by-sa/3.0/"
+      }
+    ]
+  },
+  "insect-pest-red-spider-mites-tetranychus-urticae": {
+    "name": "Red Spider Mites (Tetranychus urticae)",
+    "items": [
+      {
+        "crops": [
+          "rose"
+        ],
+        "en": "Spider mite colony",
+        "hi": "लाल माइट का समूह",
+        "kn": "ಕೆಂಪು ನುಸಿ ಗುಂಪು",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/e/e8/Colony_of_Red_spider_mites_%28Tetranychus_urticae%29.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Colony_of_Red_spider_mites_(Tetranychus_urticae).jpg",
+        "author": "Aleksey Gnilenkov from Moscow, Russia",
+        "license": "CC BY 2.0",
+        "terms": "https://creativecommons.org/licenses/by/2.0/"
+      }
+    ]
+  },
+  "storage-pest-rice-weevil-khapra-beetle-lesser-grain-borer": {
+    "name": "Rice Weevil, Khapra Beetle & Lesser Grain Borer",
+    "items": [
+      {
+        "crops": [
+          "stored_grains"
+        ],
+        "en": "Rice weevil",
+        "hi": "चावल का घुन",
+        "kn": "ಅಕ್ಕಿ ಮೂತಿ ಹುಳು",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/f/fd/CSIRO_ScienceImage_11442_Rice_Weevil_Sitophilus_oryzae.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:CSIRO_ScienceImage_11442_Rice_Weevil_Sitophilus_oryzae.jpg",
+        "author": "CSIRO",
+        "license": "CC BY 3.0",
+        "terms": "https://creativecommons.org/licenses/by/3.0/"
+      },
+      {
+        "crops": [
+          "stored_grains"
+        ],
+        "en": "Lesser grain borer",
+        "hi": "छोटा अनाज छेदक",
+        "kn": "ಸಣ್ಣ ಧಾನ್ಯ ಕೊರಕ",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/8/89/CSIRO_ScienceImage_10792_Rhyzopertha_dominica_Lesser_Grain_Borer.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:CSIRO_ScienceImage_10792_Rhyzopertha_dominica_Lesser_Grain_Borer.jpg",
+        "author": "CSIRO",
+        "license": "CC BY 3.0",
+        "terms": "https://creativecommons.org/licenses/by/3.0/"
+      }
+    ]
+  },
+  "mulberry-spot": {
+    "name": "Leaf spot (Cercospora)",
+    "items": [
+      {
+        "crops": [
+          "mulberry"
+        ],
+        "en": "Mulberry leaf spot",
+        "hi": "शहतूत की पत्ती पर धब्बा",
+        "kn": "ಹಿಪ್ಪುನೇರಳೆ ಎಲೆ ಚುಕ್ಕೆ",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/0/0e/Cercospora_moricola_222348751.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Cercospora_moricola_222348751.jpg",
+        "author": "Sandy Wolkenberg",
+        "license": "CC BY 4.0",
+        "terms": "https://creativecommons.org/licenses/by/4.0/"
+      }
+    ]
+  },
+  "mulberry-mildew": {
+    "name": "Mulberry powdery mildew",
+    "items": [
+      {
+        "crops": [
+          "mulberry"
+        ],
+        "en": "Mulberry leaf comparison · mildew in panel C",
+        "hi": "पत्तियों की तुलना · C में चूर्णिल आसिता",
+        "kn": "ಎಲೆಗಳ ಹೋಲಿಕೆ · C ಯಲ್ಲಿ ಬೂದಿ ರೋಗ",
+        "url": "https://www.mdpi.com/forests/forests-15-01188/article_deploy/html/images/forests-15-01188-g001.png",
+        "source": "https://doi.org/10.3390/f15071188",
+        "author": "Zhang, Yuan, Liu, Liu, Qiu & Zhao · Forests 15, 1188 (2024) · Fig. 1",
+        "license": "CC BY 4.0",
+        "terms": "https://creativecommons.org/licenses/by/4.0/"
+      }
+    ]
+  },
+  "mulberry-rust": {
+    "name": "Leaf rust",
+    "items": [
+      {
+        "crops": [
+          "mulberry"
+        ],
+        "en": "Mulberry rust · Okinawa, Japan",
+        "hi": "शहतूत का रतुआ · जापान",
+        "kn": "ಹಿಪ್ಪುನೇರಳೆ ತುಕ್ಕು · ಜಪಾನ್",
+        "url": "https://www.jircas.go.jp/sites/default/files/styles/height_450/public/photo-gallery/01-092-01.jpg?itok=F2Xk-S3B",
+        "source": "https://www.jircas.go.jp/ja/database/jircasresearcharchive/slide/01-092-01",
+        "author": "JIRCAS website · slide 01-092-01 (1990)",
+        "license": "JIRCAS Terms",
+        "terms": "https://www.jircas.go.jp/en/about/guide"
+      }
+    ]
+  },
+  "mulberry-tukra": {
+    "name": "Tukra (pink mealybug)",
+    "items": [
+      {
+        "crops": [
+          "mulberry"
+        ],
+        "en": "Pink mealybug",
+        "hi": "गुलाबी मिलीबग",
+        "kn": "ಗುಲಾಬಿ ಹಿಟ್ಟಿನ ತಿಗಣೆ",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Maconellicoccus_hirsutus_from_CSIRO.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Maconellicoccus_hirsutus_from_CSIRO.jpg",
+        "author": "CSIRO · photographer unknown",
+        "license": "Public domain",
+        "terms": "https://creativecommons.org/publicdomain/mark/1.0/"
+      }
+    ]
+  }
+}

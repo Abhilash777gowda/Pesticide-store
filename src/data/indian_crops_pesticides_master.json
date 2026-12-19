@@ -1,0 +1,1263 @@
+[
+  {
+    "crop_id": "paddy_rice",
+    "name_en": "Paddy (Rice)",
+    "category": "Cereals",
+    "issues": [
+      {
+        "name": "Blast & Sheath Blight",
+        "type": "Fungal",
+        "pesticides": [
+          {
+            "active_ingredient": "Azoxystrobin 18.75% + Tricyclazole 37.5% WG",
+            "category": "Fungicide",
+            "dosage": "As per CIBRC label",
+            "phi_days": null
+          },
+          {
+            "active_ingredient": "Carbendazim 50% WP",
+            "category": "Fungicide",
+            "dosage": "250-500 g/ha in 750 L water (or 2 g/kg seed slurry)",
+            "phi_days": null
+          },
+          {
+            "active_ingredient": "Aureofungin 46.15% w/v SP",
+            "category": "Fungicide",
+            "dosage": "0.005% in 500 L water/ha",
+            "phi_days": null
+          }
+        ]
+      },
+      {
+        "name": "Brown Leaf Spot",
+        "type": "Fungal",
+        "pesticides": [
+          {
+            "active_ingredient": "Carbendazim 5% GR",
+            "category": "Fungicide",
+            "dosage": "12.5 kg/ha",
+            "phi_days": null
+          },
+          {
+            "active_ingredient": "Captan 75% WP",
+            "category": "Fungicide",
+            "dosage": "1000 g/ha in 750 L water",
+            "phi_days": null
+          }
+        ]
+      },
+      {
+        "name": "Bacterial Leaf Blight",
+        "type": "Bacterial",
+        "pesticides": [
+          {
+            "active_ingredient": "Pseudomonas fluorescens",
+            "category": "Bio-Fungicide",
+            "dosage": "As per label claim",
+            "phi_days": null
+          }
+        ]
+      },
+      {
+        "name": "Brown Plant Hopper (BPH), White Backed Plant Hopper & Green Leaf Hopper",
+        "type": "Insect/Pest",
+        "pesticides": [
+          {
+            "active_ingredient": "Nitenpyram + Pymetrozine DF",
+            "category": "Insecticide",
+            "dosage": "As per CIBRC label",
+            "phi_days": null
+          },
+          {
+            "active_ingredient": "Carbosulfan 25% EC",
+            "category": "Insecticide",
+            "dosage": "800-1000 ml/ha in 500-1000 L water",
+            "phi_days": 14
+          },
+          {
+            "active_ingredient": "Acetamiprid 20% SP",
+            "category": "Insecticide",
+            "dosage": "50-100 g/ha in 500-600 L water",
+            "phi_days": 7
+          },
+          {
+            "active_ingredient": "Azadirachtin (Neem-based EC)",
+            "category": "Bio-Insecticide",
+            "dosage": "As per label claim",
+            "phi_days": null
+          }
+        ]
+      },
+      {
+        "name": "Yellow Stem Borer, Leaf Folder & Gall Midge",
+        "type": "Insect/Pest",
+        "pesticides": [
+          {
+            "active_ingredient": "Chlorantraniliprole 4% + Fenpropathrin 10% w/w SE",
+            "category": "Insecticide",
+            "dosage": "As per CIBRC label",
+            "phi_days": null
+          },
+          {
+            "active_ingredient": "Chlorpyriphos 75% w/w WG",
+            "category": "Insecticide",
+            "dosage": "500-533 g/ha in 500-1000 L water",
+            "phi_days": 15
+          },
+          {
+            "active_ingredient": "Bacillus thuringiensis var. kurstaki (WP)",
+            "category": "Bio-Insecticide",
+            "dosage": "As per label claim",
+            "phi_days": null
+          }
+        ]
+      },
+      {
+        "name": "Grassy & Broadleaf Weeds (Transplanted Rice)",
+        "type": "Weed",
+        "pesticides": [
+          {
+            "active_ingredient": "Bispyribac Sodium 2% + Penoxsulam 2% + 2,4-D Sodium Salt 50% WP",
+            "category": "Herbicide",
+            "dosage": "As per CIBRC label",
+            "phi_days": null
+          },
+          {
+            "active_ingredient": "Penoxsulam 2% + Pyribenzoxim 3% EC",
+            "category": "Herbicide",
+            "dosage": "As per CIBRC label",
+            "phi_days": null
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "crop_id": "wheat",
+    "name_en": "Wheat",
+    "category": "Cereals",
+    "issues": [
+      {
+        "name": "Loose Smut",
+        "type": "Fungal",
+        "pesticides": [
+          {
+            "active_ingredient": "Carbendazim 50% WP",
+            "category": "Fungicide (Seed Treatment)",
+            "dosage": "2 g/kg seed (1 L water / 10 kg seed slurry)",
+            "phi_days": null
+          }
+        ]
+      },
+      {
+        "name": "Phalaris minor & Broadleaf Weeds",
+        "type": "Weed",
+        "pesticides": [
+          {
+            "active_ingredient": "Metsulfuron Methyl 0.4% + Clodinafop-propargyl 6% + Metribuzin 21% OD",
+            "category": "Herbicide",
+            "dosage": "As per CIBRC label",
+            "phi_days": null
+          },
+          {
+            "active_ingredient": "Pyroxasulfone 85% WG",
+            "category": "Herbicide",
+            "dosage": "As per CIBRC label",
+            "phi_days": null
+          },
+          {
+            "active_ingredient": "Aclonifen 40.65% + Diflufenican 8.13% w/w SC",
+            "category": "Herbicide",
+            "dosage": "As per CIBRC label",
+            "phi_days": null
+          }
+        ]
+      },
+      {
+        "name": "Soil-borne Diseases (Root Rot / Wilt)",
+        "type": "Fungal",
+        "pesticides": [
+          {
+            "active_ingredient": "Trichoderma harzianum (10^8 CFU/g)",
+            "category": "Bio-Fungicide",
+            "dosage": "Seed & soil treatment",
+            "phi_days": null
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "crop_id": "barley",
+    "name_en": "Barley",
+    "category": "Cereals",
+    "issues": [
+      {
+        "name": "Loose Smut",
+        "type": "Fungal",
+        "pesticides": [
+          {
+            "active_ingredient": "Carbendazim 50% WP",
+            "category": "Fungicide (Seed Treatment)",
+            "dosage": "2 g/kg seed (1 L water / 10 kg seed slurry)",
+            "phi_days": null
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "crop_id": "maize",
+    "name_en": "Maize (Corn)",
+    "category": "Cereals",
+    "issues": [
+      {
+        "name": "Fall Armyworm & Caterpillars",
+        "type": "Insect/Pest",
+        "pesticides": [
+          {
+            "active_ingredient": "Chlorantraniliprole 10% + Novaluron 20% SC",
+            "category": "Insecticide",
+            "dosage": "As per CIBRC label",
+            "phi_days": null
+          },
+          {
+            "active_ingredient": "Bacillus thuringiensis var. kurstaki (WP)",
+            "category": "Bio-Insecticide",
+            "dosage": "As per label claim",
+            "phi_days": null
+          }
+        ]
+      },
+      {
+        "name": "Stem Borer, Shoot Fly & Thrips",
+        "type": "Insect/Pest",
+        "pesticides": [
+          {
+            "active_ingredient": "Carbofuran 3% CG",
+            "category": "Insecticide",
+            "dosage": "33.3 kg/ha (verify restriction status)",
+            "phi_days": null
+          }
+        ]
+      },
+      {
+        "name": "Weeds",
+        "type": "Weed",
+        "pesticides": [
+          {
+            "active_ingredient": "Pyroxasulfone 85% WG",
+            "category": "Herbicide",
+            "dosage": "As per CIBRC label",
+            "phi_days": null
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "crop_id": "red_gram",
+    "name_en": "Red Gram (Tur / Arhar)",
+    "category": "Pulses",
+    "issues": [
+      {
+        "name": "Pod Borer",
+        "type": "Insect/Pest",
+        "pesticides": [
+          {
+            "active_ingredient": "Benfuracarb 40% EC",
+            "category": "Insecticide",
+            "dosage": "1000 ml/ha",
+            "phi_days": null
+          },
+          {
+            "active_ingredient": "Bacillus thuringiensis var. kurstaki",
+            "category": "Bio-Insecticide",
+            "dosage": "As per label claim",
+            "phi_days": null
+          }
+        ]
+      },
+      {
+        "name": "Fusarium Wilt, Root Rot & Collar Rot",
+        "type": "Fungal",
+        "pesticides": [
+          {
+            "active_ingredient": "Trichoderma harzianum (Talc/Liquid)",
+            "category": "Bio-Fungicide",
+            "dosage": "Seed treatment & soil drench",
+            "phi_days": null
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "crop_id": "bengal_gram_black_green_gram",
+    "name_en": "Chickpea (Chana), Black Gram (Urad) & Green Gram (Moong)",
+    "category": "Pulses",
+    "issues": [
+      {
+        "name": "Wilt, Damping-off & Root Rot",
+        "type": "Fungal",
+        "pesticides": [
+          {
+            "active_ingredient": "Trichoderma harzianum (10^8 CFU/g)",
+            "category": "Bio-Fungicide",
+            "dosage": "Seed/soil treatment",
+            "phi_days": null
+          }
+        ]
+      },
+      {
+        "name": "Caterpillars & Sucking Pests (Aphids, Thrips, Whiteflies)",
+        "type": "Insect/Pest",
+        "pesticides": [
+          {
+            "active_ingredient": "Azadirachtin (0.03% / 0.15% / 1% / 5% EC)",
+            "category": "Bio-Insecticide",
+            "dosage": "As per label claim",
+            "phi_days": null
+          },
+          {
+            "active_ingredient": "Beauveria bassiana (WP)",
+            "category": "Bio-Insecticide",
+            "dosage": "As per label claim",
+            "phi_days": null
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "crop_id": "soybean",
+    "name_en": "Soybean",
+    "category": "Oilseeds",
+    "issues": [
+      {
+        "name": "Green Semi-looper, Pod Borer & Girdle Beetle",
+        "type": "Insect/Pest",
+        "pesticides": [
+          {
+            "active_ingredient": "Chlorantraniliprole 4% + Fenpropathrin 10% w/w SE",
+            "category": "Insecticide",
+            "dosage": "As per CIBRC label",
+            "phi_days": null
+          },
+          {
+            "active_ingredient": "Dicloromezotiaz 20% SC",
+            "category": "Insecticide",
+            "dosage": "As per CIBRC label",
+            "phi_days": null
+          },
+          {
+            "active_ingredient": "Nomuraea rileyi (Bio)",
+            "category": "Bio-Insecticide",
+            "dosage": "As per label claim",
+            "phi_days": null
+          }
+        ]
+      },
+      {
+        "name": "Spodoptera litura (Tobacco Caterpillar)",
+        "type": "Insect/Pest",
+        "pesticides": [
+          {
+            "active_ingredient": "SlNPV (Nuclear Polyhedrosis Virus of Spodoptera litura)",
+            "category": "Bio-Insecticide",
+            "dosage": "Early larval stage spray",
+            "phi_days": null
+          }
+        ]
+      },
+      {
+        "name": "Weeds (Echinochloa, Cyperus rotundus, Parthenium)",
+        "type": "Weed",
+        "pesticides": [
+          {
+            "active_ingredient": "Flufenacet 24% + Metribuzin 17.5% w/w WG",
+            "category": "Herbicide",
+            "dosage": "As per CIBRC label",
+            "phi_days": null
+          },
+          {
+            "active_ingredient": "Metolachlor 35.98% + Sulfentrazone 11.51% EC",
+            "category": "Herbicide",
+            "dosage": "As per CIBRC label",
+            "phi_days": null
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "crop_id": "groundnut",
+    "name_en": "Groundnut (Peanut)",
+    "category": "Oilseeds",
+    "issues": [
+      {
+        "name": "Tikka Leaf Spot & Rust",
+        "type": "Fungal",
+        "pesticides": [
+          {
+            "active_ingredient": "Chlorothalonil 40% + Thiophanate methyl 35% WDG",
+            "category": "Fungicide",
+            "dosage": "As per CIBRC label",
+            "phi_days": null
+          }
+        ]
+      },
+      {
+        "name": "White Grubs & Termites",
+        "type": "Insect/Pest",
+        "pesticides": [
+          {
+            "active_ingredient": "Metarhizium anisopliae (Talc/WP)",
+            "category": "Bio-Insecticide",
+            "dosage": "Soil application",
+            "phi_days": null
+          },
+          {
+            "active_ingredient": "Beauveria bassiana",
+            "category": "Bio-Insecticide",
+            "dosage": "Soil application",
+            "phi_days": null
+          }
+        ]
+      },
+      {
+        "name": "Spodoptera litura",
+        "type": "Insect/Pest",
+        "pesticides": [
+          {
+            "active_ingredient": "SlNPV",
+            "category": "Bio-Insecticide",
+            "dosage": "Early larval stage spray",
+            "phi_days": null
+          }
+        ]
+      },
+      {
+        "name": "Collar Rot & Sclerotium rolfsii",
+        "type": "Fungal",
+        "pesticides": [
+          {
+            "active_ingredient": "Trichoderma harzianum",
+            "category": "Bio-Fungicide",
+            "dosage": "Seed & soil treatment",
+            "phi_days": null
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "crop_id": "castor",
+    "name_en": "Castor",
+    "category": "Oilseeds",
+    "issues": [
+      {
+        "name": "Spodoptera litura",
+        "type": "Insect/Pest",
+        "pesticides": [
+          {
+            "active_ingredient": "SlNPV",
+            "category": "Bio-Insecticide",
+            "dosage": "Early larval stage spray",
+            "phi_days": null
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "crop_id": "cotton",
+    "name_en": "Cotton",
+    "category": "Cash Crops",
+    "issues": [
+      {
+        "name": "Bollworm",
+        "type": "Insect/Pest",
+        "pesticides": [
+          {
+            "active_ingredient": "Beta-cyfluthrin 2.45% SC",
+            "category": "Insecticide",
+            "dosage": "500-750 ml/ha in 500-1000 L water",
+            "phi_days": 20
+          },
+          {
+            "active_ingredient": "Bacillus thuringiensis var. kurstaki",
+            "category": "Bio-Insecticide",
+            "dosage": "As per label claim",
+            "phi_days": null
+          }
+        ]
+      },
+      {
+        "name": "Whitefly, Aphids, Jassids & Thrips",
+        "type": "Insect/Pest",
+        "pesticides": [
+          {
+            "active_ingredient": "Pyrifluquinazon + Buprofezin SC",
+            "category": "Insecticide",
+            "dosage": "As per CIBRC label",
+            "phi_days": null
+          },
+          {
+            "active_ingredient": "Sulfoxaflor 50% WG",
+            "category": "Insecticide",
+            "dosage": "As per CIBRC label",
+            "phi_days": null
+          },
+          {
+            "active_ingredient": "Acetamiprid 20% SP",
+            "category": "Insecticide",
+            "dosage": "As per CIBRC label",
+            "phi_days": 20
+          },
+          {
+            "active_ingredient": "Beauveria bassiana",
+            "category": "Bio-Insecticide",
+            "dosage": "As per label claim",
+            "phi_days": null
+          },
+          {
+            "active_ingredient": "Azadirachtin (Neem-based EC / NSKE 5%)",
+            "category": "Bio-Insecticide",
+            "dosage": "As per label claim",
+            "phi_days": null
+          }
+        ]
+      },
+      {
+        "name": "Spodoptera litura",
+        "type": "Insect/Pest",
+        "pesticides": [
+          {
+            "active_ingredient": "SlNPV",
+            "category": "Bio-Insecticide",
+            "dosage": "Early larval stage spray",
+            "phi_days": null
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "crop_id": "sugarcane",
+    "name_en": "Sugarcane",
+    "category": "Cash Crops",
+    "issues": [
+      {
+        "name": "Early Shoot Borer, White Grubs & Termites",
+        "type": "Insect/Pest",
+        "pesticides": [
+          {
+            "active_ingredient": "Thiamethoxam 1.2% GR",
+            "category": "Insecticide",
+            "dosage": "As per CIBRC label",
+            "phi_days": null
+          },
+          {
+            "active_ingredient": "Metarhizium anisopliae (Talc/WP)",
+            "category": "Bio-Insecticide",
+            "dosage": "Soil application",
+            "phi_days": null
+          },
+          {
+            "active_ingredient": "Beauveria bassiana",
+            "category": "Bio-Insecticide",
+            "dosage": "Soil drench",
+            "phi_days": null
+          }
+        ]
+      },
+      {
+        "name": "Broad-spectrum Weeds (Nutgrass, Parthenium)",
+        "type": "Weed",
+        "pesticides": [
+          {
+            "active_ingredient": "Ametryn 40% + 2,4-D Sodium Salt 30% + Halosulfuron Methyl 1.33% WP",
+            "category": "Herbicide",
+            "dosage": "As per CIBRC label",
+            "phi_days": null
+          }
+        ]
+      },
+      {
+        "name": "Root Rot & Wilt",
+        "type": "Fungal",
+        "pesticides": [
+          {
+            "active_ingredient": "Trichoderma harzianum",
+            "category": "Bio-Fungicide",
+            "dosage": "Soil application",
+            "phi_days": null
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "crop_id": "jute",
+    "name_en": "Jute",
+    "category": "Cash Crops",
+    "issues": [
+      {
+        "name": "Seedling Blight",
+        "type": "Fungal",
+        "pesticides": [
+          {
+            "active_ingredient": "Carbendazim 50% WP",
+            "category": "Fungicide (Seed Treatment)",
+            "dosage": "2 g/kg seed (1 L water / 10 kg seed slurry)",
+            "phi_days": null
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "crop_id": "tomato",
+    "name_en": "Tomato",
+    "category": "Vegetables",
+    "issues": [
+      {
+        "name": "Early Blight & Late Blight",
+        "type": "Fungal",
+        "pesticides": [
+          {
+            "active_ingredient": "Pyraclostrobin 10% + Metiram 30% + Difenoconazole 10% WG",
+            "category": "Fungicide",
+            "dosage": "As per CIBRC label",
+            "phi_days": null
+          },
+          {
+            "active_ingredient": "Iprovalicarb + Copper oxychloride WG",
+            "category": "Fungicide",
+            "dosage": "As per CIBRC label",
+            "phi_days": null
+          },
+          {
+            "active_ingredient": "Fluopicolide + Cymoxanil SC",
+            "category": "Fungicide",
+            "dosage": "As per CIBRC label",
+            "phi_days": null
+          }
+        ]
+      },
+      {
+        "name": "Fruit Borer & Tobacco Caterpillar",
+        "type": "Insect/Pest",
+        "pesticides": [
+          {
+            "active_ingredient": "Dicloromezotiaz 20% SC",
+            "category": "Insecticide",
+            "dosage": "As per CIBRC label",
+            "phi_days": null
+          },
+          {
+            "active_ingredient": "Bacillus thuringiensis var. kurstaki",
+            "category": "Bio-Insecticide",
+            "dosage": "As per label claim",
+            "phi_days": null
+          },
+          {
+            "active_ingredient": "Azadirachtin (Neem-based EC)",
+            "category": "Bio-Insecticide",
+            "dosage": "As per label claim",
+            "phi_days": null
+          }
+        ]
+      },
+      {
+        "name": "Damping-off & Fusarium Wilt",
+        "type": "Fungal",
+        "pesticides": [
+          {
+            "active_ingredient": "Trichoderma harzianum",
+            "category": "Bio-Fungicide",
+            "dosage": "Soil drench / nursery bed",
+            "phi_days": null
+          }
+        ]
+      },
+      {
+        "name": "Weeds",
+        "type": "Weed",
+        "pesticides": [
+          {
+            "active_ingredient": "Flufenacet 24% + Metribuzin 17.5% w/w WG",
+            "category": "Herbicide",
+            "dosage": "As per CIBRC label",
+            "phi_days": null
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "crop_id": "chilli",
+    "name_en": "Chilli",
+    "category": "Vegetables",
+    "issues": [
+      {
+        "name": "Powdery Mildew, Anthracnose & Fruit Rot",
+        "type": "Fungal",
+        "pesticides": [
+          {
+            "active_ingredient": "Fluxapyroxad + Azoxystrobin SC",
+            "category": "Fungicide",
+            "dosage": "As per CIBRC label",
+            "phi_days": null
+          },
+          {
+            "active_ingredient": "Azoxystrobin 30.5% + Myclobutanil 4.85% SE",
+            "category": "Fungicide",
+            "dosage": "As per CIBRC label",
+            "phi_days": null
+          }
+        ]
+      },
+      {
+        "name": "Thrips, Black Thrips, Whitefly & Aphids",
+        "type": "Insect/Pest",
+        "pesticides": [
+          {
+            "active_ingredient": "Acetamiprid 20% SP",
+            "category": "Insecticide",
+            "dosage": "50-100 g/ha in 500-600 L water",
+            "phi_days": 3
+          },
+          {
+            "active_ingredient": "Tolfenpyrad + Pyriproxyfen + Acetamiprid EC",
+            "category": "Insecticide",
+            "dosage": "As per CIBRC label",
+            "phi_days": null
+          }
+        ]
+      },
+      {
+        "name": "Yellow Mite",
+        "type": "Insect/Pest",
+        "pesticides": [
+          {
+            "active_ingredient": "Spiromesifen + Hexythiazox + Abamectin SC",
+            "category": "Acaricide / Insecticide",
+            "dosage": "As per CIBRC label",
+            "phi_days": null
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "crop_id": "potato",
+    "name_en": "Potato",
+    "category": "Vegetables",
+    "issues": [
+      {
+        "name": "Early Blight & Late Blight",
+        "type": "Fungal",
+        "pesticides": [
+          {
+            "active_ingredient": "Chlorothalonil 40% + Thiophanate methyl 35% WDG",
+            "category": "Fungicide",
+            "dosage": "As per CIBRC label",
+            "phi_days": null
+          },
+          {
+            "active_ingredient": "Iprovalicarb + Copper oxychloride WG",
+            "category": "Fungicide",
+            "dosage": "As per CIBRC label",
+            "phi_days": null
+          }
+        ]
+      },
+      {
+        "name": "Black Scurf (Rhizoctonia solani)",
+        "type": "Fungal",
+        "pesticides": [
+          {
+            "active_ingredient": "Sedaxane 3.70% + Fludioxonil 4.63% w/w FS",
+            "category": "Fungicide (Seed Treatment)",
+            "dosage": "Seed tuber treatment",
+            "phi_days": null
+          }
+        ]
+      },
+      {
+        "name": "Weeds",
+        "type": "Weed",
+        "pesticides": [
+          {
+            "active_ingredient": "Flufenacet 24% + Metribuzin 17.5% w/w WG",
+            "category": "Herbicide",
+            "dosage": "As per CIBRC label",
+            "phi_days": null
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "crop_id": "brinjal",
+    "name_en": "Brinjal (Eggplant)",
+    "category": "Vegetables",
+    "issues": [
+      {
+        "name": "Whitefly & Jassids",
+        "type": "Insect/Pest",
+        "pesticides": [
+          {
+            "active_ingredient": "Afidopyropen 50 g/L DC",
+            "category": "Insecticide",
+            "dosage": "50 g a.i./ha",
+            "phi_days": 7
+          }
+        ]
+      },
+      {
+        "name": "Shoot & Fruit Borer, Aphids, Leaf Miner",
+        "type": "Insect/Pest",
+        "pesticides": [
+          {
+            "active_ingredient": "Flonicamid 15% + Chlorantraniliprole 12% + Lambda-cyhalothrin 5% SE",
+            "category": "Insecticide",
+            "dosage": "As per CIBRC label",
+            "phi_days": null
+          },
+          {
+            "active_ingredient": "Chlorantraniliprole 4% + Fenpropathrin 10% w/w SE",
+            "category": "Insecticide",
+            "dosage": "As per CIBRC label",
+            "phi_days": null
+          },
+          {
+            "active_ingredient": "Bacillus thuringiensis var. kurstaki",
+            "category": "Bio-Insecticide",
+            "dosage": "As per label claim",
+            "phi_days": null
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "crop_id": "okra_bhindi",
+    "name_en": "Okra (Bhindi)",
+    "category": "Vegetables",
+    "issues": [
+      {
+        "name": "Aphids & Jassids",
+        "type": "Insect/Pest",
+        "pesticides": [
+          {
+            "active_ingredient": "Acetamiprid 20% SP",
+            "category": "Insecticide",
+            "dosage": "75 g/ha in 500-600 L water",
+            "phi_days": 3
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "crop_id": "cabbage",
+    "name_en": "Cabbage",
+    "category": "Vegetables",
+    "issues": [
+      {
+        "name": "Aphids",
+        "type": "Insect/Pest",
+        "pesticides": [
+          {
+            "active_ingredient": "Acetamiprid 20% SP",
+            "category": "Insecticide",
+            "dosage": "75 g/ha in 500-600 L water",
+            "phi_days": 7
+          }
+        ]
+      },
+      {
+        "name": "Diamondback Moth, Cabbage Looper & Spodoptera litura",
+        "type": "Insect/Pest",
+        "pesticides": [
+          {
+            "active_ingredient": "Dicloromezotiaz 20% SC",
+            "category": "Insecticide",
+            "dosage": "As per CIBRC label",
+            "phi_days": null
+          },
+          {
+            "active_ingredient": "Chlorantraniliprole 10% + Novaluron 20% SC",
+            "category": "Insecticide",
+            "dosage": "As per CIBRC label",
+            "phi_days": null
+          },
+          {
+            "active_ingredient": "Bacillus thuringiensis var. kurstaki",
+            "category": "Bio-Insecticide",
+            "dosage": "As per label claim",
+            "phi_days": null
+          },
+          {
+            "active_ingredient": "SlNPV",
+            "category": "Bio-Insecticide",
+            "dosage": "Early larval stage spray",
+            "phi_days": null
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "crop_id": "cauliflower",
+    "name_en": "Cauliflower",
+    "category": "Vegetables",
+    "issues": [
+      {
+        "name": "Diamondback Moth & Tobacco Caterpillar",
+        "type": "Insect/Pest",
+        "pesticides": [
+          {
+            "active_ingredient": "Bacillus thuringiensis var. kurstaki",
+            "category": "Bio-Insecticide",
+            "dosage": "As per label claim",
+            "phi_days": null
+          },
+          {
+            "active_ingredient": "SlNPV",
+            "category": "Bio-Insecticide",
+            "dosage": "Early larval stage spray",
+            "phi_days": null
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "crop_id": "onion",
+    "name_en": "Onion",
+    "category": "Vegetables",
+    "issues": [
+      {
+        "name": "Spodoptera litura",
+        "type": "Insect/Pest",
+        "pesticides": [
+          {
+            "active_ingredient": "SlNPV",
+            "category": "Bio-Insecticide",
+            "dosage": "Early larval stage spray",
+            "phi_days": null
+          }
+        ]
+      },
+      {
+        "name": "Grassy & Broadleaf Weeds",
+        "type": "Weed",
+        "pesticides": [
+          {
+            "active_ingredient": "Oxyfluorfen + Clodinafop propargyl (verify label)",
+            "category": "Herbicide",
+            "dosage": "As per CIBRC label",
+            "phi_days": null
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "crop_id": "cucumber",
+    "name_en": "Cucumber",
+    "category": "Vegetables",
+    "issues": [
+      {
+        "name": "Downy Mildew",
+        "type": "Fungal",
+        "pesticides": [
+          {
+            "active_ingredient": "Fluopicolide + Cymoxanil SC",
+            "category": "Fungicide",
+            "dosage": "As per CIBRC label",
+            "phi_days": null
+          },
+          {
+            "active_ingredient": "Iprovalicarb + Copper oxychloride WG",
+            "category": "Fungicide",
+            "dosage": "As per CIBRC label",
+            "phi_days": null
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "crop_id": "tea",
+    "name_en": "Tea",
+    "category": "Plantation Crops",
+    "issues": [
+      {
+        "name": "Red Spider Mite & Tea Mosquito Bug",
+        "type": "Insect/Pest",
+        "pesticides": [
+          {
+            "active_ingredient": "Bifenthrin 8% SC",
+            "category": "Insecticide / Acaricide",
+            "dosage": "500 ml/ha",
+            "phi_days": null
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "crop_id": "coffee",
+    "name_en": "Coffee",
+    "category": "Plantation Crops",
+    "issues": [
+      {
+        "name": "Whiteflies, Mealybugs & Sucking Pests",
+        "type": "Insect/Pest",
+        "pesticides": [
+          {
+            "active_ingredient": "Beauveria bassiana",
+            "category": "Bio-Insecticide",
+            "dosage": "As per label claim",
+            "phi_days": null
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "crop_id": "coconut",
+    "name_en": "Coconut",
+    "category": "Plantation Crops",
+    "issues": [
+      {
+        "name": "White Grubs & Termites",
+        "type": "Insect/Pest",
+        "pesticides": [
+          {
+            "active_ingredient": "Metarhizium anisopliae",
+            "category": "Bio-Insecticide",
+            "dosage": "Soil application",
+            "phi_days": null
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "crop_id": "banana",
+    "name_en": "Banana",
+    "category": "Fruits",
+    "issues": [
+      {
+        "name": "Fusarium Wilt & Root Rot",
+        "type": "Fungal",
+        "pesticides": [
+          {
+            "active_ingredient": "Trichoderma harzianum",
+            "category": "Bio-Fungicide",
+            "dosage": "Soil application / drenching",
+            "phi_days": null
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "crop_id": "grape",
+    "name_en": "Grapes",
+    "category": "Fruits",
+    "issues": [
+      {
+        "name": "Downy Mildew (Plasmopara viticola)",
+        "type": "Fungal",
+        "pesticides": [
+          {
+            "active_ingredient": "Oxathiapiprolin 2.77% + Mandipropamid 23.08% w/w SC",
+            "category": "Fungicide",
+            "dosage": "As per CIBRC label",
+            "phi_days": null
+          },
+          {
+            "active_ingredient": "Fluopicolide 17.54% + Cymoxanil 21.05% SC",
+            "category": "Fungicide",
+            "dosage": "As per CIBRC label",
+            "phi_days": null
+          },
+          {
+            "active_ingredient": "Iprovalicarb 8.4% + Copper oxychloride 68.2% WG",
+            "category": "Fungicide",
+            "dosage": "As per CIBRC label",
+            "phi_days": null
+          }
+        ]
+      },
+      {
+        "name": "Powdery Mildew",
+        "type": "Fungal",
+        "pesticides": [
+          {
+            "active_ingredient": "Carbendazim 46.27% SC",
+            "category": "Fungicide",
+            "dosage": "46 g / 100 L water (0.046%)",
+            "phi_days": 30
+          },
+          {
+            "active_ingredient": "Fluxapyroxad + Azoxystrobin SC",
+            "category": "Fungicide",
+            "dosage": "As per CIBRC label",
+            "phi_days": null
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "crop_id": "mango",
+    "name_en": "Mango",
+    "category": "Fruits",
+    "issues": [
+      {
+        "name": "Powdery Mildew",
+        "type": "Fungal",
+        "pesticides": [
+          {
+            "active_ingredient": "Carbendazim 46.27% SC",
+            "category": "Fungicide",
+            "dosage": "46 g / 100 L water (0.046%)",
+            "phi_days": 15
+          }
+        ]
+      },
+      {
+        "name": "Mango Hoppers",
+        "type": "Insect/Pest",
+        "pesticides": [
+          {
+            "active_ingredient": "Registered Contact/Systemic Insecticide",
+            "category": "Insecticide",
+            "dosage": "5-15 L spray/tree (0.025%)",
+            "phi_days": 20
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "crop_id": "pomegranate",
+    "name_en": "Pomegranate",
+    "category": "Fruits",
+    "issues": [
+      {
+        "name": "Leaf & Fruit Spot",
+        "type": "Fungal",
+        "pesticides": [
+          {
+            "active_ingredient": "Aureofungin 46.15% w/v SP",
+            "category": "Fungicide",
+            "dosage": "0.1% in 500 L water/ha",
+            "phi_days": 28
+          }
+        ]
+      },
+      {
+        "name": "Thrips & Aphids",
+        "type": "Insect/Pest",
+        "pesticides": [
+          {
+            "active_ingredient": "Sulfoxaflor + Bifenthrin SE",
+            "category": "Insecticide",
+            "dosage": "As per CIBRC label",
+            "phi_days": null
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "crop_id": "apple",
+    "name_en": "Apple",
+    "category": "Fruits",
+    "issues": [
+      {
+        "name": "Scab, Fly Speck & Bitter Rot",
+        "type": "Fungal",
+        "pesticides": [
+          {
+            "active_ingredient": "Captan 75% WP",
+            "category": "Fungicide",
+            "dosage": "1667 g / 1000 L water/ha (0.12%)",
+            "phi_days": null
+          }
+        ]
+      },
+      {
+        "name": "Post-Harvest Ripening Control",
+        "type": "Growth Regulator",
+        "pesticides": [
+          {
+            "active_ingredient": "1-Methylcyclopropene (1-MCP) 2% Tablet",
+            "category": "Plant Growth Regulator",
+            "dosage": "As per CIBRC label",
+            "phi_days": null
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "crop_id": "rose",
+    "name_en": "Rose (Ornamental)",
+    "category": "Floriculture",
+    "issues": [
+      {
+        "name": "Powdery Mildew",
+        "type": "Fungal",
+        "pesticides": [
+          {
+            "active_ingredient": "Bupirimate 26.7% w/w EC",
+            "category": "Fungicide",
+            "dosage": "1000 ml/ha",
+            "phi_days": null
+          }
+        ]
+      },
+      {
+        "name": "Red Spider Mites (Tetranychus urticae)",
+        "type": "Insect/Pest",
+        "pesticides": [
+          {
+            "active_ingredient": "Abamectin 1.9% EC",
+            "category": "Acaricide",
+            "dosage": "0.00048-0.00096%",
+            "phi_days": null
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "crop_id": "stored_grains",
+    "name_en": "Stored Grains (Cereals, Millets, Pulses, Spices, Oilseeds)",
+    "category": "Post-Harvest / Storage",
+    "issues": [
+      {
+        "name": "Rice Weevil, Khapra Beetle & Lesser Grain Borer",
+        "type": "Storage Pest",
+        "pesticides": [
+          {
+            "active_ingredient": "Aluminium Phosphide 56% (3g Tablet / 10g Pouch)",
+            "category": "Fumigant (Restricted Use)",
+            "dosage": "3 tablets/ton or 150 g/100 m3 (strictly by licensed experts)",
+            "phi_days": 5
+          }
+        ]
+      }
+    ]
+  }
+]

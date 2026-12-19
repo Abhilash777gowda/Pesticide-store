@@ -1,0 +1,25 @@
+name: Application checks
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      NEXT_TELEMETRY_DISABLED: 1
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: if test -f package-lock.json; then npm ci; else npm install; fi
+      - run: npm run typecheck
+      - run: npm test
+      - run: npm run build
+      - run: npx playwright install --with-deps chromium
+      - name: Check local storefront and dashboard
+        run: |
+          npm run start -- --hostname 127.0.0.1 &
+          curl --retry 12 --retry-delay 2 --retry-connrefused --fail --silent --output /dev/null http://127.0.0.1:3000/
+          npm run test:browser
