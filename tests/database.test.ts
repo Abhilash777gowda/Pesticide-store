@@ -16,6 +16,9 @@ create table storage.objects(bucket_id text);`)
     await db.exec(sql)
     const c = normalize(),
       seed = () => db.query('select seed_catalog($1::jsonb)', [JSON.stringify(c)])
+    const snapshot = readFileSync('supabase/catalog-seed.sql', 'utf8')
+    assert.deepEqual(JSON.parse(snapshot.split('$catalog$')[1]), c)
+    await db.exec(snapshot)
     const count = async (table: string) =>
       (await db.query<{ n: number }>('select count(*)::int as n from ' + table)).rows[0].n
     await seed()

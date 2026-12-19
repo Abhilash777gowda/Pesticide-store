@@ -82,7 +82,7 @@ values ('REPLACE_WITH_AUTH_USER_UUID'::uuid)
 on conflict do nothing;
 ```
 
-3. Put the project URL and service role key in the local environment. Validate the data, then seed from a trusted terminal.
+3. In the Supabase SQL Editor, run `supabase/catalog-seed.sql` as project owner after the schema. This option needs no service key. Regenerate the SQL after changing the bundled catalog with `npx tsx scripts/seed.ts --sql`. Alternatively, put the project URL and service role key in the local environment and seed from a trusted terminal.
 
 ```sh
 npx tsx scripts/seed.ts --dry-run
