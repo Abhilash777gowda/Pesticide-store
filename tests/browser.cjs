@@ -109,8 +109,26 @@ const pw = require('playwright'),
     assert.match(await adjustable.locator('output').innerText(), /24 ml \/ 15 L/)
     await go('/crops/pomegranate')
     assert.equal(await page.locator('[data-method]').count(), 3)
-    await go('/crops/paddy-rice')
-    assert.equal(await page.locator('.groupSection').count(), 6)
+    // Visit every public crop page at phone width and verify its own guides and rate cards.
+    const groups = new Map()
+    for (const [key, row] of Object.entries(require('../src/data/field-guides.json'))) {
+      const crop = key.split('/')[0]
+      const rows = groups.get(crop) || []
+      rows.push(row)
+      groups.set(crop, rows)
+    }
+    assert.equal(groups.size, 32)
+    for (const [crop, rows] of groups) {
+      const path = '/crops/' + crop.replaceAll('_', '-')
+      await page.goto('http://127.0.0.1:3000' + path, { waitUntil: 'domcontentloaded' })
+      const guides = page.locator('[data-field-guide="' + crop + '"]')
+      await guides.first().waitFor()
+      assert.equal(await guides.count(), rows.length, path)
+      assert.equal(await guides.locator('[data-method]').count(),
+        rows.reduce((sum, row) => sum + row.rates.length, 0), path)
+      assert.ok(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth), path)
+    }
+    console.log('Checked all ' + groups.size + ' crop pages at mobile width')
     await go('/products')
     await page.locator('.search input').fill('aluminium')
     assert.equal(await page.locator('.product').count(), 1)

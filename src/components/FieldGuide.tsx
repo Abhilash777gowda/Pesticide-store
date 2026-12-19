@@ -75,6 +75,11 @@ function Treatment({ rate: r, issue }: { rate: Rate; issue: Issue }) {
           <Measure label={s.entry}>{r.reentry == null ? s.pack : r.reentry + ' ' + s.hours}</Measure>
         </>}
       </dl>
+      {perLitre(r) && perArea && (
+        <p className={styles.acre}>
+          1 ha · {displayRange(r.amount, factor)} {r.unit} {s.product} · {displayRange(r.water)} L {s.water}
+        </p>
+      )}
       {perArea && (
         <p className={styles.acre}>
           1 {s.acre} ≈ {displayRange(r.amount, factor * 0.40468564224)} {r.unit} {s.product}
