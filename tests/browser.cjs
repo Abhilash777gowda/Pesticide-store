@@ -120,10 +120,17 @@ const pw = require('playwright'),
     assert.equal(groups.size, 32)
     for (const [crop, rows] of groups) {
       const path = '/crops/' + crop.replaceAll('_', '-')
-      await page.goto('http://127.0.0.1:3000' + path, { waitUntil: 'domcontentloaded' })
+      // Next may still be replacing streamed markup at DOMContentLoaded.
+      // Check the rendered page after the saved pickup state has hydrated.
+      await go(path)
+      await page.locator('.pickup b').filter({ hasText: '2' }).waitFor()
       const guides = page.locator('[data-field-guide="' + crop + '"]')
       await guides.first().waitFor()
-      assert.equal(await guides.count(), rows.length, path)
+      const cards = await guides.evaluateAll(nodes => nodes.map(n => ({
+        target: n.closest('.groupSection')?.querySelector('h3')?.textContent,
+        hidden: !!n.closest('[hidden]'),
+      })))
+      assert.equal(cards.length, rows.length, path + ' ' + JSON.stringify(cards))
       assert.equal(await guides.locator('[data-method]').count(),
         rows.reduce((sum, row) => sum + row.rates.length, 0), path)
       assert.ok(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth), path)
