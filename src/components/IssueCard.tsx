@@ -1,7 +1,7 @@
 'use client'
 import { useRef, useState } from 'react'
+import Link from 'next/link'
 import {
-  ArrowUpRight,
   Bug,
   ChevronRight,
   ChevronLeft,
@@ -24,14 +24,10 @@ function Credit({ photo }: { photo: Reference }) {
   if (!photo.source) return null
   return (
     <p className="credit">
-      <a href={photo.source} target="_blank" rel="noreferrer">
-        {photo.author}
-      </a>{' '}
-      ·{' '}
-      <a href={photo.terms} target="_blank" rel="noreferrer">
-        {photo.license}
-      </a>{' '}
-      · {t.scaled}
+      {photo.author} · {photo.license} · {t.scaled}{' '}
+      <Link href={'/photo-credits#' + encodeURIComponent(photo.url)} prefetch={false}>
+        {t.credits}
+      </Link>
     </p>
   )
 }
@@ -178,12 +174,6 @@ export function IssueCard({
           </p>
         )}
         {description && <p>{description}</p>}
-        {matched && (select || !row) && (
-          <a className="textLink guideLink" href={matched.url} target="_blank" rel="noreferrer">
-            {matched.label}
-            <ArrowUpRight />
-          </a>
-        )}
         {select && (
           <button type="button" className="issuePick" onClick={select}>
             {t.s3}

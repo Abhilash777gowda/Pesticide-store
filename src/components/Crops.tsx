@@ -24,7 +24,7 @@ import {
   categories,
   matches,
 } from '@/types/agro'
-import { feedNote, feedWarning, silkSource } from '@/lib/sericulture'
+import { feedNote, feedWarning } from '@/lib/sericulture'
 import { useStore } from './Store'
 import { FieldGuide } from './FieldGuide'
 import fieldText from '@/locales/field.json'
@@ -146,9 +146,6 @@ function Silk() {
     <aside className="warn my-5">
       <strong>{feedNote[lang]}</strong>
       <p>{feedWarning[lang]}</p>
-      <a href={silkSource} target="_blank" rel="noreferrer" className="underline">
-        Central Silk Board ↗
-      </a>
     </aside>
   )
 }
@@ -198,7 +195,7 @@ export function CropDetail({ id }: { id: string }) {
       {id === 'mulberry' ? <Silk /> : <p className="notice">{local ? t.review : t.safe}</p>}
       {!issues.length && <p>{t.empty}</p>}
       {issues.map((issue) => (
-        <section key={issue.id} className="groupSection">
+        <section key={issue.id} id={issue.id} className="groupSection scroll-mt-24">
           <IssueCard issue={issue} cropId={id} />
           <FieldGuide crop={crop} issue={issue} />
           <Solutions crop={crop} issue={issue} />

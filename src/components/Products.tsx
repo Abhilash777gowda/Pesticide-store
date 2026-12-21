@@ -23,11 +23,13 @@ import {
   restricted,
   packs,
   cropUrl,
-  ppqs,
 } from '@/types/agro'
 import { feedWarning } from '@/lib/sericulture'
 import { useStore } from './Store'
 import { Photo } from './Photo'
+import { PackDirectory } from './PackDirectory'
+import { PackPhoto, exampleFor } from './PackPhoto'
+import copy from '@/locales/field.json'
 import { SearchBox } from './SearchBox'
 export function ToxicityBadge({ color }: { color: Product['toxicity_triangle'] }) {
   const { t } = useStore()
@@ -84,6 +86,8 @@ export function ProductCard({
           {p.in_stock ? t.stock : local ? t.verify : t.out}
         </small>
       </div>
+      {!p.image_url && !blocked && !p.brand_name && exampleFor(p.active_ingredient) &&
+        <PackPhoto formulation={p.active_ingredient} />}
       {p.image_url && (
         <Photo
           className={detail ? 'productPhoto largePhoto' : 'productPhoto'}
@@ -161,7 +165,7 @@ export function ProductCard({
   )
 }
 export function Products() {
-  const { c, t, local } = useStore(),
+  const { c, t, lang, local } = useStore(),
     [query, set] = useState(''),
     [cat, choose] = useState(''),
     [color, pick] = useState(''),
@@ -211,10 +215,12 @@ export function Products() {
         </label>
       </div>
       {local && <p className="warn mb-5">{t.review}</p>}
-      {!products.length ? (
+      {!c.products.length && !color && !stock && !q && !cat ? (
+        <p className="notice">{copy[lang].noInventory}</p>
+      ) : !products.length ? (
         <div className="empty">
           <Package />
-          {c.products.length ? t.none : t.empty}
+          {copy[lang].shop} · {t.none}
           <button
             className="secondary"
             onClick={() => {
@@ -239,6 +245,7 @@ export function Products() {
           {t.show} · {products.length - limit}
         </button>
       )}
+      {!stock && !color && <PackDirectory category={cat} query={q} />}
     </div>
   )
 }
@@ -302,9 +309,8 @@ export function ProductDetail({ id }: { id: string }) {
           {!links.length && <p>{t.empty}</p>}
           <h3>{t.notice}</h3>
           <p>{t.safe}</p>
-          <a href={ppqs} target="_blank" rel="noreferrer" className="textLink">
-            {t.register} ↗
-          </a>
+          <p>{copy[lang].legal}</p>
+          <p>{copy[lang].timing}</p>
         </div>
       </div>
     </div>

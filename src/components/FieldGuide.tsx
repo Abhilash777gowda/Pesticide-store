@@ -1,8 +1,8 @@
 'use client'
 import { useState, type ReactNode } from 'react'
-import Link from 'next/link'
-import { ArrowUpRight, BookOpen, Leaf, MessageCircle, ShieldAlert } from 'lucide-react'
-import { cropName, issueName, whatsapp, type Crop, type Issue } from '@/types/agro'
+import { PackPhoto } from './PackPhoto'
+import { BookOpen, Leaf, Search, ShieldCheck, ShieldAlert } from 'lucide-react'
+import { issueName, type Crop, type Issue } from '@/types/agro'
 import { canScale, displayRange, fieldGuide, isSeed, perLitre, perTank, type Rate } from '@/lib/field-guide'
 import copy from '@/locales/field.json'
 import { useStore } from './Store'
@@ -57,12 +57,16 @@ function Treatment({ rate: r, issue }: { rate: Rate; issue: Issue }) {
     <article className={styles.rate} data-method={r.method}>
       <div className={styles.bar}>
         <strong>{s[r.method]}</strong>
-        <a href={r.source} className="textLink" target="_blank" rel="noreferrer">
-          {s.read} · {r.reference} <ArrowUpRight />
-        </a>
+        <small>{r.reference}</small>
       </div>
-      <p className={styles.target}>{s.for} · {r.target?.[lang] || issueName(issue, lang)}</p>
-      <h4>{r.formulation}</h4>
+      <div className={styles.identity}>
+        <PackPhoto formulation={r.formulation} />
+        <div>
+          <p className={styles.target}>{s.for} · {r.target?.[lang] || issueName(issue, lang)}</p>
+          <h4>{r.formulation}</h4>
+          <p className={styles.disclaimer}>{s.exampleNote}</p>
+        </div>
+      </div>
       <p>{r.note[lang]}</p>
       {seed && <p className={styles.caution}>{s.treated}</p>}
       <dl className={styles.numbers}>
@@ -92,43 +96,58 @@ function Treatment({ rate: r, issue }: { rate: Rate; issue: Issue }) {
 }
 
 export function FieldGuide({ crop, issue }: { crop: Crop; issue: Issue }) {
-  const { lang, t, whatsappNumber } = useStore()
+  const { lang } = useStore()
   const s = copy[lang]
   const g = fieldGuide(crop, issue)
   if (!g) return null
-  const ask = whatsapp(whatsappNumber, [cropName(crop, lang), issueName(issue, lang), s.question].join('\n'))
+  const method = g.rates[0]
+  const restriction = g.limit?.[lang] || (
+    crop.crop_id === 'mulberry' ? s.silk :
+    !method ? s.missing :
+    isSeed(method) ? s.seedRule :
+    method.method === 'weed' ? s.weeds :
+    method.method === 'drench' || method.method === 'granule' ? s.soilRule :
+    issue.type === 'Insect/Pest' ? s.insects : s.fungus
+  )
   return (
     <section className={styles.guide} data-field-guide={crop.crop_id}>
-      <div className={styles.first}>
-        <div className={styles.bar}>
-          <h3><Leaf size={19} />{s.first}</h3>
-          <a className="textLink" href={g.guide} target="_blank" rel="noreferrer">
-            {s.field} <ArrowUpRight />
-          </a>
+      <div className={styles.care}>
+        <div data-care="cause">
+          <h3><Search size={18} />{s.cause}</h3>
+          <p>{g.cause[lang]}</p>
         </div>
-        <p>{g.action[lang]}</p>
+        <div data-care="prevention">
+          <h3><ShieldCheck size={19} />{s.prevent}</h3>
+          <p>{g.prevention[lang]}</p>
+        </div>
+        <div data-care="control">
+          <h3><Leaf size={19} />{s.first}</h3>
+          <p>{g.action[lang]}</p>
+        </div>
       </div>
-      {g.rates.length > 0 ? (
+      <div data-care="restrictions" className={styles.warning}>
+        <ShieldAlert size={19} />
+        <div>
+          <strong>{g.rates.length ? s.rule : s.noSpray}</strong>
+          <p>{restriction}</p>
+          {g.rates.length > 0 && <p>{s.help}</p>}
+          <details className={styles.label}>
+            <summary>{s.label}</summary>
+            <p>{s.legal}</p>
+            <p>{s.safety}</p>
+            <p>{s.timing}</p>
+          </details>
+        </div>
+      </div>
+      {g.rates.length > 0 && (
         <>
           <h3><BookOpen size={19} />{s.reference}</h3>
-          <div className={styles.warning}>
-            <ShieldAlert size={19} />
-            <div><p>{s.check}</p><p>{s.safety}</p></div>
-          </div>
           {g.rates.length > 1 && <strong className={styles.caution}>{s.pick}</strong>}
           {g.rates.map((r, i) => (
             <Treatment key={crop.crop_id + issue.id + i} issue={issue} rate={r} />
           ))}
         </>
-      ) : <p className={styles.warning}>{s.missing}</p>}
-      <div className={styles.bar}>
-        <Link className="textLink" href="/safety">{t.guide1} <ArrowUpRight /></Link>
-        {ask && g.rates.length > 0 && (
-          <a href={ask} target="_blank" rel="noreferrer" className="textLink">
-            <MessageCircle /> {s.ask}
-          </a>
-        )}
-      </div>
+      )}
     </section>
   )
 }

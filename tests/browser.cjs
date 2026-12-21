@@ -59,6 +59,15 @@ const pw = require('playwright'),
     await page.locator('.issuePick').first().click()
     const reference = page.locator('[data-field-guide="paddy_rice"]')
     await reference.getByText('Treatment guide', { exact: true }).waitFor()
+    const cache = require('../src/data/pack-cache.json')
+    assert.equal(await reference.locator('a[href^="http"]').count(), 0)
+    await reference.locator('summary').click()
+    await reference.getByText(/current CIB&RC label/).waitFor()
+    if (cache['ju-art']) {
+      await reference.locator('[data-pack="ju-art"]').click()
+      await reference.locator('dialog[open] img').evaluate(img => img.decode())
+      await page.keyboard.press('Escape')
+    }
     assert.match(await reference.locator('output').innerText(), /15 ml \/ 15 L/)
     await reference.locator('select').selectOption('16')
     assert.match(await reference.locator('output').innerText(), /16 ml \/ 16 L/)
@@ -131,12 +140,30 @@ const pw = require('playwright'),
         hidden: !!n.closest('[hidden]'),
       })))
       assert.equal(cards.length, rows.length, path + ' ' + JSON.stringify(cards))
+      for (const key of ['cause', 'prevention', 'control', 'restrictions']) {
+        assert.equal(await guides.locator('[data-care="' + key + '"]').count(), rows.length, path)
+      }
+      assert.equal(await page.locator('.groupSection a[href^="http"]').count(), 0, path)
       assert.equal(await guides.locator('[data-method]').count(),
         rows.reduce((sum, row) => sum + row.rates.length, 0), path)
       assert.ok(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth), path)
     }
     console.log('Checked all ' + groups.size + ' crop pages at mobile width')
     await go('/products')
+    const album = page.locator('[data-pack-directory]')
+    await album.waitFor()
+    const examples = album.locator('[data-pack] img')
+    const count = Object.keys(cache).length
+    assert.equal(await examples.count(), count)
+    await examples.evaluateAll(async images => {
+      for (const image of images) image.loading = 'eager'
+      await Promise.all(images.map(image => image.decode()))
+    })
+    console.log('Decoded', count, 'locally served pack examples')
+    await page.locator('.search input').fill('Coragen')
+    assert.equal(await album.locator('article').count(), 1)
+    await album.locator('summary').click()
+    assert.ok((await album.locator('a').first().getAttribute('href')).startsWith('/crops/'))
     await page.locator('.search input').fill('aluminium')
     assert.equal(await page.locator('.product').count(), 1)
     await click('View details')

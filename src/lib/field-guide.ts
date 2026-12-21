@@ -1,5 +1,7 @@
 import type { Crop, Issue, Language } from '../types/agro'
 import entries from '../data/field-guides.json'
+import care from '../data/crop-care.json'
+import limits from '../data/target-limits.json'
 
 type Text = Record<Language, string>
 export type Rate = {
@@ -26,13 +28,16 @@ type Guide = {
   guide: string
   rates: Rate[]
 }
+const guidance: Record<string, { cause: Text; prevention: Text }> = care
+const cautions: Record<string, Text> = limits
 const guides = entries as Record<string, Guide>
 
 // The same symptom, ingredient or issue ID may have different uses on another crop.
-export function fieldGuide(crop: Crop, issue: Issue): Guide | undefined {
-  const row = guides[crop.crop_id + '/' + issue.id]
+export function fieldGuide(crop: Crop, issue: Issue) {
+  const key = crop.crop_id + '/' + issue.id
+  const row = guides[key]
   if (row?.cropName === crop.name_en && row.issueName === issue.name && row.type === issue.type)
-    return row
+    return { ...row, ...guidance[key], limit: cautions[key] as Text | undefined }
 }
 
 export const isSeed = (r: Rate) => ['seed', 'seed10', 'tuber'].includes(r.method)
