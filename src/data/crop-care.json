@@ -1,0 +1,842 @@
+{
+  "paddy_rice/fungal-blast-sheath-blight": {
+    "cause": {
+      "en": "Blast and sheath blight are different fungal diseases. Long periods of leaf wetness favour blast. A crowded, humid canopy favours sheath blight.",
+      "kn": "ಬೆಂಕಿ ರೋಗ ಮತ್ತು ಕವಚ ಕೊಳೆ ಬೇರೆ ಶಿಲೀಂಧ್ರ ರೋಗಗಳು. ದೀರ್ಘ ಎಲೆ ತೇವ ಮೊದಲನೆಯದಕ್ಕೆ, ದಟ್ಟ ತೇವದ ಬೆಳೆ ಎರಡನೆಯದಕ್ಕೆ ಅನುಕೂಲ.",
+      "hi": "ब्लास्ट और शीथ ब्लाइट अलग फफूंद हैं। देर तक गीली पत्ती में ब्लास्ट और घनी नम फसल में शीथ ब्लाइट बढ़ता है।"
+    },
+    "prevention": {
+      "en": "Use a locally resistant variety, space hills well and split nitrogen as advised. Check lower sheaths after wet spells.",
+      "kn": "ಸ್ಥಳೀಯ ನಿರೋಧಕ ತಳಿ ಆರಿಸಿ. ಅಂತರವಿಟ್ಟು ನಾಟಿ ಮಾಡಿ. ಸಲಹೆಯಂತೆ ಸಾರಜನಕ ಭಾಗವಾಗಿ ಕೊಡಿ. ಮಳೆ ಬಳಿಕ ಕವಚ ನೋಡಿ.",
+      "hi": "स्थानीय प्रतिरोधी किस्म लें। दूरी पर रोपें, नाइट्रोजन बाँटकर दें और बारिश के बाद नीचे के आवरण देखें।"
+    }
+  },
+  "paddy_rice/fungal-brown-leaf-spot": {
+    "cause": {
+      "en": "A seed-borne fungus can also survive on rice debris. Nutrient imbalance and water stress make spotting worse.",
+      "kn": "ಬೀಜ ಮತ್ತು ಭತ್ತದ ಅವಶೇಷದಲ್ಲಿರುವ ಶಿಲೀಂಧ್ರ ಕಾರಣ. ನೀರು ಮತ್ತು ಪೋಷಕಾಂಶದ ಕೊರತೆಯಲ್ಲಿ ಹಾನಿ ಹೆಚ್ಚು.",
+      "hi": "बीज और धान के अवशेष में फफूंद रह सकती है। पोषण असंतुलन और पानी की कमी से नुकसान बढ़ता है।"
+    },
+    "prevention": {
+      "en": "Use tested seed. Correct deficiencies with a soil test and avoid repeated moisture stress during crop growth.",
+      "kn": "ಪರೀಕ್ಷಿತ ಬೀಜ ಬಳಸಿ. ಮಣ್ಣು ಪರೀಕ್ಷಿಸಿ ಕೊರತೆ ಸರಿಪಡಿಸಿ. ಬೆಳೆಗೆ ನೀರಿನ ಒತ್ತಡ ತಪ್ಪಿಸಿ.",
+      "hi": "जाँचा बीज लें। मिट्टी जाँच के अनुसार कमी सुधारें और बार बार पानी की कमी न होने दें।"
+    }
+  },
+  "paddy_rice/bacterial-bacterial-leaf-blight": {
+    "cause": {
+      "en": "Bacteria enter leaf openings or wounds. Wind-driven rain and shared irrigation can carry infection between hills.",
+      "kn": "ಬ್ಯಾಕ್ಟೀರಿಯಾ ಎಲೆಯ ರಂಧ್ರ ಅಥವಾ ಗಾಯದ ಮೂಲಕ ಬರುತ್ತದೆ. ಮಳೆ ಗಾಳಿ ಮತ್ತು ನೀರಿನಿಂದ ಹರಡಬಹುದು.",
+      "hi": "जीवाणु पत्ती के छिद्र या घाव से घुसते हैं। हवा के साथ वर्षा और साझा सिंचाई से फैल सकते हैं।"
+    },
+    "prevention": {
+      "en": "Plant resistant rice and keep field channels clear. Use healthy seedlings and avoid injuring leaves during transplanting.",
+      "kn": "ನಿರೋಧಕ ಭತ್ತ ಹಾಗೂ ಆರೋಗ್ಯಕರ ಸಸಿ ಬಳಸಿ. ಕಾಲುವೆ ಸ್ವಚ್ಛವಿಡಿ. ನಾಟಿಯಲ್ಲಿ ಎಲೆಗೆ ಗಾಯ ಮಾಡಬೇಡಿ.",
+      "hi": "प्रतिरोधी धान और स्वस्थ पौध लें। नाली साफ रखें। रोपाई में पत्ती न कटे।"
+    }
+  },
+  "paddy_rice/insect-pest-brown-plant-hopper-bph-white-backed-plant-hopper-green-leaf-hopper": {
+    "cause": {
+      "en": "Hoppers remove plant sap. Dense nitrogen-rich growth shelters colonies, especially at the base of tillers.",
+      "kn": "ಜಿಗಿಹುಳು ರಸ ಹೀರುತ್ತದೆ. ಅಧಿಕ ಸಾರಜನಕದ ದಟ್ಟ ಗಿಡದ ಬುಡದಲ್ಲಿ ಗುಂಪು ಹೆಚ್ಚುತ್ತದೆ.",
+      "hi": "फुदके रस चूसते हैं। अधिक नाइट्रोजन वाली घनी फसल के आधार पर झुंड छिपते हैं।"
+    },
+    "prevention": {
+      "en": "Leave inspection lanes. Keep bund weeds down and protect spiders by avoiding routine insecticide sprays.",
+      "kn": "ಪರಿಶೀಲನೆಗೆ ಜಾಗ ಬಿಡಿ. ಬದು ಕಳೆ ತೆಗೆಯಿರಿ. ಅನಗತ್ಯ ಸಿಂಪಡಣೆ ತಪ್ಪಿಸಿ ಜೇಡ ಉಳಿಸಿ.",
+      "hi": "निरीक्षण का रास्ता छोड़ें। मेड़ की घास हटाएँ। बेवजह छिड़काव से बचकर मकड़ियाँ बचाएँ।"
+    }
+  },
+  "paddy_rice/insect-pest-yellow-stem-borer-leaf-folder-gall-midge": {
+    "cause": {
+      "en": "Borer larvae tunnel into stems, folders feed inside rolled leaves and midge larvae damage the growing point.",
+      "kn": "ಕೊರಕ ಕಾಂಡದೊಳಗೆ, ಮಡಚುವ ಹುಳು ಎಲೆ ಮಡಿಕೆಯಲ್ಲಿ ತಿನ್ನುತ್ತವೆ. ಗಾಲ್ ಮಿಡ್ಜ್ ಬೆಳೆಯುವ ತುದಿಗೆ ಹಾನಿ ಮಾಡುತ್ತದೆ.",
+      "hi": "छेदक तने में, लपेटक मुड़ी पत्ती में और गॉल मिज बढ़ती कोंपल में नुकसान करता है।"
+    },
+    "prevention": {
+      "en": "Coordinate planting nearby, remove volunteer rice and dispose of infested stubble after harvest. Inspect new folds and silver shoots separately.",
+      "kn": "ಒಂದೇ ಕಾಲದಲ್ಲಿ ನಾಟಿ ಮಾಡಿ. ತಾನಾಗಿ ಬೆಳೆದ ಭತ್ತ ಹಾಗೂ ಬಾಧಿತ ಕೂಳೆ ತೆಗೆಯಿರಿ. ಹೊಸ ಮಡಿಕೆ ಮತ್ತು ಬೆಳ್ಳಿ ಸುಳಿ ನೋಡಿ.",
+      "hi": "आसपास एक समय रोपाई करें। खुद उगे पौधे व संक्रमित ठूँठ हटाएँ। नई मुड़ी पत्तियाँ और चाँदी जैसी कोंपल देखें।"
+    }
+  },
+  "paddy_rice/weed-grassy-broadleaf-weeds-transplanted-rice": {
+    "cause": {
+      "en": "Weed seeds in soil and irrigation channels germinate in gaps between transplanted hills.",
+      "kn": "ಮಣ್ಣು ಮತ್ತು ಕಾಲುವೆಯ ಕಳೆ ಬೀಜ ನಾಟಿಯ ನಡುವಿನ ಖಾಲಿ ಜಾಗದಲ್ಲಿ ಮೊಳೆಯುತ್ತದೆ.",
+      "hi": "मिट्टी और नालियों के बीज रोपाई की खाली जगह में उगते हैं।"
+    },
+    "prevention": {
+      "en": "Level the field, transplant in rows and remove weeds from channels before they set seed. Match water management to the rice stage.",
+      "kn": "ಗದ್ದೆ ಸಮ ಮಾಡಿ ಸಾಲಿನಲ್ಲಿ ನಾಟಿ ಮಾಡಿ. ಕಾಲುವೆ ಕಳೆ ಬೀಜ ಕಟ್ಟುವ ಮುನ್ನ ತೆಗೆದು ಭತ್ತದ ಹಂತಕ್ಕೆ ನೀರು ನಿರ್ವಹಿಸಿ.",
+      "hi": "खेत समतल कर कतार में रोपें। नाली में बीज बनने से पहले निराई करें। फसल अवस्था अनुसार पानी रखें।"
+    }
+  },
+  "wheat/fungal-loose-smut": {
+    "cause": {
+      "en": "The loose smut fungus can be hidden inside apparently sound wheat grain. Diseased heads shed spores during flowering.",
+      "kn": "ಗೋಧಿಯ ಹೊರಗೆ ಚೆನ್ನಾಗಿ ಕಾಣುವ ಕಾಳಿನೊಳಗೆ ಕಾಡಿಗೆ ಶಿಲೀಂಧ್ರ ಇರಬಹುದು. ಹೂವಿನ ವೇಳೆ ಬೀಜಾಣು ಹರಡುತ್ತದೆ.",
+      "hi": "स्वस्थ दिखते गेहूँ के दाने के भीतर कंडुआ फफूंद हो सकती है। फूल आते समय बीजाणु फैलते हैं।"
+    },
+    "prevention": {
+      "en": "Select certified seed from a healthy lot and a locally resistant wheat variety. Inspect at heading before selecting seed for next year.",
+      "kn": "ಪ್ರಮಾಣಿತ ಬೀಜ ಮತ್ತು ನಿರೋಧಕ ತಳಿ ಬಳಸಿ. ಮುಂದಿನ ಬೀಜ ಆಯ್ಕೆ ಮುನ್ನ ತೆನೆ ಹಂತದಲ್ಲಿ ಪರಿಶೀಲಿಸಿ.",
+      "hi": "प्रमाणित बीज और प्रतिरोधी किस्म लें। अगली बार बीज रखने से पहले बाली निकलते समय खेत जाँचें।"
+    }
+  },
+  "wheat/weed-phalaris-minor-broadleaf-weeds": {
+    "cause": {
+      "en": "Phalaris sprouts alongside wheat and competes for nutrients. Repeating one weedkiller can select resistant plants.",
+      "kn": "ಫ್ಯಾಲರಿಸ್ ಗೋಧಿಯೊಂದಿಗೆ ಮೊಳೆತು ಪೋಷಕಾಂಶಕ್ಕೆ ಸ್ಪರ್ಧಿಸುತ್ತದೆ. ಒಂದೇ ಔಷಧಕ್ಕೆ ನಿರೋಧಕ ಕಳೆ ಉಳಿಯಬಹುದು.",
+      "hi": "गुल्ली डंडा गेहूँ के साथ उगता है। एक ही खरपतवारनाशी बार बार देने से प्रतिरोधी पौधे बच सकते हैं।"
+    },
+    "prevention": {
+      "en": "Sow clean seed in uniform rows, rotate crops and clean machinery before moving to a clean field.",
+      "kn": "ಸ್ವಚ್ಛ ಬೀಜ ಸಮ ಸಾಲಿನಲ್ಲಿ ಬಿತ್ತಿ ಬೆಳೆ ಪರಿವರ್ತಿಸಿ. ಬೇರೆ ಜಮೀನಿಗೆ ಮುನ್ನ ಯಂತ್ರ ಸ್ವಚ್ಛಗೊಳಿಸಿ.",
+      "hi": "साफ बीज समान कतारों में बोएँ। फसल बदलें और दूसरे खेत से पहले मशीन साफ करें।"
+    }
+  },
+  "wheat/fungal-soil-borne-diseases-root-rot-wilt": {
+    "cause": {
+      "en": "Several soil fungi attack young roots or stem bases. Compacted or poorly drained patches can also stunt roots.",
+      "kn": "ಮಣ್ಣಿನ ವಿವಿಧ ಶಿಲೀಂಧ್ರಗಳು ಬೇರು ಅಥವಾ ಬುಡಕ್ಕೆ ತಗಲುತ್ತವೆ. ಗಟ್ಟಿಮಣ್ಣು ಅಥವಾ ನೀರು ನಿಂತರೆ ಬೆಳವಣಿಗೆ ಕುಂಠಿತ.",
+      "hi": "कई मृदाजनित फफूंद जड़ या तने के आधार को नुकसान देती हैं। सख्त मिट्टी या जलभराव भी बढ़वार रोकते हैं।"
+    },
+    "prevention": {
+      "en": "Avoid sowing into soggy soil. Use vigorous seed, clear blocked drains and rotate away from susceptible cereals after diagnosis.",
+      "kn": "ತೇವ ತುಂಬಿದ ಮಣ್ಣಿಗೆ ಬಿತ್ತಬೇಡಿ. ಉತ್ತಮ ಬೀಜ ಬಳಸಿ. ನೀರು ಹೊರಹಾಕಿ ರೋಗ ಖಚಿತವಾದ ಬಳಿಕ ಬೆಳೆ ಬದಲಿಸಿ.",
+      "hi": "जलभराव में न बोएँ। मजबूत बीज लें, नालियाँ खोलें और रोग पहचानकर फसल चक्र बदलें।"
+    }
+  },
+  "barley/fungal-loose-smut": {
+    "cause": {
+      "en": "Loose smut of barley develops from infection inside the seed. A healthy-looking kernel may carry it.",
+      "kn": "ಬಾರ್ಲಿಯ ಕಾಡಿಗೆ ರೋಗ ಬೀಜದ ಒಳಗಿನ ಸೋಂಕಿನಿಂದ ಬರುತ್ತದೆ. ಹೊರಗೆ ಆರೋಗ್ಯಕರವಾಗಿ ಕಾಣಬಹುದು.",
+      "hi": "जौ का खुला कंडुआ बीज के अंदर के संक्रमण से होता है। दाना स्वस्थ दिख सकता है।"
+    },
+    "prevention": {
+      "en": "Choose certified barley seed. Inspect heads at emergence and keep affected lots out of seed stores.",
+      "kn": "ಪ್ರಮಾಣಿತ ಬಾರ್ಲಿ ಬೀಜ ಆರಿಸಿ. ತೆನೆ ಹೊರಬಂದಾಗ ನೋಡಿ. ಬಾಧಿತ ಕಾಳು ಬೀಜಕ್ಕೆ ಇಡಬೇಡಿ.",
+      "hi": "प्रमाणित जौ बोएँ। बाली निकलते ही जाँचें। प्रभावित अनाज बीज भंडार में न रखें।"
+    }
+  },
+  "maize/insect-pest-fall-armyworm-caterpillars": {
+    "cause": {
+      "en": "Fall armyworm moths lay egg masses on maize. Young larvae scrape leaves before moving deep into the whorl.",
+      "kn": "ಫಾಲ್ ಸೈನಿಕ ಪತಂಗ ಎಲೆ ಮೇಲೆ ಗುಂಪಾಗಿ ಮೊಟ್ಟೆ ಇಡುತ್ತದೆ. ಮರಿ ಎಲೆ ಕೆರೆದು ಸುಳಿಯೊಳಗೆ ಹೋಗುತ್ತದೆ.",
+      "hi": "फॉल आर्मीवर्म पतंगा मक्का पर गुच्छे में अंडे देता है। छोटी सूंडी पत्ती खुरचकर गोभ में जाती है।"
+    },
+    "prevention": {
+      "en": "Scout from emergence and after new leaf growth. Avoid staggered sowing within one block and protect natural enemies.",
+      "kn": "ಮೊಳಕೆಯಿಂದ ಹೊಸ ಎಲೆ ಬರುವವರೆಗೆ ಪರಿಶೀಲಿಸಿ. ಒಂದೇ ಭಾಗದಲ್ಲಿ ಹಂತ ಹಂತದ ಬಿತ್ತನೆ ತಪ್ಪಿಸಿ ಮಿತ್ರಕೀಟ ಉಳಿಸಿ.",
+      "hi": "अंकुरण से नई पत्तियाँ जाँचें। एक हिस्से में अलग अलग तारीखों पर बुवाई से बचें और मित्रकीट बचाएँ।"
+    }
+  },
+  "maize/insect-pest-stem-borer-shoot-fly-thrips": {
+    "cause": {
+      "en": "Stem borers tunnel through stems. Shoot fly attacks the growing point of seedlings. Thrips scrape emerging leaves.",
+      "kn": "ಕೊರಕ ಕಾಂಡದಲ್ಲಿ ಸುರಂಗ ಮಾಡುತ್ತದೆ. ಚಿಗುರು ನೊಣ ಸಸಿ ತುದಿಗೆ, ಥ್ರಿಪ್ಸ್ ಹೊಸ ಎಲೆಗೆ ಹಾನಿ ಮಾಡುತ್ತದೆ.",
+      "hi": "छेदक तने में सुरंग बनाता है। प्ररोह मक्खी अंकुर की गोभ और थ्रिप्स नई पत्तियों को नुकसान देते हैं।"
+    },
+    "prevention": {
+      "en": "Sow on time, remove old bored stalks and inspect young plants for new damage before the canopy closes.",
+      "kn": "ಸಕಾಲಕ್ಕೆ ಬಿತ್ತನೆ ಮಾಡಿ. ಕೊರೆದ ಹಳೆಯ ಕಾಂಡ ತೆಗೆದು ಎಳೆಯ ಗಿಡದಲ್ಲಿ ಹೊಸ ಹಾನಿ ನೋಡಿ.",
+      "hi": "समय पर बोएँ। छिदे पुराने डंठल हटाएँ और पत्तियाँ फैलने से पहले नई क्षति देखें।"
+    }
+  },
+  "maize/weed-weeds": {
+    "cause": {
+      "en": "Early gaps between maize rows let fast-growing weeds take light, nutrients and water.",
+      "kn": "ಮೆಕ್ಕೆಜೋಳದ ಸಾಲು ನಡುವಿನ ಜಾಗದಲ್ಲಿ ಕಳೆ ಬೇಗ ಬೆಳೆದು ಬೆಳಕು, ನೀರು, ಪೋಷಕಾಂಶ ಬಳಸುತ್ತದೆ.",
+      "hi": "मक्का की खाली कतारों में तेजी से बढ़ती घास प्रकाश, पानी और पोषण लेती है।"
+    },
+    "prevention": {
+      "en": "Start with a clean seedbed and uniform crop stand. Remove early weed flushes and prevent seed production on borders.",
+      "kn": "ಕಳೆರಹಿತ ಮಡಿಯಲ್ಲಿ ಸಮವಾಗಿ ಬಿತ್ತಿ ಮೊದಲ ಕಳೆ ತೆಗೆದು ಅಂಚಿನ ಕಳೆ ಬೀಜ ಕಟ್ಟದಿರಲಿ.",
+      "hi": "साफ खेत में समान बुवाई करें। पहली खेप की निराई करें और किनारों पर बीज न बनने दें।"
+    }
+  },
+  "red_gram/insect-pest-pod-borer": {
+    "cause": {
+      "en": "Helicoverpa moths lay eggs on tender growth and flowers. Larvae move into pods and eat developing seeds.",
+      "kn": "ಹೆಲಿಕೋವರ್ಪಾ ಹೂ ಮತ್ತು ಚಿಗುರಿನ ಮೇಲೆ ಮೊಟ್ಟೆ ಇಡುತ್ತದೆ. ಮರಿ ಕಾಯಿ ಕೊರೆದು ಕಾಳು ತಿನ್ನುತ್ತದೆ.",
+      "hi": "हेलिकोवर्पा नई बढ़वार और फूलों पर अंडे देता है। सूंडी फली छेदकर बनते दाने खाती है।"
+    },
+    "prevention": {
+      "en": "Begin scouting at flowering. Use species-specific monitoring traps and protect birds and beneficial insects.",
+      "kn": "ಹೂ ಹಂತದಿಂದ ನೋಡಿ. ಜಾತಿಗೆ ತಕ್ಕ ವೀಕ್ಷಣಾ ಬಲೆ ಬಳಸಿ. ಹಕ್ಕಿ ಮತ್ತು ಮಿತ್ರಕೀಟ ಉಳಿಸಿ.",
+      "hi": "फूल आते ही निरीक्षण शुरू करें। प्रजाति के अनुसार निगरानी जाल लगाएँ। पक्षी और मित्रकीट बचाएँ।"
+    }
+  },
+  "red_gram/fungal-fusarium-wilt-root-rot-collar-rot": {
+    "cause": {
+      "en": "Fusarium blocks water movement inside the plant. Other soil fungi may rot roots or the collar directly.",
+      "kn": "ಫ್ಯೂಸೇರಿಯಂ ನೀರು ಸಾಗುವ ನಾಳ ತಡೆಯುತ್ತದೆ. ಇತರ ಶಿಲೀಂಧ್ರ ಬೇರು ಅಥವಾ ಬುಡ ಕೊಳೆಯಿಸಬಹುದು.",
+      "hi": "फ्यूजेरियम जलवाहिकाएँ रोकता है। दूसरी फफूंद सीधे जड़ या गर्दन सड़ा सकती है।"
+    },
+    "prevention": {
+      "en": "Choose a resistant pigeon pea variety, rotate with a suitable cereal and keep run-off from affected patches separate.",
+      "kn": "ನಿರೋಧಕ ತೊಗರಿ ತಳಿ ಮತ್ತು ಸೂಕ್ತ ಧಾನ್ಯದ ಬೆಳೆ ಚಕ್ರ ಆರಿಸಿ. ರೋಗಿತ ಭಾಗದ ನೀರು ಬೇರ್ಪಡಿಸಿ.",
+      "hi": "प्रतिरोधी अरहर लें। उपयुक्त अनाज से फसल चक्र बदलें। रोगी हिस्से का पानी अलग रखें।"
+    }
+  },
+  "bengal_gram_black_green_gram/fungal-wilt-damping-off-root-rot": {
+    "cause": {
+      "en": "Different soil pathogens cause early collapse or later wilt in pulses. Prolonged wetness encourages seedling losses.",
+      "kn": "ಬೇರೆ ಮಣ್ಣಿನ ರೋಗಾಣುಗಳು ಬೇಳೆ ಸಸಿ ಬೀಳಲು ಅಥವಾ ಸೊರಗಲು ಕಾರಣ. ತೇವ ಹೆಚ್ಚಿದರೆ ಸಸಿ ನಷ್ಟ ಹೆಚ್ಚುತ್ತದೆ.",
+      "hi": "अलग मृदाजनित रोगाणु दलहन में पौध गिरना या उकठा करते हैं। लगातार नमी से अंकुर अधिक मरते हैं।"
+    },
+    "prevention": {
+      "en": "Keep the seed lots separate by crop. Sow healthy seed in a well-drained bed and avoid excessive irrigation at emergence.",
+      "kn": "ಬೆಳೆವಾರು ಬೀಜ ಬೇರ್ಪಡಿಸಿ. ನೀರು ಬಸಿಯುವ ಮಡಿಯಲ್ಲಿ ಬಿತ್ತಿ ಮೊಳಕೆ ವೇಳೆ ಅಧಿಕ ನೀರು ತಪ್ಪಿಸಿ.",
+      "hi": "हर दलहन का बीज अलग रखें। स्वस्थ बीज अच्छी निकासी में बोएँ और अंकुरण पर अधिक सिंचाई न करें।"
+    }
+  },
+  "bengal_gram_black_green_gram/insect-pest-caterpillars-sucking-pests-aphids-thrips-whiteflies": {
+    "cause": {
+      "en": "Pod borers chew reproductive parts. Aphids and whiteflies suck sap while thrips scar soft leaves and flowers.",
+      "kn": "ಕೊರಕ ಹೂ ಕಾಯಿ ತಿನ್ನುತ್ತದೆ. ಹೇನು ಮತ್ತು ಬಿಳಿನೊಣ ರಸ ಹೀರುತ್ತವೆ. ಥ್ರಿಪ್ಸ್ ಎಲೆ ಹೂ ಕೆರೆಯುತ್ತದೆ.",
+      "hi": "छेदक फूल और फली खाते हैं। माहू और सफेद मक्खी रस चूसते हैं। थ्रिप्स पत्ती व फूल खुरचते हैं।"
+    },
+    "prevention": {
+      "en": "Check the underside of new leaves before flowering and inspect flowers and pods later. Conserve ladybirds and lacewings.",
+      "kn": "ಹೂವಿಗೆ ಮುನ್ನ ಎಳೆ ಎಲೆ ಕೆಳಗೆ, ನಂತರ ಹೂ ಮತ್ತು ಕಾಯಿ ನೋಡಿ. ಗುಲಗುಂಜಿ ಮತ್ತು ಲೇಸ್‌ವಿಂಗ್ ಉಳಿಸಿ.",
+      "hi": "फूल से पहले नई पत्ती के नीचे और बाद में फूल व फली देखें। मित्र भृंग और लेसविंग बचाएँ।"
+    }
+  },
+  "soybean/insect-pest-green-semi-looper-pod-borer-girdle-beetle": {
+    "cause": {
+      "en": "Semiloopers eat leaf area, borers feed in pods and girdle beetles cut rings around shoots that interrupt sap movement.",
+      "kn": "ಲೂಪರ್ ಎಲೆ ತಿನ್ನುತ್ತದೆ. ಕೊರಕ ಕಾಯಿಗೆ ಹಾನಿ ಮಾಡುತ್ತದೆ. ಜೀರುಂಡೆಯ ಉಂಗುರ ಕಚ್ಚು ರಸ ಸಾಗಣೆ ತಡೆಯುತ್ತದೆ.",
+      "hi": "सेमीलूपर पत्तियाँ और छेदक फलियाँ खाते हैं। गर्डल बीटल के गोल कट रस का प्रवाह रोकते हैं।"
+    },
+    "prevention": {
+      "en": "Scout from branching to pod fill, remove girdled stems early and clean up infested crop residues after harvest.",
+      "kn": "ಕವಲಿನಿಂದ ಕಾಯಿ ತುಂಬುವವರೆಗೆ ನೋಡಿ. ಉಂಗುರ ಕಚ್ಚಿದ ಕಾಂಡ ಬೇಗ ತೆಗೆದು ಕೊಯ್ಲಿನ ಬಳಿಕ ಕಸ ಸ್ವಚ್ಛಗೊಳಿಸಿ.",
+      "hi": "शाखा से फली भरने तक देखें। कटी शाखाएँ जल्दी हटाएँ और फसल के बाद प्रभावित अवशेष हटाएँ।"
+    }
+  },
+  "soybean/insect-pest-spodoptera-litura-tobacco-caterpillar": {
+    "cause": {
+      "en": "Spodoptera moths lay hairy egg clusters. The first caterpillars feed together, then disperse across soybean plants.",
+      "kn": "ಸ್ಪೋಡೋಪ್ಟೆರಾ ಪತಂಗ ಕೂದಲಿನ ಮೊಟ್ಟೆ ಗುಂಪು ಇಡುತ್ತದೆ. ಮರಿ ಮೊದಲು ಒಟ್ಟಿಗೆ ತಿಂದು ನಂತರ ಸೋಯಾದಲ್ಲಿ ಹರಡುತ್ತದೆ.",
+      "hi": "स्पोडोप्टेरा पतंगा रोएँदार अंडे देता है। सूंडियाँ पहले साथ खाती हैं और फिर सोयाबीन में फैलती हैं।"
+    },
+    "prevention": {
+      "en": "Check for pale patches and egg clusters before larvae disperse. Monitor moth flights with the correct lure.",
+      "kn": "ಮರಿ ಹರಡುವ ಮುನ್ನ ಬಿಳಿ ಕಲೆ ಮತ್ತು ಮೊಟ್ಟೆ ನೋಡಿ. ಸೂಕ್ತ ಮೋಹಕ ಬಲೆಯಲ್ಲಿ ಪತಂಗ ಗಮನಿಸಿ.",
+      "hi": "फैलने से पहले फीके धब्बे और अंडे देखें। सही आकर्षक जाल से पतंगों की निगरानी करें।"
+    }
+  },
+  "soybean/weed-weeds-echinochloa-cyperus-rotundus-parthenium": {
+    "cause": {
+      "en": "Annual weeds grow from seed. Nutgrass can return from buried tubers even after the shoots are cut.",
+      "kn": "ವಾರ್ಷಿಕ ಕಳೆ ಬೀಜದಿಂದ ಬೆಳೆಯುತ್ತದೆ. ತುಂಗೆ ಕತ್ತರಿಸಿದರೂ ಮಣ್ಣಿನ ಗೆಡ್ಡೆಯಿಂದ ಮತ್ತೆ ಬರುತ್ತದೆ.",
+      "hi": "सालाना खरपतवार बीज से उगते हैं। मोथा ऊपर से कटने पर भी नीचे की गाँठ से फिर उगता है।"
+    },
+    "prevention": {
+      "en": "Clean implements between fields. Remove nutgrass tubers and stop Parthenium flowering with protected hand weeding.",
+      "kn": "ಉಪಕರಣ ಸ್ವಚ್ಛಪಡಿಸಿ. ತುಂಗೆ ಗೆಡ್ಡೆ ತೆಗೆದು ರಕ್ಷಣಾ ಉಡುಪಿನಲ್ಲಿ ಪಾರ್ಥೇನಿಯಂ ಹೂವಿಗೆ ಮುನ್ನ ತೆಗೆಯಿರಿ.",
+      "hi": "खेत बदलते समय औजार साफ करें। मोथा की गाँठ निकालें और सुरक्षा पहनकर गाजर घास फूल से पहले हटाएँ।"
+    }
+  },
+  "groundnut/fungal-tikka-leaf-spot-rust": {
+    "cause": {
+      "en": "Tikka and rust come from different fungi. Rain and long wet periods encourage leaf spots, while rust spores move in wind.",
+      "kn": "ಟಿಕ್ಕಾ ಮತ್ತು ತುಕ್ಕು ಬೇರೆ ಶಿಲೀಂಧ್ರಗಳಿಂದ ಬರುತ್ತವೆ. ಮಳೆ ಚುಕ್ಕೆಗೆ ಅನುಕೂಲ. ಗಾಳಿಯಲ್ಲಿ ತುಕ್ಕು ಹರಡುತ್ತದೆ.",
+      "hi": "टिक्का और रतुआ अलग फफूंद से होते हैं। बारिश में धब्बे बढ़ते हैं। रतुआ हवा से फैलता है।"
+    },
+    "prevention": {
+      "en": "Rotate with a cereal, remove volunteer groundnut and allow air between rows. Watch the lower canopy after showers.",
+      "kn": "ಧಾನ್ಯದೊಂದಿಗೆ ಬೆಳೆ ಚಕ್ರ ಅನುಸರಿಸಿ. ಉಳಿದ ನೆಲಗಡಲೆ ಗಿಡ ತೆಗೆಯಿರಿ. ಸಾಲಿನಲ್ಲಿ ಗಾಳಿ ಆಡಲಿ. ಮಳೆ ಬಳಿಕ ಕೆಳ ಎಲೆ ನೋಡಿ.",
+      "hi": "अनाज से फसल बदलें। खुद उगी मूँगफली हटाएँ। कतार में हवा रखें और बारिश बाद नीचे देखें।"
+    }
+  },
+  "groundnut/insect-pest-white-grubs-termites": {
+    "cause": {
+      "en": "Beetle grubs sever roots. Termites feed on underground stems and pods, especially when soil dries out.",
+      "kn": "ಜೀರುಂಡೆ ಮರಿ ಬೇರು ಕತ್ತರಿಸುತ್ತದೆ. ಮಣ್ಣು ಒಣಗಿದಾಗ ಗೆದ್ದಲು ಬುಡ ಮತ್ತು ಕಾಯಿ ತಿನ್ನಬಹುದು.",
+      "hi": "गिडार जड़ें काटती हैं। सूखी मिट्टी में दीमक जमीन के नीचे तना और फली खाती है।"
+    },
+    "prevention": {
+      "en": "Check fields with past root damage before sowing, use well-rotted manure and avoid prolonged dry spells during pod filling.",
+      "kn": "ಹಿಂದೆ ಹಾನಿಯಾದ ಹೊಲ ಬಿತ್ತನೆ ಮುನ್ನ ನೋಡಿ. ಕೊಳೆತ ಗೊಬ್ಬರ ಬಳಸಿ. ಕಾಯಿ ತುಂಬುವಾಗ ತೇವ ಕೊರತೆ ತಪ್ಪಿಸಿ.",
+      "hi": "पुराने प्रभावित खेत बुवाई से पहले देखें। सड़ी खाद लें और फली भरते समय लंबे सूखे से बचाएँ।"
+    }
+  },
+  "groundnut/insect-pest-spodoptera-litura": {
+    "cause": {
+      "en": "Tobacco caterpillar larvae feed together on one leaflet first and spread to neighbouring plants at night.",
+      "kn": "ತಂಬಾಕು ಹುಳು ಮೊದಲು ಒಂದೇ ಎಲೆಯಲ್ಲಿ ಗುಂಪಾಗಿ ತಿಂದು ರಾತ್ರಿ ಅಕ್ಕಪಕ್ಕಕ್ಕೆ ಹರಡುತ್ತದೆ.",
+      "hi": "तंबाकू सूंडी पहले एक पत्ती पर झुंड में खाती है और रात में पास के पौधों पर जाती है।"
+    },
+    "prevention": {
+      "en": "Inspect patches near weeds and field borders regularly. Monitor adult moths and save predatory insects.",
+      "kn": "ಗಡಿ ಮತ್ತು ಕಳೆ ಹತ್ತಿರ ನಿಯಮಿತವಾಗಿ ನೋಡಿ. ಪತಂಗ ಗಮನಿಸಿ ಮಿತ್ರಕೀಟ ಉಳಿಸಿ.",
+      "hi": "खेत की सीमा और घास के पास नियमित देखें। पतंगे गिनें और मित्रकीट बचाएँ।"
+    }
+  },
+  "groundnut/fungal-collar-rot-sclerotium-rolfsii": {
+    "cause": {
+      "en": "Collar rot can start on damaged seed. Sclerotium stem rot spreads from fungal resting bodies in soil and old debris.",
+      "kn": "ಗಾಯವಾದ ಬೀಜದಿಂದ ಬುಡ ಕೊಳೆ ಆರಂಭವಾಗಬಹುದು. ಸ್ಕ್ಲೆರೋಶಿಯಂ ಮಣ್ಣಿನ ಮತ್ತು ಕಸದ ಶಿಲೀಂಧ್ರ ಕಣಗಳಿಂದ ಹರಡುತ್ತದೆ.",
+      "hi": "टूटे बीज में गर्दन सड़न हो सकती है। स्क्लेरोशियम मिट्टी और पुराने अवशेष में बचता है।"
+    },
+    "prevention": {
+      "en": "Use intact kernels. Keep the collar free of undecomposed residue, improve drainage and rotate away from susceptible crops.",
+      "kn": "ಮುರಿಯದ ಬೀಜ ಬಳಸಿ. ಬುಡದ ಬಳಿ ಹಸಿ ಕಸ ಇಡಬೇಡಿ. ನೀರು ಬಸಿಯಲಿ ಮತ್ತು ಬೆಳೆ ಬದಲಿಸಿ.",
+      "hi": "साबुत बीज लें। आधार के पास कच्चा कचरा न रखें। जल निकास सुधारें और फसल बदलें।"
+    }
+  },
+  "castor/insect-pest-spodoptera-litura": {
+    "cause": {
+      "en": "Spodoptera larvae strip castor leaves. Older larvae disperse and may be hidden during the day.",
+      "kn": "ಸ್ಪೋಡೋಪ್ಟೆರಾ ಹರಳಿನ ಎಲೆ ತಿನ್ನುತ್ತದೆ. ಬೆಳೆದ ಹುಳು ಹಗಲು ಅಡಗಿರಬಹುದು.",
+      "hi": "स्पोडोप्टेरा अरंडी की पत्ती खाती है। बड़ी सूंडी दिन में छिप सकती है।"
+    },
+    "prevention": {
+      "en": "Look under broad leaves and along borders before skeletonisation spreads. Remove volunteer host plants and protect predators.",
+      "kn": "ಎಲೆ ಹಾನಿ ಹರಡುವ ಮುನ್ನ ಕೆಳಭಾಗ ಮತ್ತು ಗಡಿ ನೋಡಿ. ಅನಗತ್ಯ ಆತಿಥೇಯ ಗಿಡ ತೆಗೆಯಿರಿ. ಮಿತ್ರಕೀಟ ಉಳಿಸಿ.",
+      "hi": "नुकसान फैलने से पहले चौड़ी पत्तियों के नीचे और किनारे देखें। अनचाहे पोषक पौधे हटाएँ। मित्रकीट बचाएँ।"
+    }
+  },
+  "cotton/insect-pest-bollworm": {
+    "cause": {
+      "en": "American, spotted and pink bollworms attack different parts of cotton. Pink larvae can feed hidden inside the boll.",
+      "kn": "ಅಮೆರಿಕನ್, ಚುಕ್ಕೆ ಮತ್ತು ಗುಲಾಬಿ ಕೊರಕ ಬೇರೆ ಭಾಗ ತಿನ್ನುತ್ತವೆ. ಗುಲಾಬಿ ಹುಳು ಕಾಯಿಯೊಳಗೆ ಅಡಗುತ್ತದೆ.",
+      "hi": "अमेरिकन, चित्तीदार और गुलाबी सुंडी का नुकसान अलग है। गुलाबी सुंडी टिंडे में छिपती है।"
+    },
+    "prevention": {
+      "en": "Match monitoring lures to the species. Remove leftover bolls and stalks promptly after the last picking. Avoid extending the cotton season.",
+      "kn": "ಜಾತಿಗೆ ತಕ್ಕ ಬಲೆ ಬಳಸಿ. ಕೊನೆಯ ಬಿಡುವಿನ ಬಳಿಕ ಉಳಿದ ಕಾಯಿ ಕಾಂಡ ತೆಗೆಯಿರಿ. ಹತ್ತಿ ಅವಧಿ ವಿಸ್ತರಿಸಬೇಡಿ.",
+      "hi": "प्रजाति का सही आकर्षक लगाएँ। अंतिम चुनाई बाद बचे टिंडे और डंठल हटाएँ। फसल देर तक न रखें।"
+    }
+  },
+  "cotton/insect-pest-whitefly-aphids-jassids-thrips": {
+    "cause": {
+      "en": "Sap feeders multiply on soft growth. Excess nitrogen and loss of predators after broad sprays can encourage outbreaks.",
+      "kn": "ಮೃದು ಚಿಗುರಿನಲ್ಲಿ ರಸ ಹೀರುವ ಕೀಟ ಹೆಚ್ಚುತ್ತದೆ. ಹೆಚ್ಚು ಸಾರಜನಕ ಮತ್ತು ಮಿತ್ರಕೀಟ ನಷ್ಟದಿಂದ ಹಾನಿ ಹೆಚ್ಚಬಹುದು.",
+      "hi": "कोमल बढ़वार पर रस चूसक बढ़ते हैं। ज्यादा नाइट्रोजन और मित्रकीट घटने से प्रकोप बढ़ सकता है।"
+    },
+    "prevention": {
+      "en": "Choose a locally tolerant variety. Remove alternate weed hosts and inspect the upper, middle and lower leaves every week.",
+      "kn": "ಸ್ಥಳೀಯ ಸಹಿಷ್ಣು ತಳಿ ಆರಿಸಿ. ಕಳೆ ತೆಗೆಯಿರಿ. ವಾರಕ್ಕೊಮ್ಮೆ ಮೇಲೆ ಮಧ್ಯ ಕೆಳಗಿನ ಎಲೆ ನೋಡಿ.",
+      "hi": "सहनशील किस्म चुनें। पोषक खरपतवार हटाएँ। हर सप्ताह ऊपर, बीच और नीचे के पत्ते देखें।"
+    }
+  },
+  "cotton/insect-pest-spodoptera-litura": {
+    "cause": {
+      "en": "Young Spodoptera colonies feed under cotton leaves before spreading to other plants and fruiting parts.",
+      "kn": "ಎಳೆ ಸ್ಪೋಡೋಪ್ಟೆರಾ ಹತ್ತಿ ಎಲೆ ಕೆಳಗೆ ಗುಂಪಾಗಿ ತಿಂದು ನಂತರ ಬೇರೆ ಗಿಡ ಮತ್ತು ಕಾಯಿಗೆ ಹೋಗುತ್ತದೆ.",
+      "hi": "स्पोडोप्टेरा की छोटी सूंडियाँ पहले पत्ती के नीचे फिर पास के पौधों और फल भागों पर खाती हैं।"
+    },
+    "prevention": {
+      "en": "Check field edges and adjacent host crops, remove early colonies and keep the field clear of volunteer cotton.",
+      "kn": "ಗಡಿ ಮತ್ತು ಪಕ್ಕದ ಬೆಳೆ ನೋಡಿ. ಮೊದಲ ಗುಂಪು ತೆಗೆದು ತಾನಾಗಿ ಬೆಳೆದ ಹತ್ತಿ ತೆಗೆಯಿರಿ.",
+      "hi": "किनारे व पास की फसल देखें। शुरुआती झुंड और खुद उगी कपास हटाएँ।"
+    }
+  },
+  "sugarcane/insect-pest-early-shoot-borer-white-grubs-termites": {
+    "cause": {
+      "en": "Early shoot borer enters the young shoot near ground level. Grubs cut roots and termites can hollow out planted setts.",
+      "kn": "ಆರಂಭಿಕ ಕೊರಕ ನೆಲದ ಬಳಿ ಸುಳಿ ಪ್ರವೇಶಿಸುತ್ತದೆ. ಬಿಳಿಹುಳು ಬೇರು ಕತ್ತರಿಸುತ್ತದೆ. ಗೆದ್ದಲು ಬೀಜದ ತುಂಡು ತಿನ್ನುತ್ತದೆ.",
+      "hi": "अगेती छेदक जमीन के पास गोभ में जाता है। गिडार जड़ काटती है और दीमक बीज गन्ना खोखला करती है।"
+    },
+    "prevention": {
+      "en": "Plant sound setts in a prepared field. Maintain even moisture, inspect sprouting gaps and remove confirmed borer-damaged shoots.",
+      "kn": "ಆರೋಗ್ಯಕರ ತುಂಡು ನಾಟಿ ಮಾಡಿ. ಸಮ ತೇವ ಕಾಪಾಡಿ. ಮೊಳಕೆಯ ಖಾಲಿ ಜಾಗ ನೋಡಿ. ಕೊರಕ ತಗುಲಿದ ಸುಳಿ ತೆಗೆಯಿರಿ.",
+      "hi": "स्वस्थ टुकड़े लगाएँ। समान नमी रखें। खाली जगह जाँचें और छेदक वाली गोभ हटाएँ।"
+    }
+  },
+  "sugarcane/weed-broad-spectrum-weeds-nutgrass-parthenium": {
+    "cause": {
+      "en": "Nutgrass spreads by underground tubers. Parthenium releases many seeds that move with soil and implements.",
+      "kn": "ತುಂಗೆ ಗೆಡ್ಡೆಯಿಂದ ಹರಡುತ್ತದೆ. ಪಾರ್ಥೇನಿಯಂ ಬೀಜ ಮಣ್ಣು ಮತ್ತು ಉಪಕರಣದಿಂದ ಹರಡುತ್ತದೆ.",
+      "hi": "मोथा गाँठों से और गाजर घास मिट्टी व औजार के साथ गए बीजों से फैलती है।"
+    },
+    "prevention": {
+      "en": "Keep planting furrows clean. Use suitable trash mulch, remove weeds early and clean tools after infested rows.",
+      "kn": "ನಾಟಿ ಸಾಲು ಸ್ವಚ್ಛವಿಡಿ. ಸೂಕ್ತ ತರಗು ಹೊದಿಸಿ ಬೇಗ ಕಳೆ ತೆಗೆಯಿರಿ. ನಂತರ ಉಪಕರಣ ಸ್ವಚ್ಛಗೊಳಿಸಿ.",
+      "hi": "नालियाँ साफ रखें। उपयुक्त पत्ती मल्च दें। जल्दी निराई करें और औजार साफ करें।"
+    }
+  },
+  "sugarcane/fungal-root-rot-wilt": {
+    "cause": {
+      "en": "Diseased planting cane and soil pathogens can damage roots and water-conducting tissues. Drought and waterlogging aggravate stress.",
+      "kn": "ರೋಗಿತ ಬೀಜದ ಕಬ್ಬು ಮತ್ತು ಮಣ್ಣಿನ ರೋಗಾಣು ಬೇರು, ನೀರಿನ ನಾಳ ಹಾಳು ಮಾಡುತ್ತವೆ. ಬರ ಮತ್ತು ನೀರು ನಿಲ್ಲುವುದು ಹಾನಿ ಹೆಚ್ಚಿಸುತ್ತದೆ.",
+      "hi": "रोगी बीज गन्ना और मिट्टी के रोगाणु जड़ व जलवाहिका खराब करते हैं। सूखा और जलभराव नुकसान बढ़ाते हैं।"
+    },
+    "prevention": {
+      "en": "Use disease-free setts from a reliable nursery. Avoid ratooning affected blocks and keep drains and cutting tools clean.",
+      "kn": "ವಿಶ್ವಾಸಾರ್ಹ ನರ್ಸರಿಯ ಆರೋಗ್ಯಕರ ತುಂಡು ಬಳಸಿ. ರೋಗಿತ ಕೂಳೆ ಉಳಿಸಬೇಡಿ. ಕಾಲುವೆ ಮತ್ತು ಕತ್ತಿ ಸ್ವಚ್ಛವಿಡಿ.",
+      "hi": "विश्वसनीय नर्सरी से स्वस्थ गन्ना लें। रोगी खेत की पेड़ी न लें। नाली और काटने के औजार साफ रखें।"
+    }
+  },
+  "jute/fungal-seedling-blight": {
+    "cause": {
+      "en": "Fungi carried on jute seed or crop remains can attack emerging plants, especially in damp crowded stands.",
+      "kn": "ಸೆಣಬಿನ ಬೀಜ ಅಥವಾ ಕಸದ ಶಿಲೀಂಧ್ರ ದಟ್ಟ ತೇವದ ಮಡಿಯಲ್ಲಿ ಎಳೆಯ ಸಸಿಗೆ ಹಾನಿ ಮಾಡಬಹುದು.",
+      "hi": "बीज या फसल अवशेष की फफूंद नम घनी जूट पौध पर हमला कर सकती है।"
+    },
+    "prevention": {
+      "en": "Use tested seed. Prepare a fine, well-drained bed and thin dense seedlings so wet foliage can dry.",
+      "kn": "ಪರೀಕ್ಷಿತ ಬೀಜ ಬಳಸಿ. ನೀರು ಬಸಿಯುವ ಮಡಿ ಮಾಡಿ. ದಟ್ಟ ಸಸಿ ತೆಳುವಾಗಿಸಿ ಎಲೆ ಒಣಗಲು ಬಿಡಿ.",
+      "hi": "जाँचा बीज लें। भुरभुरी निकास वाली क्यारी बनाएँ और अधिक पौध छाँटें ताकि पत्तियाँ सूखें।"
+    }
+  },
+  "tomato/fungal-early-blight-late-blight": {
+    "cause": {
+      "en": "Early blight is associated with Alternaria on old debris. Late blight is a different disease that spreads rapidly in cool wet weather.",
+      "kn": "ಆರಂಭಿಕ ಅಂಗಮಾರಿ ಹಳೆಯ ಕಸದ ಆಲ್ಟರ್ನೇರಿಯಾದಿಂದ ಬರಬಹುದು. ತಡ ಅಂಗಮಾರಿ ತಂಪು ತೇವದಲ್ಲಿ ಬೇಗ ಹರಡುತ್ತದೆ.",
+      "hi": "अगेती झुलसा पुराने अवशेष के अल्टरनेरिया से जुड़ा है। पछेती झुलसा ठंडी नमी में तेजी से फैलता है।"
+    },
+    "prevention": {
+      "en": "Start with clean transplants, mulch to reduce soil splash and rotate away from tomato and potato. Water near the roots.",
+      "kn": "ಆರೋಗ್ಯಕರ ಸಸಿ ಬಳಸಿ. ಹೊದಿಕೆ ಹಾಕಿ ಬುಡಕ್ಕೆ ನೀರು ಕೊಡಿ. ಟೊಮೆಟೊ ಆಲೂ ಬದಲು ಬೇರೆ ಬೆಳೆ ಹಾಕಿ.",
+      "hi": "स्वस्थ पौध लगाएँ। छींटे रोकने को मल्च दें। जड़ पर पानी दें और टमाटर व आलू से फसल बदलें।"
+    }
+  },
+  "tomato/insect-pest-fruit-borer-tobacco-caterpillar": {
+    "cause": {
+      "en": "Fruit borer larvae enter tomato fruit. Tobacco caterpillar often starts in groups on leaves before damaging fruit.",
+      "kn": "ಹಣ್ಣು ಕೊರಕ ಟೊಮೆಟೊ ಒಳಗೆ ಹೋಗುತ್ತದೆ. ತಂಬಾಕು ಹುಳು ಮೊದಲು ಎಲೆಯಲ್ಲಿ ಗುಂಪಾಗಿ ತಿನ್ನುತ್ತದೆ.",
+      "hi": "फल छेदक टमाटर में घुसता है। तंबाकू सूंडी अक्सर पहले पत्तियों पर झुंड में खाती है।"
+    },
+    "prevention": {
+      "en": "Monitor moths and inspect the flower clusters and fruit calyx from flowering onward. Remove rejected fruit from the field.",
+      "kn": "ಹೂ ಹಂತದಿಂದ ಹೂಗುಚ್ಛ ಮತ್ತು ಕಾಯಿಯ ತೊಟ್ಟು ನೋಡಿ. ಪತಂಗ ಗಮನಿಸಿ. ಹಾಳಾದ ಹಣ್ಣು ಹೊರತೆಗೆಯಿರಿ.",
+      "hi": "फूल आने से गुच्छे और फल के डंठल पास देखें। पतंगे गिनें। खराब फल खेत से निकालें।"
+    }
+  },
+  "tomato/fungal-damping-off-fusarium-wilt": {
+    "cause": {
+      "en": "Wet nursery media can favour damping-off pathogens. Fusarium enters roots and interferes with water transport.",
+      "kn": "ತೇವದ ಮಡಿಯಲ್ಲಿ ಸಸಿ ಕೊಳೆ ಹೆಚ್ಚುತ್ತದೆ. ಫ್ಯೂಸೇರಿಯಂ ಬೇರು ಸೇರಿ ನೀರು ಸಾಗಣೆ ತಡೆಯುತ್ತದೆ.",
+      "hi": "गीले माध्यम में आर्द्रगलन बढ़ता है। फ्यूजेरियम जड़ से घुसकर पानी का प्रवाह रोकता है।"
+    },
+    "prevention": {
+      "en": "Avoid reusing contaminated potting mix. Keep trays off suspect soil, allow drainage and use resistant rootstock where available.",
+      "kn": "ರೋಗಿತ ಮಣ್ಣು ಮತ್ತೆ ಬಳಸಬೇಡಿ. ಟ್ರೇ ನೆಲದಿಂದ ಎತ್ತರದಲ್ಲಿಟ್ಟು ನೀರು ಬಸಿಯಲಿ. ಲಭ್ಯವಿದ್ದರೆ ನಿರೋಧಕ ಬೇರು ಸಸಿ ಆರಿಸಿ.",
+      "hi": "दूषित मिश्रण दोबारा न लें। ट्रे मिट्टी से ऊपर रखें। पानी की निकासी और प्रतिरोधी मूलवृंत देखें।"
+    }
+  },
+  "tomato/weed-weeds": {
+    "cause": {
+      "en": "Irrigation stimulates weed flushes near the root zone before tomato plants cover the soil.",
+      "kn": "ಟೊಮೆಟೊ ಎಲೆ ಹರಡುವ ಮುನ್ನ ನೀರು ಕೊಟ್ಟಾಗ ಬೇರು ಬಳಿ ಕಳೆ ಮೊಳೆಯುತ್ತದೆ.",
+      "hi": "टमाटर की छाया बनने से पहले सिंचाई से जड़ के पास नई घास निकलती है।"
+    },
+    "prevention": {
+      "en": "Remove emerged weeds before transplanting. Keep paths clean and use drip irrigation or mulch to reduce open wet soil.",
+      "kn": "ನಾಟಿ ಮುನ್ನ ಕಳೆ ತೆಗೆದು ದಾರಿ ಸ್ವಚ್ಛವಿಡಿ. ಹನಿ ನೀರಾವರಿ ಅಥವಾ ಹೊದಿಕೆ ಬಳಸಿ.",
+      "hi": "रोपाई से पहले उगी घास हटाएँ। रास्ते साफ रखें और टपक सिंचाई या मल्च लें।"
+    }
+  },
+  "chilli/fungal-powdery-mildew-anthracnose-fruit-rot": {
+    "cause": {
+      "en": "Mildew spreads on air currents. Anthracnose can travel on infected seed and in rain splash. Other fruit rots need separate identification.",
+      "kn": "ಬೂದಿ ರೋಗ ಗಾಳಿಯಲ್ಲಿ ಹರಡುತ್ತದೆ. ಆಂಥ್ರಾಕ್ನೋಸ್ ಬೀಜ ಮತ್ತು ಮಳೆ ಹನಿಯಿಂದ ಬರುತ್ತದೆ. ಇತರ ಕೊಳೆ ಪ್ರತ್ಯೇಕ ಗುರುತಿಸಿ.",
+      "hi": "चूर्णिल आसिता हवा से और एन्थ्रेक्नोज संक्रमित बीज व बारिश के छींटों से फैल सकता है। दूसरी सड़न अलग पहचानें।"
+    },
+    "prevention": {
+      "en": "Use healthy seed, space plants, pick ripe fruit promptly and remove diseased fruit before rain spreads infection.",
+      "kn": "ಉತ್ತಮ ಬೀಜ, ಸರಿಯಾದ ಅಂತರ ಬಳಸಿ. ಹಣ್ಣಾದಾಗ ಬೇಗ ಕಿತ್ತು ಮಳೆ ಮುನ್ನ ರೋಗಿತ ಹಣ್ಣು ತೆಗೆಯಿರಿ.",
+      "hi": "स्वस्थ बीज और उचित दूरी रखें। पके फल समय पर और रोगी फल बारिश से पहले हटाएँ।"
+    }
+  },
+  "chilli/insect-pest-thrips-black-thrips-whitefly-aphids": {
+    "cause": {
+      "en": "Thrips damage young tissue and flowers. Aphids and whiteflies feed on sap and can transmit viruses. Curling alone cannot identify the cause.",
+      "kn": "ಥ್ರಿಪ್ಸ್ ಹೂ ಚಿಗುರು ಹಾಳು ಮಾಡುತ್ತದೆ. ಹೇನು ಮತ್ತು ಬಿಳಿನೊಣ ರಸ ಹೀರಿ ವೈರಸ್ ಹರಡಬಹುದು. ಮುದುಡಿಕೆ ಒಂದೇ ಸಾಕಾಗದು.",
+      "hi": "थ्रिप्स नई पत्ती और फूल को घायल करते हैं। माहू और सफेद मक्खी वायरस फैला सकते हैं। केवल मुड़ाव से पहचान नहीं होती।"
+    },
+    "prevention": {
+      "en": "Raise protected seedlings, remove weed hosts and monitor flowers as well as tender leaves. Keep new transplants separate from infested plants.",
+      "kn": "ರಕ್ಷಿತ ಮಡಿಯಲ್ಲಿ ಸಸಿ ಬೆಳೆಸಿ. ಕಳೆ ತೆಗೆದು ಹೂ ಮತ್ತು ಚಿಗುರು ನೋಡಿ. ಹೊಸ ಸಸಿಗಳನ್ನು ಬಾಧಿತ ಗಿಡದಿಂದ ದೂರವಿಡಿ.",
+      "hi": "सुरक्षित नर्सरी रखें। घास हटाएँ और फूल व नई पत्ती देखें। नई पौध संक्रमित पौधे से अलग रखें।"
+    }
+  },
+  "chilli/insect-pest-yellow-mite": {
+    "cause": {
+      "en": "Tiny broad mites feed on the youngest growth. Injury can remain visible after the mites have gone.",
+      "kn": "ಸಣ್ಣ ಹಳದಿ ನುಸಿ ಎಳೆ ಚಿಗುರನ್ನು ತಿನ್ನುತ್ತದೆ. ನುಸಿ ಹೋದ ಬಳಿಕವೂ ಹಳೆಯ ಹಾನಿ ಕಾಣಬಹುದು.",
+      "hi": "छोटी पीली माइट नई बढ़वार खाती है। माइट जाने के बाद भी पुराना नुकसान दिख सकता है।"
+    },
+    "prevention": {
+      "en": "Check new plants with a hand lens, avoid moving infested seedlings and preserve predatory mites. Judge recovery on new leaves.",
+      "kn": "ಭೂತಗನ್ನಡಿಯಿಂದ ಸಸಿ ನೋಡಿ. ಬಾಧಿತ ಸಸಿ ಸಾಗಿಸಬೇಡಿ. ಮಿತ್ರ ನುಸಿ ಉಳಿಸಿ. ಹೊಸ ಎಲೆಯ ಬೆಳವಣಿಗೆ ನೋಡಿ.",
+      "hi": "आवर्धक शीशे से पौध देखें। प्रभावित पौध न ले जाएँ। शिकारी माइट बचाएँ और नई पत्ती देखें।"
+    }
+  },
+  "potato/fungal-early-blight-late-blight": {
+    "cause": {
+      "en": "Early blight often starts on stressed older leaves. Late blight can start from infected seed tubers, discarded potatoes or nearby crops.",
+      "kn": "ಆರಂಭಿಕ ಅಂಗಮಾರಿ ದುರ್ಬಲ ಹಳೆ ಎಲೆಯಲ್ಲಿ ಕಾಣುತ್ತದೆ. ತಡ ಅಂಗಮಾರಿ ರೋಗಿತ ಬೀಜದ ಗೆಡ್ಡೆ ಅಥವಾ ಪಕ್ಕದ ಬೆಳೆಯಿಂದ ಬರಬಹುದು.",
+      "hi": "अगेती झुलसा कमजोर पुरानी पत्ती पर दिखता है। पछेती झुलसा रोगी बीज कंद, फेंके आलू या पास की फसल से आ सकता है।"
+    },
+    "prevention": {
+      "en": "Use certified tubers, eliminate cull piles, keep ridges covered and avoid late overhead irrigation that leaves foliage wet overnight.",
+      "kn": "ಪ್ರಮಾಣಿತ ಗೆಡ್ಡೆ ಬಳಸಿ. ತಿರಸ್ಕೃತ ಗೆಡ್ಡೆ ರಾಶಿ ತೆಗೆಯಿರಿ. ಮಣ್ಣು ಏರಿಸಿ ರಾತ್ರಿ ಎಲೆ ತೇವವಾಗದಿರಲಿ.",
+      "hi": "प्रमाणित कंद लें। खराब कंद का ढेर हटाएँ। मेड़ ढकें और रात भर पत्ती गीली न रखें।"
+    }
+  },
+  "potato/fungal-black-scurf-rhizoctonia-solani": {
+    "cause": {
+      "en": "Rhizoctonia survives on seed tubers and in soil. Slow sprouting in cold damp ground leaves shoots vulnerable.",
+      "kn": "ರೈಜೊಕ್ಟೋನಿಯಾ ಬೀಜದ ಗೆಡ್ಡೆ ಮತ್ತು ಮಣ್ಣಿನಲ್ಲಿ ಉಳಿಯುತ್ತದೆ. ತಂಪು ತೇವದಲ್ಲಿ ನಿಧಾನ ಮೊಳಕೆಗೆ ಹಾನಿ ಹೆಚ್ಚು.",
+      "hi": "राइजोक्टोनिया बीज कंद और मिट्टी में रहता है। ठंडी गीली मिट्टी में धीमे अंकुर को खतरा ज्यादा है।"
+    },
+    "prevention": {
+      "en": "Use clean seed lots. Avoid planting too deep in wet soil and lift mature tubers promptly when conditions allow.",
+      "kn": "ಸ್ವಚ್ಛ ಬೀಜದ ಗೆಡ್ಡೆ ಬಳಸಿ. ತೇವ ಮಣ್ಣಿನಲ್ಲಿ ಆಳ ನಾಟಿ ತಪ್ಪಿಸಿ. ಅನುಕೂಲವಾದಾಗ ಪಕ್ವ ಗೆಡ್ಡೆ ಬೇಗ ಕೀಳಿ.",
+      "hi": "साफ कंद लें। गीली जमीन में गहरा न लगाएँ। अनुकूल दशा में पके कंद समय पर खोदें।"
+    }
+  },
+  "potato/weed-weeds": {
+    "cause": {
+      "en": "Cultivation brings buried seeds to the surface. Weeds compete with potato shoots before rows fill.",
+      "kn": "ಉಳುಮೆ ಒಳಗಿನ ಬೀಜ ಮೇಲೆ ತರುತ್ತದೆ. ಸಾಲು ಮುಚ್ಚುವ ಮುನ್ನ ಕಳೆ ಆಲೂ ಮೊಳಕೆಯೊಂದಿಗೆ ಸ್ಪರ್ಧಿಸುತ್ತದೆ.",
+      "hi": "जुताई से दबे बीज ऊपर आते हैं। कतार भरने से पहले घास आलू से होड़ करती है।"
+    },
+    "prevention": {
+      "en": "Remove the first flush before planting. Maintain intact ridges and hoe early while tuber-bearing stems are easy to avoid.",
+      "kn": "ನಾಟಿ ಮುನ್ನ ಮೊದಲ ಕಳೆ ತೆಗೆಯಿರಿ. ಬದು ಕಾಪಾಡಿ. ಗೆಡ್ಡೆ ಕಟ್ಟುವ ಕಾಂಡಕ್ಕೆ ಹಾನಿಯಾಗದಂತೆ ಬೇಗ ಕಳೆ ತೆಗೆಯಿರಿ.",
+      "hi": "रोपाई से पहले पहली निराई करें। मेड़ बनाए रखें और कंद वाली शाखा को बचाते हुए जल्दी गुड़ाई करें।"
+    }
+  },
+  "brinjal/insect-pest-whitefly-jassids": {
+    "cause": {
+      "en": "Whitefly and jassid nymphs feed below brinjal leaves. Whiteflies may also spread plant viruses.",
+      "kn": "ಬಿಳಿನೊಣ ಮತ್ತು ಜಿಗಿಹುಳದ ಮರಿ ಬದನೆ ಎಲೆ ಕೆಳಗೆ ರಸ ಹೀರುತ್ತದೆ. ಬಿಳಿನೊಣ ವೈರಸ್ ಹರಡಬಹುದು.",
+      "hi": "सफेद मक्खी और तेला के शिशु बैंगन पत्ती के नीचे रस चूसते हैं। सफेद मक्खी वायरस फैला सकती है।"
+    },
+    "prevention": {
+      "en": "Inspect nursery stock before planting, remove alternative weed hosts and avoid blanket insecticide use that kills predators.",
+      "kn": "ನಾಟಿ ಮುನ್ನ ಸಸಿ ಪರೀಕ್ಷಿಸಿ. ಕಳೆ ತೆಗೆಯಿರಿ. ಮಿತ್ರಕೀಟ ಕೊಲ್ಲುವ ಅನಗತ್ಯ ಸಿಂಪಡಣೆ ತಪ್ಪಿಸಿ.",
+      "hi": "रोपाई से पहले पौध देखें। पोषक घास हटाएँ और मित्रकीट मारने वाले अनावश्यक स्प्रे से बचें।"
+    }
+  },
+  "brinjal/insect-pest-shoot-fruit-borer-aphids-leaf-miner": {
+    "cause": {
+      "en": "Borer larvae enter shoots and fruit. Leaf miners feed between the leaf surfaces. Aphids remain outside in colonies.",
+      "kn": "ಕೊರಕ ಚಿಗುರು ಕಾಯಿ ಒಳಗೆ, ಸುರಂಗ ಹುಳು ಎಲೆಯ ಪದರ ನಡುವೆ ತಿನ್ನುತ್ತದೆ. ಹೇನು ಹೊರಗೆ ಗುಂಪಾಗುತ್ತದೆ.",
+      "hi": "छेदक टहनी और फल में घुसता है। सुरंगक पत्ती की परतों के बीच खाता है। माहू बाहर रहता है।"
+    },
+    "prevention": {
+      "en": "Use clean seedlings and monitor for adult borer moths. Remove infested shoots promptly and destroy old crop residues after the last picking.",
+      "kn": "ಸ್ವಚ್ಛ ಸಸಿ ಬಳಸಿ ಪತಂಗ ಗಮನಿಸಿ. ಕೊರೆದ ಚಿಗುರು ಬೇಗ ತೆಗೆದು ಕೊನೆಯ ಕೊಯ್ಲಿನ ಬಳಿಕ ಹಳೆಯ ಕಸ ತೆಗೆಯಿರಿ.",
+      "hi": "साफ पौध लें और पतंगों पर नजर रखें। छिदी टहनियाँ जल्दी और अंतिम तुड़ाई बाद अवशेष हटाएँ।"
+    }
+  },
+  "okra_bhindi/insect-pest-aphids-jassids": {
+    "cause": {
+      "en": "Aphids feed in clusters while jassids inject damaging saliva into leaf tissue. Young okra can lose vigour quickly.",
+      "kn": "ಹೇನು ಗುಂಪಾಗಿ ರಸ ಹೀರುತ್ತದೆ. ಜಿಗಿಹುಳದ ಲಾಲಾರಸ ಎಲೆ ಹಾಳು ಮಾಡುತ್ತದೆ. ಎಳೆಯ ಬೆಂಡೆ ಬೇಗ ದುರ್ಬಲವಾಗಬಹುದು.",
+      "hi": "माहू झुंड में रस चूसता है। तेले की लार पत्ती को नुकसान देती है। नई भिंडी जल्दी कमजोर हो सकती है।"
+    },
+    "prevention": {
+      "en": "Choose a tolerant variety where available. Check margins of young leaves and avoid excess nitrogen that encourages soft growth.",
+      "kn": "ಸಹಿಷ್ಣು ತಳಿ ಆರಿಸಿ. ಎಳೆ ಎಲೆ ಅಂಚು ನೋಡಿ. ಅಧಿಕ ಸಾರಜನಕ ತಪ್ಪಿಸಿ.",
+      "hi": "सहनशील किस्म लें। नई पत्ती के किनारे देखें और अधिक नाइट्रोजन से बचें।"
+    }
+  },
+  "cabbage/insect-pest-aphids": {
+    "cause": {
+      "en": "Winged aphids colonise new leaves. Colonies become hard to reach once the cabbage head closes.",
+      "kn": "ರೆಕ್ಕೆಯ ಹೇನು ಎಳೆ ಎಲೆಗೆ ಬರುತ್ತದೆ. ತಲೆ ಕಟ್ಟಿದ ಮೇಲೆ ಒಳಗಿನ ಗುಂಪು ತಲುಪುವುದು ಕಷ್ಟ.",
+      "hi": "पंख वाले माहू नई पत्तियों पर आते हैं। सिर बंद होने के बाद अंदर की बस्ती तक पहुँचना कठिन है।"
+    },
+    "prevention": {
+      "en": "Start with clean transplants. Check central leaves before head formation and remove volunteer mustard-family plants near the crop.",
+      "kn": "ಆರೋಗ್ಯಕರ ಸಸಿ ಬಳಸಿ. ತಲೆ ಕಟ್ಟುವ ಮುನ್ನ ಒಳ ಎಲೆ ನೋಡಿ. ಪಕ್ಕದ ಅನಗತ್ಯ ಸಾಸಿವೆ ಜಾತಿ ಗಿಡ ತೆಗೆಯಿರಿ.",
+      "hi": "साफ पौध लगाएँ। सिर बनने से पहले बीच की पत्ती देखें। पास के खुद उगे सरसों कुल के पौधे हटाएँ।"
+    }
+  },
+  "cabbage/insect-pest-diamondback-moth-cabbage-looper-spodoptera-litura": {
+    "cause": {
+      "en": "Several moths lay eggs on cabbage. Larvae feed on the wrapper leaves or enter the developing head. Diamondback moth can develop insecticide resistance.",
+      "kn": "ವಿವಿಧ ಪತಂಗ ಕೋಸಿನಲ್ಲಿ ಮೊಟ್ಟೆ ಇಡುತ್ತವೆ. ಮರಿ ಹೊರ ಎಲೆ ಅಥವಾ ತಲೆ ತಿನ್ನುತ್ತದೆ. ವಜ್ರಬೆನ್ನಿನ ಹುಳು ಔಷಧ ನಿರೋಧಕವಾಗಬಹುದು.",
+      "hi": "अलग पतंगे गोभी पर अंडे देते हैं। सूंडी बाहरी पत्ती या अंदर सिर को खाती है। हीरक पृष्ठ पतंगे में प्रतिरोध बन सकता है।"
+    },
+    "prevention": {
+      "en": "Protect seedlings with netting. Break continuous brassica cropping, clear harvested stalks and preserve parasitoids.",
+      "kn": "ಸಸಿಗೆ ಬಲೆ ಹಾಕಿ. ಸತತ ಕೋಸು ಬೆಳೆ ತಪ್ಪಿಸಿ. ಕೊಯ್ಲಿನ ಬಳಿಕ ಕಾಂಡ ತೆಗೆದು ಪರಾವಲಂಬಿ ಮಿತ್ರಕೀಟ ಉಳಿಸಿ.",
+      "hi": "पौध पर जाली रखें। लगातार गोभी न लगाएँ। पुराने डंठल हटाएँ और परजीवी मित्रकीट बचाएँ।"
+    }
+  },
+  "cauliflower/insect-pest-diamondback-moth-tobacco-caterpillar": {
+    "cause": {
+      "en": "Moth larvae feed beneath leaves and may contaminate the developing curd. The two caterpillars differ in feeding pattern.",
+      "kn": "ಪತಂಗದ ಮರಿ ಎಲೆ ಕೆಳಗೆ ತಿಂದು ಹೂಕೋಸು ಹಾಳು ಮಾಡಬಹುದು. ಎರಡೂ ಹುಳಗಳ ತಿನ್ನುವ ರೀತಿ ಬೇರೆ.",
+      "hi": "पतंगे की सूंडी पत्ती के नीचे खाती और फूल में गंदगी छोड़ सकती है। दोनों की खाने की शैली अलग है।"
+    },
+    "prevention": {
+      "en": "Inspect transplants for eggs and holes, monitor before curds form and remove crop remains after harvest.",
+      "kn": "ಮೊಟ್ಟೆ ಮತ್ತು ತೂತಿಗೆ ಸಸಿ ನೋಡಿ. ಹೂ ಕಟ್ಟುವ ಮುನ್ನ ಗಮನಿಸಿ. ಕೊಯ್ಲಿನ ಬಳಿಕ ಕಸ ತೆಗೆದುಹಾಕಿ.",
+      "hi": "पौध पर अंडे और छेद देखें। फूल बनने से पहले निरीक्षण करें और कटाई बाद अवशेष हटाएँ।"
+    }
+  },
+  "onion/insect-pest-spodoptera-litura": {
+    "cause": {
+      "en": "Spodoptera moths lay clusters of eggs. Larvae chew onion foliage and can shelter inside the hollow leaves.",
+      "kn": "ಸ್ಪೋಡೋಪ್ಟೆರಾ ಗುಂಪಾಗಿ ಮೊಟ್ಟೆ ಇಡುತ್ತದೆ. ಮರಿ ಈರುಳ್ಳಿ ಎಲೆ ತಿಂದು ಟೊಳ್ಳಾದ ಎಲೆಯೊಳಗೆ ಅಡಗುತ್ತದೆ.",
+      "hi": "स्पोडोप्टेरा के अंडे गुच्छे में होते हैं। सूंडी प्याज खाकर खोखली पत्ती में छिप सकती है।"
+    },
+    "prevention": {
+      "en": "Inspect field edges and nearby host crops at dusk. Remove egg-bearing leaves early and keep bunds clean.",
+      "kn": "ಸಂಜೆ ಗಡಿ ಮತ್ತು ಪಕ್ಕದ ಬೆಳೆ ನೋಡಿ. ಮೊಟ್ಟೆಯ ಎಲೆ ಬೇಗ ತೆಗೆದು ಬದು ಸ್ವಚ್ಛವಿಡಿ.",
+      "hi": "शाम को किनारे और पास की फसल देखें। अंडे वाली पत्ती जल्दी हटाएँ और मेड़ साफ रखें।"
+    }
+  },
+  "onion/weed-grassy-broadleaf-weeds": {
+    "cause": {
+      "en": "Onion grows slowly and its upright leaves shade little ground. Repeated irrigation encourages new weed flushes.",
+      "kn": "ಈರುಳ್ಳಿ ನಿಧಾನ ಬೆಳೆಯುತ್ತದೆ. ನೇರ ಎಲೆ ನೆರಳು ಕಡಿಮೆ ಕೊಡುತ್ತದೆ. ನೀರು ಕೊಟ್ಟಂತೆ ಹೊಸ ಕಳೆ ಮೊಳೆಯುತ್ತದೆ.",
+      "hi": "प्याज धीरे बढ़ता है और सीधी पत्तियाँ कम छाया देती हैं। सिंचाई से नई घास निकलती है।"
+    },
+    "prevention": {
+      "en": "Clear weeds in the nursery and before transplanting. Keep ridges weed-free during establishment without cutting shallow roots.",
+      "kn": "ಸಸಿಮಡಿ ಮತ್ತು ನಾಟಿ ಮುನ್ನ ಕಳೆ ತೆಗೆಯಿರಿ. ಬೇರಿಗೆ ಹಾನಿಯಾಗದಂತೆ ಆರಂಭದಲ್ಲೇ ಬದು ಸ್ವಚ್ಛವಿಡಿ.",
+      "hi": "नर्सरी और रोपाई से पहले निराई करें। उथली जड़ों को बचाकर शुरुआत में मेड़ साफ रखें।"
+    }
+  },
+  "cucumber/fungal-downy-mildew": {
+    "cause": {
+      "en": "Downy mildew is caused by a water mould. Cool humid nights and long periods of leaf wetness favour infection.",
+      "kn": "ಡೌನಿ ಮಿಲ್ಡ್ಯೂ ನೀರುಬೂಷ್ಟಿನಿಂದ ಬರುತ್ತದೆ. ತಂಪು ತೇವದ ರಾತ್ರಿ ಮತ್ತು ಎಲೆ ತೇವ ಅನುಕೂಲ.",
+      "hi": "मृदुरोमिल आसिता जल फफूंद से होती है। ठंडी नम रात और देर तक गीली पत्ती में रोग बढ़ता है।"
+    },
+    "prevention": {
+      "en": "Trellis the vines, leave air space between rows and irrigate early at soil level. Clear old cucumber vines after harvest.",
+      "kn": "ಬಳ್ಳಿಗೆ ಆಧಾರ ನೀಡಿ. ಸಾಲಿಗೆ ಗಾಳಿ ಆಡಲಿ. ಬೆಳಗ್ಗೆ ಬುಡಕ್ಕೆ ನೀರು ಕೊಡಿ. ಕೊಯ್ಲಿನ ಬಳಿಕ ಹಳೆ ಬಳ್ಳಿ ತೆಗೆಯಿರಿ.",
+      "hi": "बेल चढ़ाएँ, कतार में हवा रखें और सुबह जड़ पर पानी दें। कटाई बाद पुरानी बेल हटाएँ।"
+    }
+  },
+  "tea/insect-pest-red-spider-mite-tea-mosquito-bug": {
+    "cause": {
+      "en": "Red spider mites feed on mature leaves and can flare up in hot dry patches. Tea mosquito bugs puncture tender shoots and buds.",
+      "kn": "ಕೆಂಪು ನುಸಿ ಬಲಿತ ಎಲೆಯಲ್ಲಿ ಬಿಸಿ ಒಣ ಭಾಗದಲ್ಲಿ ಹೆಚ್ಚುತ್ತದೆ. ಚಹಾ ಸೊಳ್ಳೆ ತಿಗಣೆ ಚಿಗುರು ಮತ್ತು ಮೊಗ್ಗು ಚುಚ್ಚುತ್ತದೆ.",
+      "hi": "लाल माइट गरम सूखी जगह की बड़ी पत्ती खाती है। चाय मच्छर बग कोंपल और कली में छेद करता है।"
+    },
+    "prevention": {
+      "en": "Inspect sunny edges for mites and young flush for punctures. Manage shade and weeds according to estate advice. Preserve predatory mites.",
+      "kn": "ಬಿಸಿಲಿನ ಅಂಚು ಮತ್ತು ಎಳೆ ಚಿಗುರು ನೋಡಿ. ತೋಟದ ಸಲಹೆಯಂತೆ ನೆರಳು ಕಳೆ ನಿರ್ವಹಿಸಿ ಮಿತ್ರ ನುಸಿ ಉಳಿಸಿ.",
+      "hi": "धूप वाले किनारे व नई कोंपल देखें। बाग की सलाह अनुसार छाया और घास सँभालें। शिकारी माइट बचाएँ।"
+    }
+  },
+  "coffee/insect-pest-whiteflies-mealybugs-sucking-pests": {
+    "cause": {
+      "en": "Whiteflies and mealybugs remove sap. Ants can protect mealybugs for honeydew, allowing colonies to persist on roots or nodes.",
+      "kn": "ಬಿಳಿನೊಣ ಮತ್ತು ಹಿಟ್ಟಿನ ತಿಗಣೆ ರಸ ಹೀರುತ್ತವೆ. ಸಿಹಿ ದ್ರವಕ್ಕಾಗಿ ಇರುವೆ ತಿಗಣೆಯನ್ನು ರಕ್ಷಿಸುವುದರಿಂದ ಗುಂಪು ಉಳಿಯಬಹುದು.",
+      "hi": "सफेद मक्खी और मिलीबग रस चूसते हैं। मीठे स्राव के लिए चींटियाँ मिलीबग को बचा सकती हैं।"
+    },
+    "prevention": {
+      "en": "Inspect clean planting stock and shade trees. Reduce ant access, check root collars and preserve ladybird beetles.",
+      "kn": "ನಾಟಿ ಸಸಿ ಮತ್ತು ನೆರಳಿನ ಮರ ನೋಡಿ. ಇರುವೆ ದಾರಿ ಕಡಿಮೆ ಮಾಡಿ ಬೇರು ಬುಡ ಪರಿಶೀಲಿಸಿ ಮಿತ್ರ ಜೀರುಂಡೆ ಉಳಿಸಿ.",
+      "hi": "पौध और छाया वृक्ष देखें। चींटियों का रास्ता रोकें। जड़ की गर्दन देखें और मित्र भृंग बचाएँ।"
+    }
+  },
+  "coconut/insect-pest-white-grubs-termites": {
+    "cause": {
+      "en": "White grubs are beetle larvae that feed on roots. Termites build soil tunnels and may damage seedlings or weakened palms.",
+      "kn": "ಬಿಳಿಹುಳು ಬೇರು ತಿನ್ನುವ ಜೀರುಂಡೆಯ ಮರಿ. ಗೆದ್ದಲು ಮಣ್ಣಿನ ಸುರಂಗ ಮಾಡಿ ಎಳೆ ಅಥವಾ ದುರ್ಬಲ ತೆಂಗಿಗೆ ಹಾನಿ ಮಾಡುತ್ತದೆ.",
+      "hi": "सफेद गिडार भृंग का जड़ खाने वाला लार्वा है। दीमक मिट्टी की सुरंग बनाकर छोटे या कमजोर ताड़ को नुकसान देती है।"
+    },
+    "prevention": {
+      "en": "Check after the first summer rains for adult beetles. Keep the nursery free of old timber and inspect young palms for fresh tunnels.",
+      "kn": "ಮೊದಲ ಬೇಸಿಗೆ ಮಳೆ ಬಳಿಕ ಜೀರುಂಡೆ ನೋಡಿ. ಹಳೆಯ ಮರದ ಕಸ ತೆಗೆದು ಎಳೆಯ ತೆಂಗಿನಲ್ಲಿ ಹೊಸ ಸುರಂಗ ನೋಡಿ.",
+      "hi": "गर्मी की पहली बारिश बाद भृंग देखें। नर्सरी में पुरानी लकड़ी हटाएँ और नए ताड़ पर सुरंग देखें।"
+    }
+  },
+  "banana/fungal-fusarium-wilt-root-rot": {
+    "cause": {
+      "en": "Fusarium wilt can move with infected suckers, soil or water. Waterlogging may instead cause root decay and similar yellowing.",
+      "kn": "ಫ್ಯೂಸೇರಿಯಂ ಮರಿಸಸಿ, ಮಣ್ಣು ಮತ್ತು ನೀರಿನಿಂದ ಹರಡಬಹುದು. ನೀರು ನಿಂತರೆ ಬೇರು ಕೊಳೆತು ಹಳದಿಯಾಗಬಹುದು.",
+      "hi": "फ्यूजेरियम रोगी सकर, मिट्टी या पानी से जाता है। जलभराव में भी जड़ सड़कर पत्तियाँ पीली होती हैं।"
+    },
+    "prevention": {
+      "en": "Plant certified clean material. Keep vehicles and implements from moving soil between blocks. Prevent runoff from suspect mats entering healthy rows.",
+      "kn": "ಪ್ರಮಾಣಿತ ಆರೋಗ್ಯಕರ ಸಸಿ ಬಳಸಿ. ಯಂತ್ರ ಮತ್ತು ವಾಹನದಿಂದ ಮಣ್ಣು ಸಾಗದಂತೆ ಮಾಡಿ. ರೋಗಿತ ಭಾಗದ ನೀರು ತಡೆಯಿರಿ.",
+      "hi": "प्रमाणित स्वस्थ पौध लें। गाड़ी व औजार से मिट्टी न फैलाएँ। संदिग्ध हिस्से का पानी स्वस्थ कतार में न जाने दें।"
+    }
+  },
+  "grape/fungal-downy-mildew-plasmopara-viticola": {
+    "cause": {
+      "en": "The downy mildew pathogen survives in fallen vine debris. Rain splash and wet leaves help new infections develop.",
+      "kn": "ಬಿದ್ದ ಎಲೆಯಲ್ಲಿ ಡೌನಿ ಮಿಲ್ಡ್ಯೂ ಉಳಿಯುತ್ತದೆ. ಮಳೆ ಹನಿ ಮತ್ತು ಎಲೆ ತೇವ ಹರಡಲು ಸಹಕಾರಿ.",
+      "hi": "मृदुरोमिल आसिता बचे पत्तों में रह सकती है। बारिश के छींटे और गीली पत्ती संक्रमण बढ़ाते हैं।"
+    },
+    "prevention": {
+      "en": "Clear fallen leaves, train shoots for airflow and keep bunches off wet soil. Inspect after successive wet nights.",
+      "kn": "ಬಿದ್ದ ಎಲೆ ತೆಗೆಯಿರಿ. ಗಾಳಿಗಾಗಿ ಚಿಗುರು ಕಟ್ಟಿರಿ. ಗೊಂಚಲು ತೇವ ಮಣ್ಣಿಗೆ ತಾಗದಿರಲಿ. ತೇವ ರಾತ್ರಿ ಬಳಿಕ ನೋಡಿ.",
+      "hi": "गिरी पत्ती हटाएँ। हवा के लिए बेल बाँधें। गुच्छे गीली मिट्टी से दूर रखें। नम रातों के बाद देखें।"
+    }
+  },
+  "grape/fungal-powdery-mildew": {
+    "cause": {
+      "en": "Powdery mildew spores travel in air. Shaded, crowded grapes are vulnerable even when there is no rain.",
+      "kn": "ಬೂದಿ ರೋಗ ಗಾಳಿಯಿಂದ ಹರಡುತ್ತದೆ. ಮಳೆ ಇಲ್ಲದಿದ್ದರೂ ದಟ್ಟ ನೆರಳಿನ ಗೊಂಚಲಿಗೆ ಹಾನಿ ಆಗಬಹುದು.",
+      "hi": "चूर्णिल आसिता के बीजाणु हवा से जाते हैं। बिना बारिश भी घने छायादार गुच्छों को खतरा है।"
+    },
+    "prevention": {
+      "en": "Remove infected shoots during pruning, avoid excessive shoot growth and inspect bunches from flowering to fruit set.",
+      "kn": "ಕತ್ತರಿಸುವಾಗ ರೋಗಿತ ಚಿಗುರು ತೆಗೆಯಿರಿ. ದಟ್ಟ ಬೆಳವಣಿಗೆ ತಪ್ಪಿಸಿ. ಹೂವಿನಿಂದ ಕಾಯಿ ಹಂತದವರೆಗೆ ಗೊಂಚಲು ನೋಡಿ.",
+      "hi": "छँटाई में रोगी शाखाएँ हटाएँ। घनी बढ़वार रोकें। फूल से फल बनने तक गुच्छों को देखें।"
+    }
+  },
+  "mango/fungal-powdery-mildew": {
+    "cause": {
+      "en": "Wind carries mildew spores to tender panicles. Cool humid conditions around bloom can increase flower infection.",
+      "kn": "ಬೂದಿ ಬೀಜಾಣು ಗಾಳಿಯಿಂದ ಹೂಗೊಂಚಲಿಗೆ ಬರುತ್ತದೆ. ತಂಪು ತೇವದಲ್ಲಿ ಹೂವಿಗೆ ಸೋಂಕು ಹೆಚ್ಚಬಹುದು.",
+      "hi": "हवा फफूंद को नई मंजरी तक पहुँचाती है। फूल के समय ठंडी नमी संक्रमण बढ़ाती है।"
+    },
+    "prevention": {
+      "en": "Thin crowded branches after harvest and inspect emerging panicles early. Distinguish white powder from sooty deposits associated with hoppers.",
+      "kn": "ಕೊಯ್ಲಿನ ಬಳಿಕ ದಟ್ಟ ಕೊಂಬೆ ತೆಳುವಾಗಿಸಿ. ಹೊಸ ಹೂಗೊಂಚಲು ನೋಡಿ. ಬಿಳಿ ಪುಡಿ ಮತ್ತು ಜಿಗಿಹುಳದ ಕಪ್ಪು ಮಸಿ ಬೇರ್ಪಡಿಸಿ.",
+      "hi": "तुड़ाई बाद घनी शाखाएँ छाँटें। नई मंजरी देखें। सफेद चूर्ण और फुदके से आई काली परत अलग पहचानें।"
+    }
+  },
+  "mango/insect-pest-mango-hoppers": {
+    "cause": {
+      "en": "Adult and young hoppers suck sap from flowering shoots. Honeydew encourages a black coating that shades leaf surfaces.",
+      "kn": "ಮರಿ ಮತ್ತು ಪ್ರೌಢ ಜಿಗಿಹುಳು ಹೂ ಚಿಗುರಿನ ರಸ ಹೀರುತ್ತವೆ. ಸಿಹಿ ದ್ರವದಿಂದ ಎಲೆಯಲ್ಲಿ ಕಪ್ಪು ಮಸಿ ಬೆಳೆಯುತ್ತದೆ.",
+      "hi": "शिशु और बड़े फुदके फूल वाली टहनी का रस चूसते हैं। मीठे स्राव पर काली परत बनती है।"
+    },
+    "prevention": {
+      "en": "Open crowded canopies after harvest and start counting hoppers as panicles emerge. Protect bees and other flower visitors.",
+      "kn": "ಕೊಯ್ಲಿನ ಬಳಿಕ ದಟ್ಟ ಕೊಂಬೆ ಕತ್ತರಿಸಿ. ಗೊಂಚಲು ಬಂದಾಗ ಜಿಗಿಹುಳು ಎಣಿಸಿ. ಜೇನು ಮತ್ತು ಪರಾಗಸ್ಪರ್ಶ ಕೀಟ ಉಳಿಸಿ.",
+      "hi": "तुड़ाई के बाद घनी शाखाएँ खोलें। मंजरी निकलते ही गिनती शुरू करें। परागणकर्ता बचाएँ।"
+    }
+  },
+  "pomegranate/fungal-leaf-fruit-spot": {
+    "cause": {
+      "en": "Several fungi cause spots. Splash and infected litter spread spores. Oily, cracked lesions may have a bacterial cause requiring a different response.",
+      "kn": "ಬೇರೆ ಶಿಲೀಂಧ್ರ ಚುಕ್ಕೆ ಉಂಟುಮಾಡುತ್ತವೆ. ನೀರಿನ ಹನಿ ಮತ್ತು ಕಸ ಹರಡಿಸುತ್ತವೆ. ಎಣ್ಣೆ ಕಲೆ ಬಿರುಕಿಗೆ ಬ್ಯಾಕ್ಟೀರಿಯಾ ಕಾರಣವಾಗಬಹುದು.",
+      "hi": "अलग फफूंद धब्बे बनाती हैं। छींटे और रोगी कचरा बीजाणु फैलाते हैं। तैलीय फटे घाव जीवाणु से हो सकते हैं।"
+    },
+    "prevention": {
+      "en": "Prune in dry weather, clean tools between plants, clear infected fruit and use irrigation that keeps leaves dry.",
+      "kn": "ಒಣ ಸಮಯದಲ್ಲಿ ಕೊಂಬೆ ಕತ್ತರಿಸಿ. ಗಿಡಗಳ ನಡುವೆ ಉಪಕರಣ ಸ್ವಚ್ಛಗೊಳಿಸಿ. ರೋಗಿತ ಹಣ್ಣು ತೆಗೆದು ಎಲೆಗೆ ನೀರು ತಾಗದಿರಲಿ.",
+      "hi": "सूखे समय छँटाई करें। हर पौधे पर औजार साफ करें। रोगी फल हटाएँ और पत्तियाँ सूखी रखें।"
+    }
+  },
+  "pomegranate/insect-pest-thrips-aphids": {
+    "cause": {
+      "en": "Thrips scrape young fruit and flowers, leaving permanent scars. Aphids suck sap from soft new shoots.",
+      "kn": "ಥ್ರಿಪ್ಸ್ ಎಳೆ ಹೂ ಕಾಯಿ ಕೆರೆದು ಶಾಶ್ವತ ಗಾಯ ಬಿಡುತ್ತದೆ. ಹೇನು ಚಿಗುರಿನ ರಸ ಹೀರುತ್ತದೆ.",
+      "hi": "थ्रिप्स फूल और छोटे फल पर स्थायी खरोंच बनाते हैं। माहू कोमल टहनी का रस चूसते हैं।"
+    },
+    "prevention": {
+      "en": "Monitor each new flush and young fruit separately. Avoid excess nitrogen and protect lacewings and ladybirds that feed on aphids.",
+      "kn": "ಹೊಸ ಚಿಗುರು ಮತ್ತು ಕಾಯಿ ಪ್ರತ್ಯೇಕ ನೋಡಿ. ಅಧಿಕ ಸಾರಜನಕ ತಪ್ಪಿಸಿ. ಹೇನು ತಿನ್ನುವ ಮಿತ್ರಕೀಟ ಉಳಿಸಿ.",
+      "hi": "हर नई बढ़वार व फल अलग देखें। अधिक नाइट्रोजन न दें और माहू खाने वाले मित्रकीट बचाएँ।"
+    }
+  },
+  "apple/fungal-scab-fly-speck-bitter-rot": {
+    "cause": {
+      "en": "Apple scab can start from infected fallen leaves after spring rain. Flyspeck is a surface blemish. Bitter rot damages the flesh and can persist in dried fruit.",
+      "kn": "ಸ್ಕ್ಯಾಬ್ ವಸಂತ ಮಳೆ ಬಳಿಕ ಬಿದ್ದ ಎಲೆಯಿಂದ ಬರಬಹುದು. ಫ್ಲೈಸ್ಪೆಕ್ ಮೇಲ್ಮೈ ಕಲೆ. ಕಹಿ ಕೊಳೆ ತಿರುಳು ಹಾಳುಮಾಡಿ ಒಣ ಹಣ್ಣಲ್ಲಿ ಉಳಿಯುತ್ತದೆ.",
+      "hi": "स्कैब वसंत की बारिश बाद गिरी पत्ती से शुरू हो सकता है। फ्लाईस्पेक सतही है। कड़वी सड़न गूदा बिगाड़ती और सूखे फल में बचती है।"
+    },
+    "prevention": {
+      "en": "Clear fallen leaves and hanging dried fruit before new growth. Open the canopy and inspect fruit after long wet periods.",
+      "kn": "ಹೊಸ ಚಿಗುರು ಮುನ್ನ ಬಿದ್ದ ಎಲೆ ಮತ್ತು ಒಣ ಹಣ್ಣು ತೆಗೆಯಿರಿ. ಗಾಳಿ ಆಡಲಿ. ದೀರ್ಘ ಮಳೆ ಬಳಿಕ ಹಣ್ಣು ನೋಡಿ.",
+      "hi": "नई बढ़वार से पहले गिरी पत्तियाँ और सूखे फल हटाएँ। छँटाई करें और लंबे गीले मौसम बाद फल देखें।"
+    }
+  },
+  "apple/growth-regulator-post-harvest-ripening-control": {
+    "cause": {
+      "en": "Ethylene and temperature influence normal apple ripening after picking. Bruised or decaying fruit can shorten storage life.",
+      "kn": "ಕೊಯ್ಲಿನ ಬಳಿಕ ಎಥಿಲೀನ್ ಮತ್ತು ತಾಪಮಾನ ಹಣ್ಣು ಪಕ್ವವಾಗಲು ಕಾರಣ. ಪೆಟ್ಟಾದ ಹಣ್ಣು ಶೇಖರಣಾ ಅವಧಿ ಕಡಿಮೆ ಮಾಡುತ್ತದೆ.",
+      "hi": "एथिलीन और तापमान तुड़ाई बाद सेब पकने पर असर करते हैं। चोट और सड़न भंडारण अवधि घटाते हैं।"
+    },
+    "prevention": {
+      "en": "Pick each variety at its recommended maturity. Handle gently, cool promptly and separate damaged lots from sound fruit.",
+      "kn": "ತಳಿ ಪ್ರಕಾರ ಸರಿಯಾದ ಪಕ್ವತೆಯಲ್ಲಿ ಕೀಳಿ. ಮೆಲ್ಲಗೆ ನಿರ್ವಹಿಸಿ ಬೇಗ ತಂಪು ಮಾಡಿ ಹಾಳಾದವು ಬೇರ್ಪಡಿಸಿ.",
+      "hi": "किस्म के अनुसार सही परिपक्वता पर तोड़ें। धीरे सँभालें, जल्दी ठंडा करें और खराब फल अलग रखें।"
+    }
+  },
+  "rose/fungal-powdery-mildew": {
+    "cause": {
+      "en": "Airborne mildew spores settle on soft shoots and flower buds. Dense growth and humid nights favour infection.",
+      "kn": "ಬೂದಿ ರೋಗ ಗಾಳಿಯಿಂದ ಎಳೆ ಚಿಗುರು ಮೊಗ್ಗಿಗೆ ಬರುತ್ತದೆ. ದಟ್ಟ ಬೆಳವಣಿಗೆ ಮತ್ತು ತೇವ ರಾತ್ರಿ ಅನುಕೂಲ.",
+      "hi": "हवा से चूर्णिल आसिता कोमल पत्ती और कली तक पहुँचती है। घनी बढ़वार और नम रातें रोग बढ़ाती हैं।"
+    },
+    "prevention": {
+      "en": "Choose less susceptible rose varieties. Keep pruning tools clean and avoid heavy nitrogen flushes and crowded planting.",
+      "kn": "ನಿರೋಧಕ ಗುಲಾಬಿ ತಳಿ ಆರಿಸಿ. ಕತ್ತರಿಸುವ ಉಪಕರಣ ಸ್ವಚ್ಛವಿಡಿ. ಹೆಚ್ಚು ಸಾರಜನಕ ಮತ್ತು ದಟ್ಟ ನಾಟಿ ತಪ್ಪಿಸಿ.",
+      "hi": "कम संवेदनशील किस्म लगाएँ। कैंची साफ रखें। ज्यादा नाइट्रोजन और घनी रोपाई से बचें।"
+    }
+  },
+  "rose/insect-pest-red-spider-mites-tetranychus-urticae": {
+    "cause": {
+      "en": "Two-spotted mites puncture leaf cells. Hot dusty conditions, water stress and loss of predators favour outbreaks.",
+      "kn": "ಎರಡು ಚುಕ್ಕೆ ನುಸಿ ಎಲೆ ಕೋಶ ಚುಚ್ಚುತ್ತದೆ. ಬಿಸಿ ಧೂಳು, ನೀರಿನ ಕೊರತೆ ಮತ್ತು ಮಿತ್ರನುಸಿ ನಷ್ಟ ಹಾನಿ ಹೆಚ್ಚಿಸುತ್ತವೆ.",
+      "hi": "दो धब्बों वाली माइट पत्ती की कोशिका चुभोती है। गर्मी, धूल, पानी की कमी और मित्र माइट घटने से प्रकोप बढ़ता है।"
+    },
+    "prevention": {
+      "en": "Check incoming roses and the lower leaves regularly. Reduce dust, irrigate evenly and conserve predatory mites.",
+      "kn": "ಹೊಸ ಗುಲಾಬಿ ಸಸಿ ಮತ್ತು ಕೆಳ ಎಲೆ ನೋಡಿ. ಧೂಳು ಕಡಿಮೆ ಮಾಡಿ ಸಮ ನೀರು ನೀಡಿ ಮಿತ್ರ ನುಸಿ ಉಳಿಸಿ.",
+      "hi": "नई पौध और नीचे की पत्तियाँ जाँचें। धूल घटाएँ। समान पानी दें और शिकारी माइट बचाएँ।"
+    }
+  },
+  "stored_grains/storage-pest-rice-weevil-khapra-beetle-lesser-grain-borer": {
+    "cause": {
+      "en": "Weevils and grain borers can develop inside kernels. Khapra larvae feed on grain and hide in cracks or used sacks.",
+      "kn": "ಜೀರುಂಡೆ ಕಾಳಿನೊಳಗೆ ಬೆಳೆಯಬಹುದು. ಖಾಪ್ರಾ ಮರಿ ಕಾಳು ತಿಂದು ಬಿರುಕು ಮತ್ತು ಚೀಲದಲ್ಲಿ ಅಡಗುತ್ತದೆ.",
+      "hi": "घुन और छेदक दाने के भीतर बढ़ सकते हैं। खपरा लार्वा अनाज खाकर दरार और पुराने बोरे में छिपता है।"
+    },
+    "prevention": {
+      "en": "Clean and dry empty bins before filling. Use clean bags, dry each commodity to its safe storage moisture and keep new lots separate from old grain.",
+      "kn": "ಖಾಲಿ ಪಾತ್ರೆ ಸ್ವಚ್ಛಗೊಳಿಸಿ ಒಣಗಿಸಿ. ಸ್ವಚ್ಛ ಚೀಲ ಬಳಸಿ. ಧಾನ್ಯಕ್ಕೆ ತಕ್ಕ ಸುರಕ್ಷಿತ ತೇವಕ್ಕೆ ಒಣಗಿಸಿ ಹೊಸ ಹಳೆ ಬೇರ್ಪಡಿಸಿ.",
+      "hi": "खाली पात्र साफ और सूखे रखें। साफ बोरे लें। हर अनाज को सुरक्षित नमी तक सुखाकर नया और पुराना अलग रखें।"
+    }
+  },
+  "mulberry/mulberry-spot": {
+    "cause": {
+      "en": "Cercospora leaf spot can spread by rain splash from infected leaves. Persistently damp foliage is more vulnerable.",
+      "kn": "ಸರ್ಕೋಸ್ಪೋರಾ ಮಳೆ ಹನಿಯಿಂದ ರೋಗಿತ ಎಲೆಯಿಂದ ಹರಡುತ್ತದೆ. ತೇವ ಉಳಿದರೆ ಹಾನಿ ಹೆಚ್ಚು.",
+      "hi": "सर्कोस्पोरा रोगी पत्ती से बारिश की छींट में फैलता है। देर तक गीली पत्ती पर जोखिम बढ़ता है।"
+    },
+    "prevention": {
+      "en": "Keep drainage channels open and clear leaf litter. Avoid overhead watering and collect feed only from unaffected rows.",
+      "kn": "ನೀರು ಬಸಿಯಲಿ. ಬಿದ್ದ ಎಲೆ ತೆಗೆಯಿರಿ. ಮೇಲಿನಿಂದ ನೀರು ತಪ್ಪಿಸಿ. ಆರೋಗ್ಯಕರ ಸಾಲಿನಿಂದ ಮಾತ್ರ ಆಹಾರ ಆಯ್ಕೆ ಮಾಡಿ.",
+      "hi": "नालियाँ खोलें, गिरी पत्ती हटाएँ और ऊपर से पानी न दें। स्वस्थ कतार से ही चारा लें।"
+    }
+  },
+  "mulberry/mulberry-mildew": {
+    "cause": {
+      "en": "Wind carries fungal spores between mulberry bushes. Dense humid growth favours powdery patches on mature leaves.",
+      "kn": "ಗಾಳಿಯಿಂದ ಶಿಲೀಂಧ್ರ ಹರಡುತ್ತದೆ. ದಟ್ಟ ತೇವದ ಗಿಡದಲ್ಲಿ ಬಲಿತ ಎಲೆ ಕೆಳಗೆ ಬೂದಿ ಹೆಚ್ಚುತ್ತದೆ.",
+      "hi": "हवा से फफूंद झाड़ियों में फैलती है। घनी नम बढ़वार में बड़ी पत्तियों पर चूर्ण बढ़ता है।"
+    },
+    "prevention": {
+      "en": "Inspect leaf undersides before cutting feed, open crowded shoots and keep suspect bundles away from the rearing room.",
+      "kn": "ಆಹಾರ ಕತ್ತರಿಸುವ ಮುನ್ನ ಎಲೆ ಕೆಳಗೆ ನೋಡಿ. ದಟ್ಟ ಚಿಗುರು ಕಡಿಮೆ ಮಾಡಿ. ಅನುಮಾನಿತ ಕಟ್ಟು ಸಾಕಣೆ ಮನೆಯಿಂದ ದೂರವಿಡಿ.",
+      "hi": "चारा काटने से पहले नीचे देखें। घनी टहनियाँ कम करें। संदिग्ध बंडल पालन कक्ष से दूर रखें।"
+    }
+  },
+  "mulberry/mulberry-rust": {
+    "cause": {
+      "en": "Rust spores from raised pustules spread to nearby mulberry foliage. Older leaves often show damage first.",
+      "kn": "ತುಕ್ಕು ಗುಳ್ಳೆಯ ಬೀಜಾಣು ಪಕ್ಕದ ಎಲೆಗೆ ಹರಡುತ್ತದೆ. ಮೊದಲು ಹಳೆ ಎಲೆಯಲ್ಲಿ ಕಾಣಬಹುದು.",
+      "hi": "रतुआ के उभारों से बीजाणु पास की पत्तियों तक जाते हैं। पहले पुरानी पत्ती पर दिख सकता है।"
+    },
+    "prevention": {
+      "en": "Inspect older leaves before harvest. Clear fallen leaves and keep cuttings, baskets and healthy feed separate from affected lots.",
+      "kn": "ಕೊಯ್ಲಿಗೆ ಮುನ್ನ ಹಳೆ ಎಲೆ ನೋಡಿ. ಬಿದ್ದ ಎಲೆ ತೆಗೆಯಿರಿ. ಕಡ್ಡಿ ಬುಟ್ಟಿ ಮತ್ತು ಉತ್ತಮ ಆಹಾರ ರೋಗಿತ ಎಲೆಯಿಂದ ದೂರವಿಡಿ.",
+      "hi": "कटाई से पहले बड़ी पत्ती देखें। गिरी पत्ती हटाएँ। कलम, टोकरी और स्वस्थ चारा रोगी खेप से अलग रखें।"
+    }
+  },
+  "mulberry/mulberry-tukra": {
+    "cause": {
+      "en": "Pink mealybugs feed at mulberry shoot tips and distort new growth. Crawlers can travel on infested cuttings and ants can shelter colonies.",
+      "kn": "ಗುಲಾಬಿ ಹಿಟ್ಟಿನ ತಿಗಣೆ ಚಿಗುರು ತುದಿಯಲ್ಲಿ ರಸ ಹೀರಿ ಬೆಳವಣಿಗೆ ತಿರುಚುತ್ತದೆ. ಕಡ್ಡಿಯಿಂದ ಮರಿ ಹರಡುತ್ತದೆ. ಇರುವೆ ರಕ್ಷಿಸಬಹುದು.",
+      "hi": "गुलाबी मिलीबग चोटी से रस चूसकर नई बढ़वार मोड़ता है। संक्रमित कलम से शिशु फैलते हैं और चींटियाँ बचाती हैं।"
+    },
+    "prevention": {
+      "en": "Plant clean cuttings. Inspect new shoots after pruning, control ant trails and keep infested tools or bundles away from clean bushes.",
+      "kn": "ಆರೋಗ್ಯಕರ ಕಡ್ಡಿ ನೆಡಿ. ಕತ್ತರಿಸಿದ ಬಳಿಕ ಚಿಗುರು ನೋಡಿ. ಇರುವೆ ದಾರಿ ನಿಯಂತ್ರಿಸಿ ಬಾಧಿತ ಕಟ್ಟು ಮತ್ತು ಉಪಕರಣ ದೂರವಿಡಿ.",
+      "hi": "साफ कलम लगाएँ। छँटाई बाद नई कोंपल देखें। चींटी के रास्ते रोकें और दूषित औजार व बंडल अलग रखें।"
+    }
+  }
+}

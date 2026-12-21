@@ -165,10 +165,14 @@
       "page": "https://www.agriplexindia.com/products/fmc-benevia"
     }
   ],
-  "sedna": [
+  "mite-free": [
     {
-      "image": "https://chowdhuryfertilizer.in/images/product-images/17376994071347050518.png",
-      "page": "https://chowdhuryfertilizer.in/product/chowdhuryfertilizer-tata-sedna/"
+      "image": "https://agriplexindia.com/cdn/shop/files/Mite-Free.jpg?crop=center&height=550&v=1753774894&width=550",
+      "page": "https://agriplexindia.com/products/katyayani_mite_free_fenpyroximate_5-_sc_chemical_insecticide"
+    },
+    {
+      "image": "https://katyayanikrishidirect.com/cdn/shop/files/Untitled-design-_55.webp?v=1696682708",
+      "page": "https://katyayanikrishidirect.com/products/katyayani-mite-free-fenpyroximate-5-sc"
     }
   ],
   "ratna-spinoril": [
