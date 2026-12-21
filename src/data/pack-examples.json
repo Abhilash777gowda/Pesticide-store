@@ -1,0 +1,114 @@
+{
+  "Azoxystrobin 16.7% + Tricyclazole 33.3% SC": {
+    "id": "azotri-pro",
+    "brand": "Azotri Pro"
+  },
+  "Buprofezin 25% SC": {
+    "id": "applaud",
+    "brand": "Applaud"
+  },
+  "Chlorantraniliprole 18.5% SC": {
+    "id": "coragen",
+    "brand": "Coragen"
+  },
+  "Bispyribac sodium 10% SC": {
+    "id": "nominee-gold",
+    "brand": "Nominee Gold"
+  },
+  "Sulfosulfuron 75% WG": {
+    "id": "fukura",
+    "brand": "Fukura"
+  },
+  "Carboxin 37.5% + Thiram 37.5% WS": {
+    "id": "vitavax-power",
+    "brand": "Vitavax Power"
+  },
+  "Atrazine 50% WP": {
+    "id": "atrataf",
+    "brand": "Atrataf"
+  },
+  "Indoxacarb 14.5% SC": {
+    "id": "amsac",
+    "brand": "Amsac"
+  },
+  "Thiophanate methyl 450 g/L + Pyraclostrobin 50 g/L FS": {
+    "id": "xelora",
+    "brand": "Xelora"
+  },
+  "Emamectin benzoate 1.9% EC": {
+    "id": "ema19",
+    "brand": "EMA19"
+  },
+  "Spinetoram 11.7% SC": {
+    "id": "delegate",
+    "brand": "Delegate"
+  },
+  "Imazethapyr 10% SL": {
+    "id": "pursuit",
+    "brand": "Pursuit"
+  },
+  "Carbendazim 12% + Mancozeb 63% WP": {
+    "id": "saaf",
+    "brand": "Saaf"
+  },
+  "Thiamethoxam 0.9% + Fipronil 0.2% GR": {
+    "id": "hotgun",
+    "brand": "Hotgun"
+  },
+  "Halosulfuron methyl 75% WG": {
+    "id": "sempra",
+    "brand": "Sempra"
+  },
+  "Carbendazim 50% WP": {
+    "id": "bavistin",
+    "brand": "Bavistin"
+  },
+  "Azoxystrobin 18.2% + Difenoconazole 11.4% SC": {
+    "id": "amistar-top",
+    "brand": "Amistar Top"
+  },
+  "Metribuzin 70% WP": {
+    "id": "sencor",
+    "brand": "Sencor"
+  },
+  "Cyantraniliprole 10.26% OD": {
+    "id": "benevia",
+    "brand": "Benevia"
+  },
+  "Fenpyroximate 5% SC": {
+    "id": "mite-free",
+    "brand": "Mite Free"
+  },
+  "Spinosad 2.5% SC": {
+    "id": "spino25",
+    "brand": "Spino25"
+  },
+  "Quizalofop ethyl 5% EC": {
+    "id": "targa-super",
+    "brand": "Targa Super"
+  },
+  "Azoxystrobin 4.8% + Chlorothalonil 40% SC": {
+    "id": "azochlo-star",
+    "brand": "Azochlo Star"
+  },
+  "Fenazaquin 10% EC": {
+    "id": "magister",
+    "brand": "Magister"
+  },
+  "Azoxystrobin 8.3% + Mancozeb 66.7% WG": {
+    "id": "azozeb",
+    "brand": "Azozeb"
+  },
+  "Metalaxyl-M 4% + Mancozeb 64% WP": {
+    "id": "ridomil-gold",
+    "brand": "Ridomil Gold"
+  },
+  "Difenoconazole 25% EC": {
+    "id": "score",
+    "brand": "Score"
+  },
+  "Bupirimate 26.7% w/w EC": {
+    "id": "nimrod",
+    "brand": "Nimrod"
+  }
+}
