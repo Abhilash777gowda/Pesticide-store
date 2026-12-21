@@ -1,10 +1,11 @@
 // Curated examples only. No customer-supplied URLs and no credentials.
-import { mkdir, readFile, writeFile } from 'node:fs/promises'
+import { access, mkdir, readFile, writeFile } from 'node:fs/promises'
 import sharp from 'sharp'
 
 const manifest = JSON.parse(await readFile('scripts/pack-sources.json', 'utf8'))
 const directory = 'public/pack-examples'
 await mkdir(directory, { recursive: true })
+const old = JSON.parse(await readFile('src/data/pack-cache.json', 'utf8'))
 const cache = {}
 const MAX_BYTES = 6 * 1024 * 1024
 async function optimize(url) {
@@ -34,6 +35,14 @@ async function worker() {
   while (queue.length) {
     const [id, sources] = queue.shift()
     if (!/^[a-z0-9-]+$/.test(id)) throw new Error('Invalid pack id')
+    const prior = old[id]
+    if (prior?.path === '/pack-examples/' + id + '.webp') {
+      try {
+        await access('public' + prior.path)
+        cache[id] = prior
+        if (process.argv.includes('--reuse')) continue
+      } catch { /* Rebuild a missing thumbnail. */ }
+    }
     for (const { image, page } of sources) {
       if (!image.startsWith('https://')) throw new Error('HTTPS required')
       try {
