@@ -1,7 +1,7 @@
 {
   "Azoxystrobin 16.7% + Tricyclazole 33.3% SC": {
-    "id": "azotri-pro",
-    "brand": "Azotri Pro"
+    "id": "ju-art",
+    "brand": "JU-Art"
   },
   "Buprofezin 25% SC": {
     "id": "applaud",
@@ -16,8 +16,8 @@
     "brand": "Nominee Gold"
   },
   "Sulfosulfuron 75% WG": {
-    "id": "fukura",
-    "brand": "Fukura"
+    "id": "chief",
+    "brand": "Chief"
   },
   "Carboxin 37.5% + Thiram 37.5% WS": {
     "id": "vitavax-power",
@@ -76,28 +76,28 @@
     "brand": "Benevia"
   },
   "Fenpyroximate 5% SC": {
-    "id": "mite-free",
-    "brand": "Mite Free"
+    "id": "sedna",
+    "brand": "Sedna"
   },
   "Spinosad 2.5% SC": {
-    "id": "spino25",
-    "brand": "Spino25"
+    "id": "ratna-spinoril",
+    "brand": "Ratna Spinoril"
   },
   "Quizalofop ethyl 5% EC": {
     "id": "targa-super",
     "brand": "Targa Super"
   },
   "Azoxystrobin 4.8% + Chlorothalonil 40% SC": {
-    "id": "azochlo-star",
-    "brand": "Azochlo Star"
+    "id": "amistar-opti",
+    "brand": "Amistar Opti"
   },
   "Fenazaquin 10% EC": {
     "id": "magister",
     "brand": "Magister"
   },
   "Azoxystrobin 8.3% + Mancozeb 66.7% WG": {
-    "id": "azozeb",
-    "brand": "Azozeb"
+    "id": "avancer-glow",
+    "brand": "Avancer Glow"
   },
   "Metalaxyl-M 4% + Mancozeb 64% WP": {
     "id": "ridomil-gold",

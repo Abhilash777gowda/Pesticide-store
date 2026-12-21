@@ -1,8 +1,8 @@
 {
-  "azotri-pro": [
+  "ju-art": [
     {
-      "image": "https://katyayanikrishidirect.com/cdn/shop/files/azotri_pro_1.jpg?v=1781073994&width=550",
-      "page": "https://katyayanikrishidirect.com/products/azotri-pro-azoxystrobin-16-7-tricyclazole-33-3-sc"
+      "image": "https://agroorbit.s3.ap-south-1.amazonaws.com/uploads/all/0gqZotlZOShJmHpk65fj4poM1dTwCG4UBxkloH1o.jpg",
+      "page": "https://agroorbit.com/product/ju-art"
     }
   ],
   "applaud": [
@@ -35,10 +35,10 @@
       "page": "https://agriboosts.in/products/pi-nominee-gold-herbicide-bispyribac-sodium-10-sc"
     }
   ],
-  "fukura": [
+  "chief": [
     {
-      "image": "https://www.mahamayalifesciences.com/public/adm/uploads/Fukura.jpg",
-      "page": "https://www.mahamayalifesciences.com/public/mbrands"
+      "image": "https://farmmate.in/cdn/shop/files/IMG20241127111810-Photoroom.png?v=1732960753&width=550",
+      "page": "https://farmmate.in/products/sulfosulfuron-75-wg-herbicide"
     }
   ],
   "vitavax-power": [
@@ -68,14 +68,6 @@
     }
   ],
   "xelora": [
-    {
-      "image": "https://kisanmart.in/cdn/shop/files/BASF_XELORA_01.png?v=1771580296",
-      "page": "https://kisanmart.in/products/basf-xelora-thiophanate-methyl-45-pyraclostrobin-5-fs-seed-treatment-fungicide-protection-against-soil-seed-borne-diseases"
-    },
-    {
-      "image": "https://www.krushivista.com/product-images/BASF-Xelora-80-ml-edited_3.png/1477796000002620263/1100x1100",
-      "page": "https://www.krushivista.com/products/basf-xelora/1477796000001541547"
-    },
     {
       "image": "https://cdn.shopify.com/s/files/1/0722/2059/files/xelora-fungicide-file-10897.webp?v=1737473749",
       "page": "https://www.bighaat.com/products/xelora-fungicide"
@@ -173,20 +165,16 @@
       "page": "https://www.agriplexindia.com/products/fmc-benevia"
     }
   ],
-  "mite-free": [
+  "sedna": [
     {
-      "image": "https://katyayanikrishidirect.com/cdn/shop/files/Untitled-design-_55.webp?v=1696682708",
-      "page": "https://katyayanikrishidirect.com/products/katyayani-mite-free-fenpyroximate-5-sc"
+      "image": "https://chowdhuryfertilizer.in/images/product-images/17376994071347050518.png",
+      "page": "https://chowdhuryfertilizer.in/product/chowdhuryfertilizer-tata-sedna/"
     }
   ],
-  "spino25": [
+  "ratna-spinoril": [
     {
-      "image": "https://katyayanikrishidirect.com/cdn/shop/files/Spino25_1_1.webp?v=1765524054",
-      "page": "https://katyayanikrishidirect.com/mr/products/spinosad-2-5-sc-spino25-insecticide"
-    },
-    {
-      "image": "https://katyayanikrishidirect.com/cdn/shop/files/Spinosad2.5_SC-SPINO25.webp?v=1692777648",
-      "page": "https://katyayanikrishidirect.com/products/spinosad-2-5-sc-spino25-insecticide"
+      "image": "https://ratnakarindia.com/images/products/1-insecticides-crop-protection/59-1.png",
+      "page": "https://ratnakarindia.com/159-insecticides-ratna-spinoril-spinosad-agrochemical"
     }
   ],
   "targa-super": [
@@ -203,10 +191,10 @@
       "page": "https://agribegri.com/products/buy-dhanuka-targa-super-quizalofop-ethyl-5-ec-1.php"
     }
   ],
-  "azochlo-star": [
+  "amistar-opti": [
     {
-      "image": "https://katyayanikrishidirect.com/cdn/shop/files/Azochlo_chemical_fungicide.webp?v=1755755549&width=550",
-      "page": "https://katyayanikrishidirect.com/products/azochlo-star-azoxystrobin-4-8-w-w-chlorothalonil-40-w-w-sc"
+      "image": "https://cdn.dotpe.in/longtail/store-items/8799090/maVwQkAu.webp",
+      "page": "https://www.agrohelpcare.co.in/product/31608494/Azoxystrobin-4-8--w-w---Chlorothalonil-40--w-w-SC"
     }
   ],
   "magister": [
@@ -219,17 +207,17 @@
       "page": "https://www.rythukart.com/product/32088589/Magister-Insecticide--Fenazaquin-10--EC--for-Control-of-Mites---Sucking-Pests-%7C-Corteva-Agriscience"
     }
   ],
-  "azozeb": [
+  "avancer-glow": [
     {
-      "image": "https://katyayanikrishidirect.com/cdn/shop/files/Azozeb_chemical_fungicide_krishi_seva_kendra.webp?v=1728133245&width=550",
-      "page": "https://katyayanikrishidirect.com/products/azozeb-azoxystrobin-8-3-mancozeb-66-7-wg"
+      "image": "https://cdn.shopify.com/s/files/1/0722/2059/files/avancer-glow-fungicide-file-6814.webp?v=1737472404",
+      "page": "https://www.bighaat.com/products/avancer-glow-fungicide"
+    },
+    {
+      "image": "https://dujjhct8zer0r.cloudfront.net/media/prod_image/2b2618f7605ebfad59b890ef28ac30df-06-09-25-15-48-39.webp",
+      "page": "https://agribegri.com/products/upl-avancer-glow-fungicide.php"
     }
   ],
   "ridomil-gold": [
-    {
-      "image": "https://www.pradhanagro.co.in/cdn/shop/products/G31A1801.JPG?v=1599562055&width=550",
-      "page": "https://www.pradhanagro.co.in/products/ridomil-gold"
-    },
     {
       "image": "https://agrotohome.com/cdn/shop/files/SyngentaRidomilGold.webp?v=1707911112&width=550",
       "page": "https://agrotohome.com/en/products/syngenta-ridomil-gold"
