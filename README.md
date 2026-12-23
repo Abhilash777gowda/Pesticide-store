@@ -22,6 +22,18 @@
 
 ---
 
+<p align="center">
+  <img src="public/farm.webp" alt="KrishiCare agriculture platform" width="100%">
+</p>
+
+<div align="center">
+
+| | | | |
+| :---: | :---: | :---: | :---: |
+| <img src="public/crops/paddy_rice.webp" width="180" alt="Paddy"><br><strong>Paddy</strong> | <img src="public/crops/mulberry.webp" width="180" alt="Mulberry"><br><strong>Mulberry</strong> | <img src="public/crops/tomato.webp" width="180" alt="Tomato"><br><strong>Tomato</strong> | <img src="public/crops/cotton.webp" width="180" alt="Cotton"><br><strong>Cotton</strong> |
+
+</div>
+
 ## 🌾 About the Project
 
 **KrishiCare** helps farmers identify crop problems, explore verified product listings, calculate spray quantities, and prepare WhatsApp pickup inquiries. It includes a practical owner dashboard for managing crops, issues, products, inventory, shop information, and multilingual content.
