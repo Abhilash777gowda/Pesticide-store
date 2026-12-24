@@ -18,6 +18,7 @@ export function PackPhoto({ formulation }: { formulation: string }) {
   const source = example && local[example.id]
   const zoom = useRef<HTMLDialogElement>(null)
   const [broken, setBroken] = useState(false)
+  const [expanded, setExpanded] = useState(false)
   if (!source || broken) return (
     <div className={styles.placeholder}>
       <PackageSearch aria-hidden size={26} />
@@ -28,13 +29,16 @@ export function PackPhoto({ formulation }: { formulation: string }) {
   return (
     <figure className={styles.pack}>
       <button className={styles.photo} data-pack={example.id} type="button"
-        aria-label={s.enlarge + ' · ' + label} onClick={() => zoom.current?.showModal()}>
+        aria-label={s.enlarge + ' · ' + label} onClick={() => {
+          setExpanded(true)
+          zoom.current?.showModal()
+        }}>
         <img alt={label} src={source.path} loading="lazy" decoding="async"
           onError={() => setBroken(true)} width={160} height={150} />
         <Maximize2 size={16} aria-hidden />
       </button>
       <figcaption>{s.example}<strong>{example.brand}</strong></figcaption>
-      <dialog ref={zoom} className={styles.dialog} aria-label={label}
+      <dialog ref={zoom} className={styles.dialog} aria-label={label} onClose={() => setExpanded(false)}
         onClick={e => { if (e.target === zoom.current) zoom.current.close() }}>
         <div className="stack">
           <div className="row">
@@ -42,7 +46,7 @@ export function PackPhoto({ formulation }: { formulation: string }) {
             <button className="secondary" type="button" aria-label={t.close}
               onClick={() => zoom.current?.close()}><X size={18} /></button>
           </div>
-          <img alt={label} src={source.path} loading="lazy" width={480} height={480} />
+          {expanded && <img alt={label} src={source.path} loading="eager" width={480} height={480} />}
           <strong>{formulation}</strong>
           <p>{s.exampleNote}</p>
           <small>© {source.credit}</small>
