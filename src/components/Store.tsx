@@ -9,6 +9,9 @@ import {
   type ReactNode,
 } from 'react'
 import Link from 'next/link'
+import dynamic from 'next/dynamic'
+import type { EnquiryStart } from '@/lib/enquiry'
+import enquiryText from '@/locales/enquiry.json'
 import { usePathname } from 'next/navigation'
 import {
   MessageCircle,
@@ -43,7 +46,10 @@ import {
   phoneDigits,
 } from '@/types/agro'
 import { PickupDrawer } from './PickupDrawer'
+const EnquiryDialog = dynamic(() => import('./EnquiryDialog'), { ssr: false })
 type Context = {
+  enquire: (start?: EnquiryStart) => void
+  enquiryDefaults: { current: EnquiryStart }
   lang: Language
   t: typeof en
   setLang: (l: Language) => void
@@ -64,6 +70,14 @@ export function useStore() {
   const store = useContext(ctx)
   if (!store) throw Error('Missing Store')
   return store
+}
+// The header uses the same crop and issue as the page that the farmer is viewing.
+export function useEnquiryDefaults(start: EnquiryStart) {
+  const { enquiryDefaults } = useStore()
+  useEffect(() => {
+    enquiryDefaults.current = start
+    return () => { enquiryDefaults.current = {} }
+  }, [enquiryDefaults, start])
 }
 const savedItems = z
   .array(
@@ -86,6 +100,8 @@ export function Store({
   local: boolean
   children: ReactNode
 }) {
+  const [draft, startEnquiry] = useState<EnquiryStart>()
+  const enquiryDefaults = useRef<EnquiryStart>({})
   const [lang, setLanguage] = useState<Language>('kn'),
     [items, setItems] = useState<Pickup[]>([]),
     [opened, open] = useState(false),
@@ -204,12 +220,15 @@ export function Store({
         add,
         saveLocal,
         whatsappNumber,
+        enquiryDefaults,
+        enquire: (start) => startEnquiry(start || enquiryDefaults.current),
       }}
     >
       <Navbar />
       <main>{children}</main>
       <Footer />
       {opened && <PickupDrawer />}
+      {draft && <EnquiryDialog start={draft} close={() => startEnquiry(undefined)} />}
       {toast.msg && (
         <div className={'toast ' + (toast.error ? 'bad' : '')} role="status">
           {toast.error ? <TriangleAlert /> : <CheckCircle2 />}
@@ -264,7 +283,7 @@ export function LanguageToggle() {
   )
 }
 export function Navbar() {
-  const { t, lang, items, open, shop, whatsappNumber } = useStore(),
+  const { t, lang, items, open, shop, whatsappNumber, enquire } = useStore(),
     [menu, toggle] = useState(false),
     path = usePathname()
   const isLocalAddress = !shop.address || /krishnarajpet|ಕೆ\.?\s*ಆರ್\.?\s*ಪೇಟೆ|k\.?\s*r\.?\s*pet\b/i.test(shop.address)
@@ -325,16 +344,14 @@ export function Navbar() {
         </nav>
         <div className="actions">
           {whatsappNumber && (
-            <a
-              className="chatShop"
-              target="_blank"
-              rel="noreferrer"
-              href={'https://wa.me/' + whatsappNumber}
-              title={'WhatsApp · ' + shop.owner_name}
-              aria-label={'WhatsApp · ' + shop.owner_name}
+            <button
+              type="button" className="chatShop" aria-haspopup="dialog"
+              onClick={() => { toggle(false); enquire() }}
+              title={enquiryText[lang].phone + ' · ' + shop.owner_name}
+              aria-label={enquiryText[lang].phone}
             >
               <MessageCircle size={20} />
-            </a>
+            </button>
           )}
           {!whatsappNumber && shop.phone && (
             <a className="call" aria-label={shop.phone} href={'tel:' + shop.phone}>

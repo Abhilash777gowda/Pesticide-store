@@ -1,5 +1,6 @@
 'use client'
 import { useState, type ReactNode } from 'react'
+import { Enquire } from './Enquire'
 import { PackPhoto } from './PackPhoto'
 import { BookOpen, Leaf, Search, ShieldCheck, ShieldAlert } from 'lucide-react'
 import { issueName, type Crop, type Issue } from '@/types/agro'
@@ -44,7 +45,7 @@ function Tank({ rate }: { rate: Rate }) {
   )
 }
 
-function Treatment({ rate: r, issue }: { rate: Rate; issue: Issue }) {
+function Treatment({ rate: r, issue, crop }: { rate: Rate; issue: Issue; crop: Crop }) {
   const { lang, t } = useStore()
   const s = copy[lang]
   const seed = isSeed(r)
@@ -66,6 +67,9 @@ function Treatment({ rate: r, issue }: { rate: Rate; issue: Issue }) {
           <h4>{r.formulation}</h4>
           <p className={styles.disclaimer}>{s.exampleNote}</p>
         </div>
+      </div>
+      <div className="mb-4">
+        <Enquire start={{ cropId: crop.crop_id, issueId: issue.id, reference: r.formulation, target: r.target?.en }} />
       </div>
       <p>{r.note[lang]}</p>
       {seed && <p className={styles.caution}>{s.treated}</p>}
@@ -144,7 +148,7 @@ export function FieldGuide({ crop, issue }: { crop: Crop; issue: Issue }) {
           <h3><BookOpen size={19} />{s.reference}</h3>
           {g.rates.length > 1 && <strong className={styles.caution}>{s.pick}</strong>}
           {g.rates.map((r, i) => (
-            <Treatment key={crop.crop_id + issue.id + i} issue={issue} rate={r} />
+            <Treatment key={crop.crop_id + issue.id + i} crop={crop} issue={issue} rate={r} />
           ))}
         </>
       )}

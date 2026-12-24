@@ -2,7 +2,8 @@
 import Link from 'next/link'
 import { cropSearchText } from '@/lib/crop-search'
 import { BookOpen, ChevronRight } from 'lucide-react'
-import { cropName, cropUrl, issueName } from '@/types/agro'
+import { Enquire } from './Enquire'
+import { cropName, cropUrl, issueName, type Pair } from '@/types/agro'
 import { fieldGuide, type Rate } from '@/lib/field-guide'
 import { useStore } from './Store'
 import { PackPhoto, exampleFor } from './PackPhoto'
@@ -18,15 +19,18 @@ function kind(rate: Rate) {
   return 'Fungicide'
 }
 
-export function PackDirectory({ query, category }: { query: string; category: string }) {
+export function PackDirectory({ query, category, cropId, issueId }: {
+  query: string; category: string; cropId: string; issueId: string
+}) {
   const { c, lang, t } = useStore()
   const s = copy[lang]
   const items = new Map<string, {
     kind: ReturnType<typeof kind>
-    matches: Map<string, { label: string; path: string }>
+    matches: Map<string, { label: string; path: string; pair: Pair }>
   }>()
   // Only show examples for crop/issue pairs still present in the public catalog.
   for (const pair of c.crop_issues) {
+    if ((cropId && cropId !== pair.crop_id) || (issueId && issueId !== pair.issue_id)) continue
     const crop = c.crops.find(a => a.crop_id === pair.crop_id)
     const issue = c.issues.find(a => a.id === pair.issue_id)
     if (!crop || !issue) continue
@@ -45,7 +49,7 @@ export function PackDirectory({ query, category }: { query: string; category: st
       const item = items.get(name) || { kind: productKind, matches: new Map() }
       const path = cropUrl(crop.crop_id) + '#' + encodeURIComponent(issue.id)
       const label = cropName(crop, lang) + ' · ' + (rate.target?.[lang] || issueName(issue, lang))
-      item.matches.set(label, { label, path })
+      item.matches.set(path + label, { label, path, pair })
       items.set(name, item)
     }
   }
@@ -61,10 +65,14 @@ export function PackDirectory({ query, category }: { query: string; category: st
             <PackPhoto formulation={name} />
             <span>{t[item.kind]}</span>
             <h3>{name}</h3>
+            <Enquire compact start={{
+              reference: name, cropId, issueId,
+              pairs: Array.from(item.matches.values(), x => x.pair),
+            }} />
             <details>
               <summary>{s.match} · {item.matches.size}</summary>
               {Array.from(item.matches.values()).map(({ label, path }) => (
-                <Link href={path} key={label} prefetch={false}>
+                <Link href={path} key={path + label} prefetch={false}>
                   {label}<ChevronRight size={16} />
                 </Link>
               ))}

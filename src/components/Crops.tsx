@@ -12,7 +12,6 @@ import {
   MessageCircle,
   LayoutGrid,
   Sprout,
-  Info,
   ArrowUpRight,
 } from 'lucide-react'
 import {
@@ -22,11 +21,13 @@ import {
   cropUrl,
   issueName,
   categories,
-  matches,
+  restricted,
 } from '@/types/agro'
 import { cropSearchText, localOrder, searchTerm } from '@/lib/crop-search'
 import { feedNote, feedWarning } from '@/lib/sericulture'
-import { useStore } from './Store'
+import { useEnquiryDefaults, useStore } from './Store'
+import { Enquire, ShopPrompt } from './Enquire'
+import enquiry from '@/locales/enquiry.json'
 import { FieldGuide } from './FieldGuide'
 import fieldText from '@/locales/field.json'
 import { IssueCard } from './IssueCard'
@@ -147,29 +148,32 @@ function Silk() {
   )
 }
 function Solutions({ crop, issue }: { crop: Crop; issue: Issue }) {
-  const { c, lang } = useStore()
-  const links = c.issue_products.filter((u) =>
-    matches(u, { crop_id: crop.crop_id, issue_id: issue.id }),
-  )
-  return links.length ? (
-    <div className="tiles">
-      {links.map((use) => (
-        <ProductCard
-          key={use.product_id}
-          p={c.products.find((x) => x.id === use.product_id)!}
-          use={use}
-        />
-      ))}
+  const { c, lang, local, t } = useStore()
+  const start = { cropId: crop.crop_id, issueId: issue.id }
+  const products = c.issue_products.flatMap(use => {
+    if (use.crop_id !== crop.crop_id || use.issue_id !== issue.id) return []
+    const p = c.products.find(x => x.id === use.product_id)
+    return p ? [{ p, use }] : []
+  }).sort((a, b) => Number(b.p.in_stock) - Number(a.p.in_stock))
+  if (!products.length) return <ShopPrompt start={start} text={enquiry[lang].none} />
+  return (
+    <div className="mb-6">
+      <div className="row flex-wrap mb-4 mt-4">
+        <h2>{local ? t.solutions : fieldText[lang].shop}</h2>
+        {products.some(({ p }) => !restricted(p)) && <Enquire start={start} />}
+      </div>
+      {local && crop.crop_id !== 'mulberry' && <p className="warn mb-4">{t.review}</p>}
+      <div className="tiles">
+        {products.map(({ p, use }) => (
+          <ProductCard key={p.id} p={p} use={use} />
+        ))}
+      </div>
     </div>
-  ) : (
-    <p className="notice">
-      <Info size={18} />
-      {fieldText[lang].stock}
-    </p>
   )
 }
 export function CropDetail({ id }: { id: string }) {
   const { c, t, lang, local } = useStore()
+  useEnquiryDefaults({ cropId: id })
   const crop = c.crops.find((a) => a.crop_id === id)
   if (!crop) return <div className="empty">{t.none}</div>
   const issues = c.crop_issues
@@ -194,15 +198,15 @@ export function CropDetail({ id }: { id: string }) {
       {issues.map((issue) => (
         <section key={issue.id} id={issue.id} className="groupSection scroll-mt-24">
           <IssueCard issue={issue} cropId={id} />
-          <FieldGuide crop={crop} issue={issue} />
           <Solutions crop={crop} issue={issue} />
+          <FieldGuide crop={crop} issue={issue} />
         </section>
       ))}
     </div>
   )
 }
 export function Doctor() {
-  const { c, t, lang, local } = useStore(),
+  const { c, t, lang } = useStore(),
     [cropId, pick] = useState(''),
     [issueId, set] = useState('')
   const crop = c.crops.find((x) => x.crop_id === cropId),
@@ -210,6 +214,7 @@ export function Doctor() {
   const issues = c.crop_issues
     .filter((x) => x.crop_id === cropId)
     .map((x) => c.issues.find((i) => i.id === x.issue_id)!)
+  useEnquiryDefaults({ cropId, issueId })
   const step = crop ? (issue ? 2 : 1) : 0
   function go(n: number) {
     if (n === 0) pick('')
@@ -270,6 +275,7 @@ export function Doctor() {
             <>
               <h2 className="mt-5 mb-2">{t.problem}</h2>
               <p className="mb-5">{t.compare}</p>
+              <div className="mb-5"><Enquire start={{ cropId }} /></div>
               <div className="tiles">
                 {issues.map((i) => (
                   <IssueCard
@@ -292,10 +298,8 @@ export function Doctor() {
                 {t.back} · {issueName(issue, lang)}
               </button>
               <IssueCard issue={issue} cropId={cropId} />
-              <FieldGuide crop={crop} issue={issue} />
-              <h2 className="mb-4">{local ? t.solutions : fieldText[lang].shop}</h2>
-              {local && cropId !== 'mulberry' && <p className="warn mb-4">{t.review}</p>}
               <Solutions crop={crop} issue={issue} />
+              <FieldGuide crop={crop} issue={issue} />
             </>
           )}
         </section>

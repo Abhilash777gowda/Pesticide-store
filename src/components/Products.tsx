@@ -1,7 +1,7 @@
 'use client'
 import { useState } from 'react'
 import Link from 'next/link'
-import { cropSearchText, searchTerm } from '@/lib/crop-search'
+import { cropSearchText, localOrder, searchTerm } from '@/lib/crop-search'
 import {
   ArrowLeft,
   ArrowRight,
@@ -26,7 +26,10 @@ import {
   cropUrl,
 } from '@/types/agro'
 import { feedWarning } from '@/lib/sericulture'
-import { useStore } from './Store'
+import { useEnquiryDefaults, useStore } from './Store'
+import { Enquire } from './Enquire'
+import enquiry from '@/locales/enquiry.json'
+import styles from './Enquiry.module.css'
 import { Photo } from './Photo'
 import { PackDirectory } from './PackDirectory'
 import { PackPhoto, exampleFor } from './PackPhoto'
@@ -59,14 +62,23 @@ export function ProductCard({
   p,
   use,
   detail = false,
+  matchedUses,
+  selectedPack,
+  onSelectPack,
 }: {
   p: Product
   use?: Use
   detail?: boolean
+  matchedUses?: Use[]
+  selectedPack?: string
+  onSelectPack?: (size: string) => void
 }) {
-  const { c, t, add, local } = useStore()
-  const [pack, set] = useState(packs(p)[0] || '')
-  const uses = c.issue_products.filter((x) => x.product_id === p.id)
+  const { c, t, add, local, lang } = useStore()
+  const [ownPack, set] = useState('')
+  const sizes = packs(p)
+  const selection = selectedPack ?? ownPack
+  const pack = sizes.includes(selection) ? selection : sizes[0] || ''
+  const uses = use ? [use] : matchedUses ?? c.issue_products.filter((x) => x.product_id === p.id)
   const target = use || (uses.length === 1 ? uses[0] : undefined)
   const blocked = restricted(p),
     verified = !local && isCurrent(p)
@@ -107,6 +119,20 @@ export function ProductCard({
       )}
       {p.brand_name && <p>{p.active_ingredient}</p>}
       {p.manufacturer && <p>{p.manufacturer}</p>}
+      {!detail && !use && uses.length > 0 && (
+        <div className={styles.context}>
+          {uses.slice(0, 2).map(u => {
+            const crop = c.crops.find(a => a.crop_id === u.crop_id)
+            const issue = c.issues.find(a => a.id === u.issue_id)
+            return crop && issue && (
+              <p key={u.crop_id + '/' + u.issue_id}>
+                <strong>{cropName(crop, lang)}</strong> · {issueName(issue, lang)}
+              </p>
+            )
+          })}
+          {uses.length > 2 && <small>+{uses.length - 2} · {t.uses}</small>}
+        </div>
+      )
       {p.description && (
         <p className={detail ? 'catalogCopy' : 'catalogCopy summaryCopy'}>{p.description}</p>
       )}
@@ -134,14 +160,14 @@ export function ProductCard({
       {!blocked && (
         <div className="row mt-auto">
           <strong>{p.price === null ? t.price : '₹' + p.price.toLocaleString('en-IN')}</strong>
-          {packs(p).length > 1 ? (
+          {sizes.length > 1 ? (
             <select
               aria-label={t.pack}
               className="!w-auto"
               value={pack}
-              onChange={(e) => set(e.target.value)}
+              onChange={(e) => (onSelectPack ?? set)(e.target.value)}
             >
-              {packs(p).map((size) => (
+              {sizes.map((size) => (
                 <option key={size}>{size}</option>
               ))}
             </select>
@@ -149,6 +175,11 @@ export function ProductCard({
             <small>{pack}</small>
           )}
         </div>
+      )}
+      {!blocked && uses.length > 0 && (
+        <Enquire compact start={{
+          productId: p.id, pack, cropId: target?.crop_id, issueId: target?.issue_id, pairs: uses,
+        }} />
       )}
       {target && !blocked && (local || p.in_stock) && (
         <button className="btn" onClick={() => add(p, target, pack)}>
@@ -171,27 +202,59 @@ export function Products() {
     [cat, choose] = useState(''),
     [color, pick] = useState(''),
     [stock, toggle] = useState(false),
+    [cropId, pickCrop] = useState(''),
+    [issueId, pickIssue] = useState(''),
     [limit, more] = useState(12)
   const q = searchTerm(query)
-  const crops = c.crops.filter((x) => cropSearchText(x).includes(q))
-  const ids = new Set(
-    c.issue_products
-      .filter((x) => crops.some((c) => c.crop_id === x.crop_id))
-      .map((x) => x.product_id),
-  )
-  const products = c.products.filter(
-    (p) =>
-      (!stock || p.in_stock) &&
-      (!color || p.toxicity_triangle === color) &&
-      (!cat || p.category.split(' / ').includes(cat)) &&
-      (ids.has(p.id) ||
-        [p.active_ingredient, p.brand_name, p.manufacturer].join(' ').toLowerCase().includes(q)),
-  )
+  const s = enquiry[lang]
+  const start = { cropId, issueId }
+  useEnquiryDefaults(start)
+  const crops = c.crops.slice().sort(localOrder)
+  const linked = new Set(c.crop_issues.filter(x => !cropId || x.crop_id === cropId).map(x => x.issue_id))
+  const issues = c.issues.filter(x => linked.has(x.id))
+  const byCrop = new Set(crops.filter(x => cropSearchText(x).includes(q)).map(x => x.crop_id))
+  const byIssue = new Set(issues.filter(i =>
+    searchTerm([i.name, i.name_kn, i.name_hi].join(' ')).includes(q),
+  ).map(i => i.id))
+  const links = new Map<string, Use[]>()
+  for (const u of c.issue_products) {
+    if ((cropId && u.crop_id !== cropId) || (issueId && u.issue_id !== issueId)) continue
+    const group = links.get(u.product_id) || []
+    group.push(u)
+    links.set(u.product_id, group)
+  }
+  const products = c.products.flatMap(p => {
+    if ((stock && !p.in_stock) || (color && p.toxicity_triangle !== color) ||
+        (cat && !p.category.split(' / ').includes(cat))) return []
+    const named = searchTerm([p.active_ingredient, p.brand_name, p.manufacturer].join(' ')).includes(q)
+    const uses = (links.get(p.id) || []).filter(u => named || byCrop.has(u.crop_id) || byIssue.has(u.issue_id))
+    if (!uses.length && (cropId || issueId || !named)) return []
+    return [{ p, uses }]
+  }).sort((a, b) => Number(b.p.in_stock) - Number(a.p.in_stock))
   return (
     <div className="wrap page">
       <h1>{t.catalog}</h1>
+      <section className={styles.finder} data-product-finder>
+        <h2>{s.find}</h2>
+        <div>
+          <label>{s.crop}
+            <select aria-label={s.crop} value={cropId}
+              onChange={e => { pickCrop(e.target.value); pickIssue('') }}>
+              <option value="">{s.allCrops}</option>
+              {crops.map(x => <option key={x.crop_id} value={x.crop_id}>{cropName(x, lang)}</option>)}
+            </select>
+          </label>
+          <label>{s.issue}
+            <select aria-label={s.issue} value={issueId} onChange={e => pickIssue(e.target.value)}>
+              <option value="">{s.allIssues}</option>
+              {issues.map(x => <option key={x.id} value={x.id}>{issueName(x, lang)}</option>)}
+            </select>
+          </label>
+          <Enquire start={start} />
+        </div>
+      </section>
       <div className="filters my-6">
-        <SearchBox query={query} change={set} placeholder={t.search} />
+        <SearchBox query={query} change={set} placeholder={s.search} />
         <select aria-label={t.category} value={cat} onChange={(e) => choose(e.target.value)}>
           <option value="">{t.category}</option>
           {productTypes.map((s) => (
@@ -214,8 +277,8 @@ export function Products() {
         </label>
       </div>
       {local && <p className="warn mb-5">{t.review}</p>}
-      {!c.products.length && !color && !stock && !q && !cat ? (
-        <p className="notice">{copy[lang].noInventory}</p>
+      {!c.products.length && !color && !stock ? (
+        <p className="notice">{copy[lang].noInventory} {s.empty}</p>
       ) : !products.length ? (
         <div className="empty">
           <Package />
@@ -224,6 +287,8 @@ export function Products() {
             className="secondary"
             onClick={() => {
               choose('')
+              pickCrop('')
+              pickIssue('')
               pick('')
               set('')
               toggle(false)
@@ -233,18 +298,21 @@ export function Products() {
           </button>
         </div>
       ) : (
-        <div className="tiles">
-          {products.slice(0, limit).map((p) => (
-            <ProductCard key={p.id} p={p} />
-          ))}
-        </div>
+        <>
+          <h2 className="mb-4">{local ? t.solutions : s.stockList} · {products.length}</h2>
+          <div className="tiles">
+            {products.slice(0, limit).map(({ p, uses }) => (
+              <ProductCard key={p.id} p={p} matchedUses={uses} />
+            ))}
+          </div>
+        </>
       )}
       {products.length > limit && (
         <button className="secondary mx-auto mt-6 flex" onClick={() => more(limit + 12)}>
           {t.show} · {products.length - limit}
         </button>
       )}
-      {!stock && !color && <PackDirectory category={cat} query={q} />}
+      {!stock && !color && <PackDirectory category={cat} query={q} cropId={cropId} issueId={issueId} />}
     </div>
   )
 }
@@ -252,8 +320,9 @@ export function ProductDetail({ id }: { id: string }) {
   const { c, lang, t, local, add } = useStore(),
     [pack, choose] = useState('')
   const p = c.products.find((x) => x.id === id)
+  const links = c.issue_products.filter((x) => x.product_id === id)
+  useEnquiryDefaults(p && !restricted(p) && links.length ? { productId: p.id, pack } : {})
   if (!p) return <div className="empty">{t.empty}</div>
-  const links = c.issue_products.filter((x) => x.product_id === p.id)
   return (
     <div className="wrap page">
       <Link className="textLink mb-6" href="/products">
@@ -262,19 +331,9 @@ export function ProductDetail({ id }: { id: string }) {
       </Link>
       {local && <p className="warn mb-5">{t.review}</p>}
       <div className="split">
-        <ProductCard p={p} detail />
+        <ProductCard p={p} detail selectedPack={pack} onSelectPack={choose} />
         <div className="stack">
           <h2>{t.uses}</h2>
-          {links.length > 1 && packs(p).length > 1 && (
-            <label>
-              {t.pack}
-              <select onChange={(e) => choose(e.target.value)}>
-                {packs(p).map((s) => (
-                  <option key={s}>{s}</option>
-                ))}
-              </select>
-            </label>
-          )}
           {links.map((u) => {
             const crop = c.crops.find((a) => a.crop_id === u.crop_id)!,
               issue = c.issues.find((a) => a.id === u.issue_id)!
@@ -292,6 +351,9 @@ export function ProductDetail({ id }: { id: string }) {
                       {t.dose} · {local ? t.check : u.dosage || t.check}
                     </p>
                     <PhiBadge days={local ? null : u.phi_days} />
+                    {links.length > 1 && (
+                      <Enquire compact start={{ productId: p.id, pack, cropId: u.crop_id, issueId: u.issue_id }} />
+                    )}
                     {links.length > 1 && (local || p.in_stock) && (
                       <button
                         className="secondary"
