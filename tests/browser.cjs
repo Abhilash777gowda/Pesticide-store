@@ -39,7 +39,7 @@ const pw = require('playwright'),
       .fill(value)
   try {
     await go('/')
-    assert.equal(await page.locator('.footChat').getAttribute('href'), 'https://wa.me/919964008251')
+    assert.equal(await page.locator('.footChat').getAttribute('href'), 'https://wa.me/919591312101')
     assert.match(await page.locator('footer').innerText(), /Santhosh/)
 
     await page.locator('.lang select').selectOption('hi')
@@ -89,7 +89,7 @@ const pw = require('playwright'),
     const captured = page.waitForRequest('https://wa.me/**')
     await page.locator('dialog.drawer form button.btn').click()
     const target = new URL((await captured).url())
-    assert.equal(target.pathname, '/919964008251')
+    assert.equal(target.pathname, '/919591312101')
     for (const word of [
       'Paddy (Rice)',
       'Blast & Sheath Blight',
@@ -175,14 +175,14 @@ const pw = require('playwright'),
     await page.locator('.split input[type=number]').nth(2).fill('50')
     await page.locator('.split select').first().selectOption('ha')
     assert.match(await page.locator('.total').innerText(), /50 ml/)
-    assert.match(await page.locator('.result .btn').getAttribute('href'), /wa.me\/919964008251/)
+    assert.match(await page.locator('.result .btn').getAttribute('href'), /wa.me\/919591312101/)
     await go('/safety')
     assert.equal(await page.locator('.triangle').count(), 4)
     await go('/admin')
     await click('Open demo dashboard')
     await click('Shop settings')
     assert.equal(await page.locator('input[name=owner_name]').inputValue(), 'Santhosh')
-    assert.equal(await page.locator('input[name=whatsapp_number]').inputValue(), '919964008251')
+    assert.equal(await page.locator('input[name=whatsapp_number]').inputValue(), '919591312101')
     await fill('shop_name', 'Demo Shop')
     await fill('whatsapp_number', '9988776655')
     await click('Save changes')

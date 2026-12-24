@@ -113,7 +113,7 @@ export const blankShop: Shop = {
   license_number: '',
   gstin: '',
   phone: '',
-  whatsapp_number: '919964008251',
+  whatsapp_number: '919591312101',
   address: '',
   maps_url: '',
   opening_hours: '',

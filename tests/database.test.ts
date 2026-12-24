@@ -73,7 +73,7 @@ insert into private.shop_admins select id from auth.users; set role authenticate
     )
     assert.deepEqual(
       (await db.query('select owner_name,whatsapp_number from shop_settings')).rows,
-      [{ owner_name: 'Santhosh', whatsapp_number: '919964008251' }],
+      [{ owner_name: 'Santhosh', whatsapp_number: '919591312101' }],
     )
     assert.equal(await count('products'), 1)
     assert.equal(await count('issue_products'), 1)

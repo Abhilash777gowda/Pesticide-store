@@ -348,7 +348,7 @@ select public.seed_catalog($catalog$
 {"crop_id":"stored_grains","issue_id":"storage-pest-rice-weevil-khapra-beetle-lesser-grain-borer","product_id":"aluminium-phosphide-56-3g-tablet-10g-pouch","dosage":"3 tablets/ton or 150 g/100 m3 (strictly by licensed experts)","phi_days":5}
 ],
 "shop_settings": [
-{"id":1,"shop_name":"KrishiCare","owner_name":"Santhosh","license_number":"","gstin":"","phone":"","whatsapp_number":"919964008251","address":"","maps_url":"","opening_hours":""}
+{"id":1,"shop_name":"KrishiCare","owner_name":"Santhosh","license_number":"","gstin":"","phone":"","whatsapp_number":"919591312101","address":"","maps_url":"","opening_hours":""}
 ]
 }
 $catalog$::jsonb);

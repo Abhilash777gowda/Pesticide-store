@@ -36,6 +36,6 @@ test('The default shop uses the supplied owner and Indian WhatsApp destination',
   assert.equal(blankShop.owner_name, 'Santhosh')
   assert.equal(
     whatsapp(blankShop.whatsapp_number, 'Inquiry'),
-    'https://wa.me/919964008251?text=Inquiry',
+    'https://wa.me/919591312101?text=Inquiry',
   )
 })

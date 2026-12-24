@@ -65,9 +65,9 @@ create table if not exists public.inquiries(
 alter table public.crops add column if not exists description text not null default '' check (char_length(description)<=1200);
 alter table public.products add column if not exists description text not null default '' check (char_length(description)<=1200);
 alter table public.shop_settings alter column owner_name set default 'Santhosh';
-alter table public.shop_settings alter column whatsapp_number set default '919964008251';
+alter table public.shop_settings alter column whatsapp_number set default '919591312101';
 update public.shop_settings set owner_name='Santhosh' where id=1 and trim(owner_name)='';
-update public.shop_settings set whatsapp_number='919964008251' where id=1 and trim(whatsapp_number)='';
+update public.shop_settings set whatsapp_number='919591312101' where id=1 and trim(whatsapp_number)='';
 create index if not exists inquiries_latest on public.inquiries(created_at desc);
 do $$
 declare t text;
