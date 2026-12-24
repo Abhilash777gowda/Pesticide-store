@@ -40,4 +40,34 @@ if (
     console.log('Public crop guide confirmed', crop)
   }
   assert.deepEqual(missing, [])
+
+  // Exercise the live Kannada catalogue without submitting forms or leaving the shop.
+  const { chromium } = await import('playwright')
+  const browser = await chromium.launch()
+  try {
+    const page = await browser.newPage({ viewport: { width: 390, height: 844 }, serviceWorkers: 'block' })
+    await page.route('**/*', route => {
+      const r = route.request()
+      return r.method() === 'GET' && new URL(r.url()).origin === origin ? route.continue() : route.abort()
+    })
+    await page.goto(origin + '/products', { waitUntil: 'networkidle' })
+    const filters = page.locator('[data-product-finder] select')
+    await filters.first().selectOption('paddy_rice')
+    await filters.last().selectOption('fungal-blast-sheath-blight')
+    await page.locator('[data-pack-directory] [data-enquire]').first().click()
+    const dialog = page.locator('[data-enquiry-dialog][open]')
+    const observation = 'ಎಲೆಗಳಲ್ಲಿ ಕಂದು ಚುಕ್ಕೆಗಳು'
+    await dialog.locator('textarea').fill(observation)
+    const draft = new URL(await dialog.locator('[data-whatsapp-draft]').getAttribute('href'))
+    const contact = await page.locator('.footChat').getAttribute('href')
+    assert.equal(draft.origin, 'https://wa.me')
+    assert.equal(draft.origin + draft.pathname, contact)
+    for (const term of [observation, 'Paddy (Rice)', 'Blast & Sheath Blight', 'JU-Art']) {
+      assert.ok(draft.searchParams.get('text').includes(term), term)
+    }
+    assert.ok(await dialog.evaluate(el => el.scrollWidth <= el.clientWidth))
+    console.log('Live Kannada enquiry draft matched shop, crop, issue, product and symptoms')
+  } finally {
+    await browser.close()
+  }
 }

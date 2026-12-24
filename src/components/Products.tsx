@@ -132,7 +132,7 @@ export function ProductCard({
           })}
           {uses.length > 2 && <small>+{uses.length - 2} · {t.uses}</small>}
         </div>
-      )
+      )}
       {p.description && (
         <p className={detail ? 'catalogCopy' : 'catalogCopy summaryCopy'}>{p.description}</p>
       )}
