@@ -1,0 +1,257 @@
+/* Shop access stays in reach even when the main navigation collapses. */
+.shopBar {
+  background: #103e2c;
+  color: #fffdf0;
+}
+.shopTools,
+.shopLocation,
+.shopAdmin,
+.adminFooter {
+  display: flex;
+  align-items: center;
+}
+.shopTools {
+  min-height: 48px;
+  gap: 19px;
+  font-size: 13px;
+  font-weight: 570;
+}
+.shopLocation {
+  min-width: 0;
+  margin-right: auto;
+  gap: 7px;
+}
+.shopLocation svg {
+  color: #ffd76e;
+}
+.shopLocation .otherAddress {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.shopLocation .state {
+  display: flex;
+  align-items: center;
+  margin-left: 9px;
+  gap: 7px;
+}
+.shopLocation .state::before {
+  content: '';
+  width: 18px;
+  height: 12px;
+  background: linear-gradient(#ffcf3c 50%, #e94b34 50%);
+  border-radius: 2px;
+}
+.shopTools .lang {
+  flex: none;
+  padding: 0 2px;
+  min-height: 42px;
+  font-size: 13px;
+  background: none;
+  border: 0;
+  color: inherit;
+}
+.shopTools option {
+  color: #173729;
+  background: white;
+}
+.shopAdmin,
+.adminFooter {
+  background: #ffda79;
+  color: #163922;
+  border-radius: 8px;
+  gap: 7px;
+  min-height: 34px;
+  font-size: 13px;
+  font-weight: 730;
+  padding: 5px 13px;
+  white-space: nowrap;
+}
+.shopAdmin:hover,
+.adminFooter:hover,
+.shopAdmin[aria-current] {
+  background: #ffe7a6;
+}
+.shopBar a:focus-visible,
+.adminFooter:focus-visible,
+.shopTools .lang:focus-within {
+  outline: 2px solid #fff;
+  outline-offset: 2px;
+}
+.adminLocal {
+  padding-left: 8px;
+  border-left: 1px solid #16392255;
+}
+.brand span:has(.kannadaBrand) {
+  max-width: 285px;
+}
+.kannadaBrand {
+  display: block;
+  font-size: 19px;
+  font-weight: 750;
+  letter-spacing: 0;
+  line-height: 1.6;
+}
+.kannadaBrand + small {
+  display: block;
+  font-size: 12px;
+  font-weight: 560;
+  line-height: 1.35;
+  opacity: 0.86;
+  letter-spacing: 0;
+}
+:lang(kn) .eyebrow,
+:lang(hi) .eyebrow {
+  font-size: 15px;
+  font-weight: 640;
+}
+.eyebrow svg {
+  color: #965508;
+}
+.heroCopy {
+  padding-block: 31px 34px;
+}
+.hero h1:lang(kn) {
+  line-height: 1.32;
+  margin-block: 10px 5px;
+}
+.hero p:lang(kn),
+.hero p:lang(hi) {
+  line-height: 1.7;
+  letter-spacing: normal;
+  max-width: min(53%, 510px);
+}
+:lang(kn) .steps,
+:lang(hi) .steps {
+  margin-top: 22px;
+}
+:lang(kn) .steps li + li:before,
+:lang(hi) .steps li + li:before {
+  width: 22px;
+  margin-inline: 9px;
+}
+.cropText > div {
+  min-width: 0;
+}
+.cropText strong:not(:lang(en)) {
+  line-height: 1.6;
+  letter-spacing: normal;
+}
+.cropAlias {
+  display: block;
+  font-size: 13px;
+  font-weight: 520;
+  line-height: 1.55;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  color: #556c5e;
+}
+.cropText span {
+  margin-top: 7px;
+  color: #18663d;
+}
+.cropText svg {
+  flex: none;
+}
+:lang(kn) .chips button,
+:lang(hi) .chips button {
+  font-size: 14px;
+  padding-inline: 13px;
+}
+:lang(kn) .steps button,
+:lang(hi) .steps button {
+  line-height: 1.6;
+}
+:lang(kn) .search input {
+  line-height: 1.65;
+}
+@media (max-width: 1030px) {
+  .heroCopy {
+    padding-block: 25px;
+  }
+}
+@media (max-width: 850px) {
+  .shopTools {
+    gap: 14px;
+  }
+  .shopTools .adminLocal,
+  .shopLocation .state {
+    display: none;
+  }
+}
+@media (max-width: 680px) {
+  .shopTools {
+    gap: 10px;
+    min-height: 46px;
+  }
+  .shopLocation {
+    gap: 4px;
+    font-size: 12px;
+  }
+  .shopAdmin {
+    font-size: 12px;
+    gap: 5px;
+    padding-inline: 10px;
+  }
+  .shopTools .lang {
+    font-size: 12px;
+    gap: 4px;
+  }
+  .shopLocation .district {
+    display: none;
+  }
+  .nav .kannadaBrand {
+    font-size: clamp(13px, 3.6vw, 17px);
+  }
+  .nav .kannadaBrand + small {
+    font-size: 10.5px;
+  }
+  .heroCopy {
+    padding-block: 20px 16px;
+  }
+  .hero h1:lang(kn) {
+    font-size: clamp(30px, 8.2vw, 40px);
+    margin-block: 7px;
+  }
+  .hero p:lang(kn),
+  .hero p:lang(hi) {
+    font-size: 13px;
+    max-width: 56%;
+  }
+  .hero .eyebrow:not(:lang(en)) {
+    font-size: 12px;
+    max-width: 59%;
+  }
+  .hero .eyebrow:lang(en) {
+    max-width: 53%;
+    letter-spacing: 0.04em;
+    font-size: 10px;
+  }
+  .hero .scenery {
+    bottom: 76px;
+  }
+  .steps button:not(:lang(en)) {
+    font-size: 12px;
+  }
+  .cropAlias {
+    font-size: 12px;
+  }
+  .cropText span {
+    margin-top: 4px;
+  }
+  .cropText {
+    padding: 10px 11px;
+  }
+}
+@media (max-width: 370px) {
+  .shopTools {
+    gap: 5px;
+  }
+  .shopAdmin {
+    padding-inline: 7px;
+  }
+  .nav .kannadaBrand + small {
+    font-size: 10px;
+  }
+}

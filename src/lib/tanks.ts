@@ -1,7 +1,7 @@
 import { z } from 'zod'
 export const inputs = z.object({
   area: z.coerce.number().finite().positive().max(100000),
-  units: z.enum(['ac', 'ha']),
+  units: z.enum(['ac', 'ha', 'gunta']),
   tank: z.coerce.number().refine((n) => [15, 16, 20, 200].includes(n)),
   water: z.coerce.number().finite().positive().max(100000),
   rate: z.coerce.number().finite().positive().max(100000),
@@ -11,7 +11,8 @@ export function calculate(input: unknown) {
   const parsed = inputs.safeParse(input)
   if (!parsed.success) return null
   const { area, units, tank, water, rate, basis } = parsed.data
-  const hectares = area * (units === 'ac' ? 0.40468564224 : 1)
+  // Karnataka land measure: 40 guntas make one acre. Rates remain per ha or litre.
+  const hectares = units === 'ha' ? area : (units === 'gunta' ? area / 40 : area) * 0.40468564224
   const litres = hectares * water
   const concentration = basis.endsWith('/ha') ? rate / water : rate
   const fills = litres / tank,

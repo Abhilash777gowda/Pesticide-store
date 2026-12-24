@@ -1,5 +1,8 @@
 'use client'
 import { useEffect, useState, type FormEvent } from 'react'
+import { adminCopy } from '@/lib/admin-copy'
+import { cropSearchText, searchTerm } from '@/lib/crop-search'
+import { cropName, issueName } from '@/types/agro'
 import { useRouter } from 'next/navigation'
 import { z } from 'zod'
 import { Plus, Pencil, LogOut, Lock } from 'lucide-react'
@@ -21,7 +24,8 @@ function AdminIssuePhoto({ issue, c }: { issue: Catalog['issues'][number]; c: Ca
 }
 const panels = ['Overview', 'Inventory', 'Crops', 'Issues', 'Inquiries', 'Shop settings']
 export function Admin() {
-  const { local, canDemo, saveLocal, notify, c } = useStore(),
+  const { local, canDemo, saveLocal, notify, c, t, lang } = useStore(),
+    label = adminCopy(lang),
     router = useRouter()
   const [data, show] = useState<Catalog>(),
     [inquiries, list] = useState<Inquiry[]>([]),
@@ -96,7 +100,7 @@ export function Admin() {
       else router.refresh()
       show(updated)
       edit(undefined)
-      notify('Changes saved')
+      notify(label('Changes saved'))
     } catch (err) {
       warn(errorMessage(err))
     } finally {
@@ -108,7 +112,7 @@ export function Admin() {
       <div className="wrap page">
         <form onSubmit={login} className="panel stack max-w-md mx-auto">
           <Lock className="text-forest" />
-          <h1>Shop admin</h1>
+          <h1>{t.owner}</h1>
           {local ? (
             <p>
               {canDemo
@@ -118,18 +122,18 @@ export function Admin() {
           ) : (
             <>
               <label>
-                Email
+                {t.email}
                 <input name="email" required type="email" autoComplete="username" />
               </label>
               <label>
-                Password
+                {t.password}
                 <input name="password" required type="password" autoComplete="current-password" />
               </label>
             </>
           )}
           {error && <p className="warn">{error}</p>}
           <button disabled={busy || (local && !canDemo)} className="btn">
-            {local ? 'Open demo dashboard' : 'Sign in'}
+            {local ? 'Open demo dashboard' : t.login}
           </button>
         </form>
       </div>
@@ -159,7 +163,7 @@ export function Admin() {
   return (
     <div className="wrap page stack admin">
       <div className="row">
-        <h1>Shop admin</h1>
+        <h1>{t.owner}</h1>
         <button
           className="secondary"
           onClick={async () => {
@@ -171,7 +175,7 @@ export function Admin() {
           }}
         >
           <LogOut size={16} />
-          Sign out
+          {label('Sign out')}
         </button>
       </div>
       {local && (
@@ -193,7 +197,7 @@ export function Admin() {
               edit(undefined)
             }}
           >
-            {s}
+            {label(s)}
           </button>
         ))}
       </div>
@@ -211,7 +215,7 @@ export function Admin() {
             data.products.filter((p) => !p.in_stock).length,
           ].map((n, i) => (
             <div className="panel" key={i}>
-              <p>{['Total crops', 'Diseases & issues', 'Products', 'Out of stock'][i]}</p>
+              <p>{label(['Total crops', 'Diseases & issues', 'Products', 'Out of stock'][i])}</p>
               <strong className="text-3xl">{n}</strong>
             </div>
           ))}
@@ -226,7 +230,7 @@ export function Admin() {
             }}
           >
             <Plus />
-            Add crop
+            {label('Add crop')}
           </button>
           <button
             onClick={() => {
@@ -235,7 +239,7 @@ export function Admin() {
             }}
           >
             <Plus />
-            Add issue
+            {label('Add issue')}
           </button>
           <button
             onClick={() => {
@@ -244,22 +248,22 @@ export function Admin() {
             }}
           >
             <Plus />
-            Add product
+            {label('Add product')}
           </button>
         </section>
       )}
       {(panel === 4 || panel === 0) && (
         <section className="panel stack">
           <div className="row">
-            <h2>Recent WhatsApp inquiries</h2>
+            <h2>{label('Recent WhatsApp inquiries')}</h2>
             {!local && (
               <button className="secondary" disabled={busy} onClick={() => login()}>
-                Refresh
+                {label('Refresh')}
               </button>
             )}
           </div>
           {!inquiries.length ? (
-            <p>No inquiries yet.</p>
+            <p>{label('No inquiries yet.')}</p>
           ) : (
             inquiries.slice(0, panel === 0 ? 5 : 100).map((r) => (
               <div className="line" key={r.id}>
@@ -283,18 +287,18 @@ export function Admin() {
           <input
             type="search"
             className="!w-auto flex-1"
-            placeholder="Search…"
+            placeholder={label('Search…')}
             value={query}
             onChange={(e) => search(e.target.value)}
           />
           {panel === 1 && (
             <select
-              aria-label="Inventory status"
+              aria-label={label('Inventory status')}
               value={stock}
               onChange={(e) => filter(e.target.value)}
             >
               {['All', 'In stock', 'Out of stock', 'Draft'].map((s) => (
-                <option key={s}>{s}</option>
+                <option value={s} key={s}>{label(s)}</option>
               ))}
             </select>
           )}
@@ -312,17 +316,18 @@ export function Admin() {
             }}
           >
             <Plus size={17} />
-            Add {['', 'product', 'crop', 'issue'][panel]}
+            {label(['', 'Add product', 'Add crop', 'Add issue'][panel])}
           </button>
         </div>
       )}
       {panel === 1 && (
         <>
           <p>
-            Changing packaging, brand, registration or manufacturer returns a listing to draft.
-            Review it in Edit to publish again.
+            {lang === 'kn'
+              ? 'ಪ್ಯಾಕ್, ಬ್ರ್ಯಾಂಡ್, ನೋಂದಣಿ ಅಥವಾ ತಯಾರಕರ ವಿವರ ಬದಲಿಸಿದರೆ ಉತ್ಪನ್ನ ಕರಡು ಸ್ಥಿತಿಗೆ ಮರಳುತ್ತದೆ. ಪ್ರಕಟಿಸಲು ತಿದ್ದುಪಡಿ ವಿಭಾಗದಲ್ಲಿ ಮತ್ತೆ ಪರಿಶೀಲಿಸಿ.'
+              : 'Changing packaging, brand, registration or manufacturer returns a listing to draft. Review it in Edit to publish again.'}
           </p>
-          {!filtered.length && <p>No products found.</p>}
+          {!filtered.length && <p>{label('No products found.')}</p>}
           {filtered.map((p) => (
             <form
               key={p.id + JSON.stringify({ ...p, in_stock: undefined })}
@@ -342,7 +347,7 @@ export function Admin() {
                     {p.description && <p>{p.description}</p>}
                   </div>
                 </div>
-                <small>{p.is_banned ? 'Blocked' : isCurrent(p) ? 'Published' : 'Draft'}</small>
+                <small>{label(p.is_banned ? 'Blocked' : isCurrent(p) ? 'Published' : 'Draft')}</small>
               </div>
               <div className="formGrid rapid">
                 <Fields keys={rapid} item={p} />
@@ -355,7 +360,7 @@ export function Admin() {
                     disabled={busy || p.is_banned}
                     onChange={(e) => change(p, e.target.checked)}
                   />
-                  {p.in_stock ? 'In stock' : 'Out of stock'}
+                  {label(p.in_stock ? 'In stock' : 'Out of stock')}
                 </label>
                 <div className="flex gap-2">
                   <button
@@ -367,10 +372,10 @@ export function Admin() {
                     }}
                   >
                     <Pencil size={16} />
-                    Edit
+                    {label('Edit')}
                   </button>
                   <button disabled={busy} className="btn">
-                    Save
+                    {label('Save')}
                   </button>
                 </div>
               </div>
@@ -380,36 +385,36 @@ export function Admin() {
       )}
       {panel === 2 &&
         data.crops
-          .filter((x) => contains(x.name_en))
+          .filter((x) => cropSearchText(x).includes(searchTerm(query)))
           .map((x) => (
             <div className="row panel" key={x.id}>
               <div className="adminItem">
                 {x.image_url && <Photo src={x.image_url} alt={x.name_en} />}
                 <div>
                   <strong>
-                    {x.name_en} · {x.category}
+                    {cropName(x, lang)} · {t[x.category]}
                   </strong>
                   {x.description && <p>{x.description}</p>}
                 </div>
               </div>
               <button className="secondary" onClick={() => edit({ kind: 'crop', item: x })}>
-                Edit
+                {label('Edit')}
               </button>
             </div>
           ))}
       {panel === 3 &&
         data.issues
-          .filter((x) => contains(x.name))
+          .filter((x) => contains([x.name, x.name_kn, x.name_hi].join(' ')))
           .map((x) => (
             <div className="row panel" key={x.id}>
               <div className="adminItem">
                 <AdminIssuePhoto issue={x} c={data} />
                 <strong>
-                  {x.name} · {x.type}
+                  {issueName(x, lang)} · {t[x.type]}
                 </strong>
               </div>
               <button className="secondary" onClick={() => edit({ kind: 'issue', item: x })}>
-                Edit
+                {label('Edit')}
               </button>
             </div>
           ))}

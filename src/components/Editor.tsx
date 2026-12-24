@@ -1,5 +1,9 @@
 'use client'
 import { useEffect, useRef, useState, type FormEvent } from 'react'
+import { adminCopy } from '@/lib/admin-copy'
+import { cropSearchText, searchTerm } from '@/lib/crop-search'
+import { cropName, issueName } from '@/types/agro'
+import { useStore } from './Store'
 import { PhotoField } from './Photo'
 import { X } from 'lucide-react'
 import { categories, colors, productTypes, types, type Catalog } from '@/types/agro'
@@ -31,11 +35,12 @@ const labels: Record<string, string> = {
 }
 export const rapid = ['brand_name', 'manufacturer', 'cibrc_reg_no', 'price', 'pack_size']
 export function Fields({ keys, item }: { keys: string[]; item?: object }) {
+  const label = adminCopy(useStore().lang)
   return (
     <>
       {keys.map((k) => (
         <label key={k}>
-          {labels[k]}
+          {label(labels[k])}
           <input
             type={k === 'price' || k === 'phi_days' ? 'number' : 'text'}
             name={k}
@@ -66,6 +71,8 @@ export function EditForm({
   local: boolean
   error: string
 }) {
+  const { lang, t } = useStore()
+  const label = adminCopy(lang)
   const [filter, filterBy] = useState(''),
     ref = useRef<HTMLDialogElement>(null)
   useEffect(() => {
@@ -77,9 +84,9 @@ export function EditForm({
   const form = (
     <form className="stack" onSubmit={submit}>
       <div className="row">
-        <h2>{e.kind === 'shop' ? 'Shop settings' : (e.item ? 'Edit ' : 'Add ') + e.kind}</h2>
+        <h2>{label(e.kind === 'shop' ? 'Shop settings' : (e.item ? 'Edit ' : 'Add ') + e.kind)}</h2>
         {close && (
-          <button aria-label="Close" disabled={busy} type="button" onClick={close}>
+          <button aria-label={t.close} disabled={busy} type="button" onClick={close}>
             <X />
           </button>
         )}
@@ -105,10 +112,10 @@ export function EditForm({
           <>
             <Fields item={e.item} keys={['name_en', 'name_kn', 'name_hi']} />
             <label>
-              Category
+              {label('Category')}
               <select defaultValue={e.item?.category} name="category">
                 {categories.map((s) => (
-                  <option key={s}>{s}</option>
+                  <option key={s} value={s}>{t[s]}</option>
                 ))}
               </select>
             </label>
@@ -118,10 +125,10 @@ export function EditForm({
           <>
             <Fields item={e.item} keys={['name', 'name_kn', 'name_hi', 'symptoms']} />
             <label>
-              Type
+              {label('Type')}
               <select name="type" defaultValue={e.item?.type}>
                 {types.map((s) => (
-                  <option key={s}>{s}</option>
+                  <option key={s} value={s}>{t[s]}</option>
                 ))}
               </select>
             </label>
@@ -131,37 +138,37 @@ export function EditForm({
           <>
             <Fields item={e.item} keys={['active_ingredient', ...rapid, 'dosage', 'phi_days']} />
             <label>
-              Category
+              {label('Category')}
               <select name="category" defaultValue={e.item?.category}>
                 {[...productTypes, 'Acaricide / Insecticide', 'Insecticide / Acaricide'].map(
                   (s) => (
-                    <option key={s}>{s}</option>
+                    <option key={s} value={s}>{t[s as keyof typeof t] || s}</option>
                   ),
                 )}
               </select>
             </label>
             <label>
-              Toxicity triangle
+              {label('Toxicity triangle')}
               <select name="toxicity_triangle" defaultValue={e.item?.toxicity_triangle || ''}>
-                <option value="">Unconfirmed</option>
+                <option value="">{label('Unconfirmed')}</option>
                 {colors.map((s) => (
-                  <option key={s}>{s}</option>
+                  <option key={s} value={s}>{t[`color${s}`]}</option>
                 ))}
               </select>
             </label>
             {(['in_stock', 'is_restricted', 'is_banned'] as const).map((key, i) => (
               <label className="tick" key={key}>
                 <input type="checkbox" name={key} defaultChecked={e.item?.[key]} />
-                {['In stock', 'Restricted use', 'Banned — block listing'][i]}
+                {label(['In stock', 'Restricted use', 'Banned — block listing'][i])}
               </label>
             ))}
           </>
         )}
       </div>
-      {e.kind !== 'shop' && <PhotoField initial={e.item?.image_url} kind={e.kind} local={local} />}
+      {e.kind !== 'shop' && <PhotoField translate={label} initial={e.item?.image_url} kind={e.kind} local={local} />}
       {(e.kind === 'crop' || e.kind === 'product') && (
         <label className="descriptionField">
-          {e.kind === 'crop' ? 'Crop description' : 'Product description'}
+          {label(e.kind === 'crop' ? 'Crop description' : 'Product description')}
           <textarea
             name="description"
             rows={4}
@@ -169,16 +176,16 @@ export function EditForm({
             defaultValue={e.item?.description || ''}
             placeholder={
               e.kind === 'crop'
-                ? 'Describe this crop and what farmers should look for…'
-                : 'Describe the product and its purpose. Keep dosage in the label fields below…'
+                ? label('Describe this crop and what farmers should look for…')
+                : label('Describe the product and its purpose. Keep dosage in the label fields below…')
             }
           />
-          <small>Shown to farmers · up to 1,200 characters</small>
+          <small>{label('Shown to farmers · up to 1,200 characters')}</small>
         </label>
       )}
       {e.kind === 'issue' && (
         <>
-          <h3>Affected crops</h3>
+          <h3>{label('Affected crops')}</h3>
           <div className="maplist">
             {c.crops.map((x) => (
               <label key={x.id} className="tick">
@@ -190,7 +197,7 @@ export function EditForm({
                     (i) => i.crop_id === x.crop_id && i.issue_id === e.item?.id,
                   )}
                 />
-                {x.name_en}
+                {cropName(x, lang)}
               </label>
             ))}
           </div>
@@ -198,26 +205,28 @@ export function EditForm({
       )}
       {e.kind === 'product' && (
         <>
-          <h3>Label claims by crop and issue</h3>
+          <h3>{label('Label claims by crop and issue')}</h3>
           <p>
-            Enter product dosage and PHI separately for each use. Leave unknown PHI empty. Use
-            separate bottles for differently priced packs.
+            {lang === 'kn'
+              ? 'ಪ್ರತಿ ಬಳಕೆಗೆ ಪ್ರಮಾಣ ಮತ್ತು ಕೊಯ್ಲಿಗೆ ಮುನ್ನ ಕಾಯುವ ಅವಧಿಯನ್ನು ಪ್ರತ್ಯೇಕವಾಗಿ ನಮೂದಿಸಿ. ಅವಧಿ ತಿಳಿದಿಲ್ಲದಿದ್ದರೆ ಖಾಲಿ ಬಿಡಿ. ಬೇರೆ ಬೆಲೆಯ ಪ್ಯಾಕ್‌ಗಳಿಗೆ ಪ್ರತ್ಯೇಕ ಉತ್ಪನ್ನ ಸೇರಿಸಿ.'
+              : 'Enter product dosage and PHI separately for each use. Leave unknown PHI empty. Use separate bottles for differently priced packs.'}
           </p>
           <input
             type="search"
-            placeholder="Filter crop or issue"
+            placeholder={label('Filter crop or issue')}
             value={filter}
             onChange={(v) => filterBy(v.target.value)}
           />
           <div className="maplist">
             {c.crop_issues.map((pair, i) => {
-              const link = mapped(c, e.item, i),
-                name =
-                  c.crops.find((x) => x.crop_id === pair.crop_id)?.name_en +
-                  ' · ' +
-                  c.issues.find((x) => x.id === pair.issue_id)?.name
+              const link = mapped(c, e.item, i)
+              const crop = c.crops.find((x) => x.crop_id === pair.crop_id)
+              const issue = c.issues.find((x) => x.id === pair.issue_id)
+              if (!crop || !issue) return null
+              const name = cropName(crop, lang) + ' · ' + issueName(issue, lang)
+              const search = [cropSearchText(crop), issue.name, issue.name_kn, issue.name_hi].join(' ')
               return (
-                <div key={i} hidden={!name.toLowerCase().includes(filter.toLowerCase())}>
+                <div key={i} hidden={!searchTerm(search).includes(searchTerm(filter))}>
                   <label className="tick">
                     <input type="checkbox" name={'link' + i} defaultChecked={!!link} />
                     {name}
@@ -225,7 +234,7 @@ export function EditForm({
                   <div className="details">
                     <input
                       name={'dose' + i}
-                      placeholder="Label dosage"
+                      placeholder={label('Label dosage')}
                       aria-label={'Dosage ' + name}
                       defaultValue={link ? link.dosage : e.item?.dosage}
                     />
@@ -234,7 +243,7 @@ export function EditForm({
                       min="0"
                       step="1"
                       name={'phi' + i}
-                      placeholder="PHI days"
+                      placeholder={label('PHI days')}
                       aria-label={'PHI ' + name}
                       defaultValue={(link ? link.phi_days : e.item?.phi_days) ?? ''}
                     />
@@ -246,9 +255,9 @@ export function EditForm({
           {!local && (
             <label className="tick warn">
               <input type="checkbox" name="reviewed" />
-              Publish for 90 days. I verified registration, current national and state restrictions,
-              packaging, toxicity and every mapped label claim including PHI and any silk feeding
-              restrictions. Leave unchecked to save a private draft.
+              {lang === 'kn'
+                ? '90 ದಿನಗಳವರೆಗೆ ಪ್ರಕಟಿಸಿ. ನೋಂದಣಿ, ಕೇಂದ್ರ ಮತ್ತು ರಾಜ್ಯದ ಪ್ರಸ್ತುತ ನಿರ್ಬಂಧಗಳು, ಪ್ಯಾಕ್, ವಿಷತ್ವ, ಕೊಯ್ಲಿಗೆ ಮುನ್ನ ಕಾಯುವ ಅವಧಿ, ರೇಷ್ಮೆ ಹುಳುಗಳಿಗೆ ಎಲೆ ನೀಡುವ ನಿರ್ಬಂಧಗಳು ಮತ್ತು ಪ್ರತಿ ಬಳಕೆಯ ಲೇಬಲ್ ವಿವರಗಳನ್ನು ಪರಿಶೀಲಿಸಿದ್ದೇನೆ. ಖಾಸಗಿ ಕರಡಾಗಿ ಉಳಿಸಲು ಗುರುತು ಹಾಕಬೇಡಿ.'
+                : 'Publish for 90 days. I verified registration, current national and state restrictions, packaging, toxicity and every mapped label claim including PHI and any silk feeding restrictions. Leave unchecked to save a private draft.'}
             </label>
           )}
         </>
@@ -259,7 +268,7 @@ export function EditForm({
         </p>
       )}
       <button className="btn" disabled={busy}>
-        {busy ? 'Saving…' : 'Save changes'}
+        {label(busy ? 'Saving…' : 'Save changes')}
       </button>
     </form>
   )

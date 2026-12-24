@@ -1,5 +1,6 @@
 'use client'
 import Link from 'next/link'
+import { cropSearchText } from '@/lib/crop-search'
 import { BookOpen, ChevronRight } from 'lucide-react'
 import { cropName, cropUrl, issueName } from '@/types/agro'
 import { fieldGuide, type Rate } from '@/lib/field-guide'
@@ -37,7 +38,7 @@ export function PackDirectory({ query, category }: { query: string; category: st
       if (category && category !== productKind) continue
       const search = [
         exampleFor(name)?.brand, name, productKind, t[productKind],
-        crop.name_en, crop.name_hi, crop.name_kn, issue.name, issue.name_hi, issue.name_kn,
+        cropSearchText(crop), issue.name, issue.name_hi, issue.name_kn,
         rate.target?.en, rate.target?.hi, rate.target?.kn,
       ].join(' ').toLowerCase()
       if (!search.includes(query)) continue

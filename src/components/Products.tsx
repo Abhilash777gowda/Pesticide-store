@@ -1,6 +1,7 @@
 'use client'
 import { useState } from 'react'
 import Link from 'next/link'
+import { cropSearchText, searchTerm } from '@/lib/crop-search'
 import {
   ArrowLeft,
   ArrowRight,
@@ -171,10 +172,8 @@ export function Products() {
     [color, pick] = useState(''),
     [stock, toggle] = useState(false),
     [limit, more] = useState(12)
-  const q = query.trim().toLowerCase()
-  const crops = c.crops.filter((x) =>
-    [x.name_en, x.name_hi, x.name_kn, x.crop_id].join(' ').toLowerCase().includes(q),
-  )
+  const q = searchTerm(query)
+  const crops = c.crops.filter((x) => cropSearchText(x).includes(q))
   const ids = new Set(
     c.issue_products
       .filter((x) => crops.some((c) => c.crop_id === x.crop_id))

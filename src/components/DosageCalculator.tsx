@@ -23,12 +23,13 @@ export function DosageCalculator() {
       set({ ...form, [name]: e.target.value }),
   })
   const r = calculate(form)
+  const areaLabel = form.units === 'gunta' ? t.guntas : form.units === 'ac' ? t.acres : t.hectares
   const message = r
     ? [
         t.askQty,
         product.trim(),
         format(r.total) + ' ' + r.unit,
-        form.area + ' ' + form.units,
+        form.area + ' ' + areaLabel,
         form.rate + ' ' + form.basis,
         form.water + ' L/ha',
       ].join('\n')
@@ -56,11 +57,13 @@ export function DosageCalculator() {
                 inputMode="decimal"
                 {...field('area')}
               />
-              <select aria-label="Area unit" {...field('units')}>
+              <select aria-label={t.areaUnit} {...field('units')}>
                 <option value="ac">{t.acres}</option>
+                <option value="gunta">{t.guntas}</option>
                 <option value="ha">{t.hectares}</option>
               </select>
             </div>
+            {form.units === 'gunta' && <small>{t.guntaHelp}</small>}
           </label>
           <label>
             {t.tank}
@@ -96,7 +99,7 @@ export function DosageCalculator() {
                 inputMode="decimal"
                 {...field('rate')}
               />
-              <select aria-label="Dosage unit" {...field('basis')}>
+              <select aria-label={t.rateUnit} {...field('basis')}>
                 {['ml/ha', 'g/ha', 'ml/L', 'g/L'].map((s) => (
                   <option key={s}>{s}</option>
                 ))}

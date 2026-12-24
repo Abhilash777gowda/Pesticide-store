@@ -73,7 +73,7 @@ export function PickupDrawer() {
       local ? t.inquiry : t.reserve,
       ...inquiries.map((i, n) =>
         [
-          i.crop_name + ' — ' + i.issue_name,
+          cropName(lines[n].crop!, lang) + ' — ' + issueName(lines[n].issue!, lang),
           i.product_name,
           i.quantity + ' × ' + (items[n].pack || t.verify),
         ].join('\n'),

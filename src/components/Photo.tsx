@@ -63,10 +63,12 @@ export function Photo({
   )
 }
 export function PhotoField({
+  translate,
   initial = '',
   kind,
   local,
 }: {
+  translate: (text: string) => string
   initial?: string
   kind: string
   local: boolean
@@ -97,20 +99,20 @@ export function PhotoField({
     <fieldset className="photoField">
       <legend>
         {kind === 'crop'
-          ? 'Crop photo'
+          ? translate('Crop photo')
           : kind === 'product'
-            ? 'Product photo'
-            : 'Disease or pest photo'}
+            ? translate('Product photo')
+            : translate('Disease or pest photo')}
       </legend>
       <div className="photoUpload">
         <div className="photoWell">
-          {url ? <Photo key={url} src={url} alt="Photo preview" eager /> : <ImagePlus size={30} />}
+          {url ? <Photo key={url} src={url} alt={translate('Photo preview')} eager /> : <ImagePlus size={30} />}
         </div>
         <div className="uploadOptions">
           <div className="flex gap-2 flex-wrap items-center">
             <label className="secondary uploadButton">
               <UploadCloud size={17} />
-              {url ? 'Replace photo' : 'Choose photo'}
+              {url ? translate('Replace photo') : translate('Choose photo')}
               <input
                 type="file"
                 accept="image/jpeg,image/png,image/webp"
@@ -137,21 +139,21 @@ export function PhotoField({
             {url && (
               <button className="discard" type="button" onClick={clear}>
                 <Trash2 size={15} />
-                Remove
+                {translate('Remove')}
               </button>
             )}
           </div>
-          <p>{file?.name || 'JPG, PNG or WebP · up to 12 MB'}</p>
+          <p>{file?.name || translate('JPG, PNG or WebP · up to 12 MB')}</p>
           <small>
             {local
-              ? 'Saved on this device in demo mode.'
-              : 'Optimized before upload to shop storage.'}
+              ? translate('Saved on this device in demo mode.')
+              : translate('Optimized before upload to shop storage.')}
           </small>
         </div>
       </div>
       <input type="hidden" name="image_url" value={path} />
       <label className="urlLabel">
-        Or paste a photo link
+        {translate('Or paste a photo link')}
         <input
           type="url"
           placeholder="https://…"

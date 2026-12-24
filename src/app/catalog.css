@@ -443,10 +443,6 @@
     font-size: 18px;
     gap: 5px;
   }
-  .nav:has(.chatShop) .lang {
-    font-size: 11px;
-    padding: 5px;
-  }
   .nav:has(.chatShop) {
     gap: 5px;
   }
@@ -464,14 +460,6 @@
   }
   .actions {
     gap: 4px;
-  }
-}
-@media (max-width: 410px) {
-  .nav:has(.chatShop) .lang > svg:first-child {
-    display: block;
-  }
-  .nav:has(.chatShop) .lang span {
-    display: none;
   }
 }
 @media (max-width: 345px) {

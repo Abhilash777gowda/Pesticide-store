@@ -6,7 +6,7 @@ import {
   ArrowRight,
   ChevronRight,
   Check,
-  Stethoscope,
+  Wheat,
   ShieldCheck,
   Timer,
   MessageCircle,
@@ -24,6 +24,7 @@ import {
   categories,
   matches,
 } from '@/types/agro'
+import { cropSearchText, localOrder, searchTerm } from '@/lib/crop-search'
 import { feedNote, feedWarning } from '@/lib/sericulture'
 import { useStore } from './Store'
 import { FieldGuide } from './FieldGuide'
@@ -44,6 +45,7 @@ export function CropCard({
   const { c, lang, t } = useStore()
   const count = c.crop_issues.filter((x) => x.crop_id === crop.crop_id).length
   const name = cropName(crop, lang)
+  const secondName = lang === 'kn' ? crop.name_en : crop.name_kn
   const content = (
     <>
       <div className="photo">
@@ -61,6 +63,11 @@ export function CropCard({
       <div className="cropText">
         <div>
           <strong title={name}>{name}</strong>
+          {secondName && secondName !== name && (
+            <small className="cropAlias" lang={lang === 'kn' ? 'en' : 'kn'} title={secondName}>
+              {secondName}
+            </small>
+          )}
           <span>
             {count} {count === 1 ? t.issue : t.issues}
           </span>
@@ -83,22 +90,12 @@ export function CropList({ select }: { select?: (c: Crop) => void }) {
   const { c, t } = useStore(),
     [query, set] = useState(''),
     [category, pick] = useState('All')
+  const q = searchTerm(query)
   const crops = c.crops.filter(
     (x) =>
       (category === 'All' || x.category === category) &&
-      [
-        x.name_en,
-        x.name_hi,
-        x.name_kn,
-        x.crop_id,
-        x.category,
-        t[x.category],
-        x.crop_id === 'mulberry' ? 'silk silkworm morus sericulture rearing' : '',
-      ]
-        .join(' ')
-        .toLowerCase()
-        .includes(query.trim().toLowerCase()),
-  )
+      (cropSearchText(x).includes(q) || searchTerm(x.category + ' ' + t[x.category]).includes(q)),
+  ).sort(localOrder)
   return (
     <div>
       <div className="searchRow">
@@ -225,7 +222,7 @@ export function Doctor() {
         <div className="scenery" />
         <div className="heroCopy">
           <div className="eyebrow">
-            <Stethoscope size={16} />
+            <Wheat size={18} aria-hidden />
             {t.tag}
           </div>
           <h1>{t.doctor}</h1>

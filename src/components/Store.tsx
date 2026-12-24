@@ -21,6 +21,7 @@ import {
   Phone,
   Clock,
   ShieldCheck,
+  UserRoundCog,
   CheckCircle2,
   TriangleAlert,
 } from 'lucide-react'
@@ -75,7 +76,7 @@ const savedItems = z
     }),
   )
   .max(25)
-const options = { en: 'English', kn: 'ಕನ್ನಡ', hi: 'हिन्दी' }
+const options = { kn: 'ಕನ್ನಡ', en: 'English', hi: 'हिन्दी' }
 export function Store({
   initial,
   local,
@@ -85,7 +86,7 @@ export function Store({
   local: boolean
   children: ReactNode
 }) {
-  const [lang, setLanguage] = useState<Language>('en'),
+  const [lang, setLanguage] = useState<Language>('kn'),
     [items, setItems] = useState<Pickup[]>([]),
     [opened, open] = useState(false),
     [toast, show] = useState({ msg: '', error: false }),
@@ -219,7 +220,8 @@ export function Store({
   )
 }
 export function Brand() {
-  const { shop } = useStore()
+  const { shop, lang } = useStore()
+  const bilingual = lang === 'kn' && shop.shop_name === 'Shree Hariyaladhamma Traders'
   return (
     <Link className="brand" href="/">
       <img alt="" width="41" height="41" src="/mark.svg" />
@@ -227,6 +229,11 @@ export function Brand() {
         {shop.shop_name === 'KrishiCare' ? (
           <>
             Krishi<em>Care</em>
+          </>
+        ) : bilingual ? (
+          <>
+            <b className="kannadaBrand">ಶ್ರೀ ಹರಿಯಾಲಧಮ್ಮ ಟ್ರೇಡರ್ಸ್</b>
+            <small lang="en">{shop.shop_name}</small>
           </>
         ) : (
           shop.shop_name
@@ -257,9 +264,10 @@ export function LanguageToggle() {
   )
 }
 export function Navbar() {
-  const { t, items, open, shop, whatsappNumber } = useStore(),
+  const { t, lang, items, open, shop, whatsappNumber } = useStore(),
     [menu, toggle] = useState(false),
     path = usePathname()
+  const isLocalAddress = !shop.address || /krishnarajpet|ಕೆ\.?\s*ಆರ್\.?\s*ಪೇಟೆ|k\.?\s*r\.?\s*pet\b/i.test(shop.address)
   const links = [
     ['/', t.doctor],
     ['/crops', t.crops],
@@ -270,6 +278,37 @@ export function Navbar() {
   useEffect(() => toggle(false), [path])
   return (
     <header>
+      <div className="shopBar">
+        <div className="wrap shopTools">
+          <div className="shopLocation" title={shop.address || undefined}>
+            <MapPin size={15} aria-hidden />
+            {isLocalAddress ? (
+              <>
+                <span>
+                  {t.place}
+                  <span className="district">, {t.district}</span>
+                </span>
+                <span className="state">{t.state}</span>
+              </>
+            ) : (
+              <span className="otherAddress">{shop.address}</span>
+            )}
+          </div>
+          <LanguageToggle />
+          <Link
+            className="shopAdmin"
+            href="/admin"
+            prefetch={false}
+            title={t.owner}
+            aria-current={path === '/admin' ? 'page' : undefined}
+            onClick={() => toggle(false)}
+          >
+            <UserRoundCog size={17} aria-hidden />
+            <span lang="en">Shop Admin</span>
+            {lang !== 'en' && <span className="adminLocal">{t.owner}</span>}
+          </Link>
+        </div>
+      </div>
       <div className="wrap nav">
         <Brand />
         <nav className={menu ? 'expanded' : ''}>
@@ -302,7 +341,6 @@ export function Navbar() {
               <Phone size={18} />
             </a>
           )}
-          <LanguageToggle />
           <button
             className="btn pickup"
             aria-label={t.pickup}
@@ -317,7 +355,7 @@ export function Navbar() {
           </button>
           <button
             className="hamb"
-            aria-label="Menu"
+            aria-label={t.menu}
             aria-expanded={menu}
             onClick={() => toggle(!menu)}
           >
@@ -386,7 +424,10 @@ export function Footer() {
           <span>
             {t.poison} <a href="tel:1800116117">1800 116 117</a>
           </span>
-          <Link href="/admin">{t.owner}</Link>
+          <Link href="/admin" className="adminFooter" prefetch={false}>
+            <UserRoundCog size={17} aria-hidden />
+            {t.owner}
+          </Link>
         </div>
       </div>
     </footer>
