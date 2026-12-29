@@ -208,16 +208,18 @@ export function Products() {
     [cat, choose] = useState(''),
     [color, pick] = useState(''),
     [stock, toggle] = useState(false),
-    [cropId, pickCrop] = useState(''),
-    [issueId, pickIssue] = useState(''),
+    [selectedCrop, pickCrop] = useState(''),
+    [selectedIssue, pickIssue] = useState(''),
     [limit, more] = useState(12)
   const q = searchTerm(query)
   const s = enquiry[lang]
-  const start = { cropId, issueId }
-  useEnquiryDefaults(start)
   const crops = c.crops.slice().sort(localOrder)
+  const cropId = crops.some(x => x.crop_id === selectedCrop) ? selectedCrop : ''
   const linked = new Set(c.crop_issues.filter(x => !cropId || x.crop_id === cropId).map(x => x.issue_id))
   const issues = c.issues.filter(x => linked.has(x.id))
+  const issueId = cropId === selectedCrop && linked.has(selectedIssue) ? selectedIssue : ''
+  const start = { cropId, issueId }
+  useEnquiryDefaults(start)
   const byCrop = new Set(crops.filter(x => cropSearchText(x).includes(q)).map(x => x.crop_id))
   const byIssue = new Set(issues.filter(i =>
     searchTerm([i.name, i.name_kn, i.name_hi].join(' ')).includes(q),

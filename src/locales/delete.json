@@ -1,0 +1,53 @@
+{
+  "en": {
+    "delete": "Delete",
+    "crop": "Delete crop",
+    "product": "Delete pesticide",
+    "cancel": "Cancel",
+    "busy": "Deleting…",
+    "permanent": "This permanently removes the selected entry from the shop. You can’t undo this.",
+    "demo": "This only removes the entry from this browser’s preview.",
+    "cropNote": "All guides for this crop will also be deleted. Pesticides, issues and past inquiries will be kept.",
+    "productNote": "Crops, disease guides and past inquiries will be kept. Reference examples are separate from shop stock.",
+    "issueLinks": "Crop–issue links",
+    "uses": "Pesticide links",
+    "changed": "The catalog changed. Cancel and review the latest details before deleting.",
+    "cropDone": "Crop deleted",
+    "productDone": "Pesticide deleted",
+    "readFailed": "Deleted. Reconnect to refresh the catalog."
+  },
+  "kn": {
+    "delete": "ಅಳಿಸಿ",
+    "crop": "ಬೆಳೆ ಅಳಿಸಿ",
+    "product": "ಕೀಟನಾಶಕ ಅಳಿಸಿ",
+    "cancel": "ರದ್ದುಮಾಡಿ",
+    "busy": "ಅಳಿಸಲಾಗುತ್ತಿದೆ…",
+    "permanent": "ಆಯ್ಕೆ ಮಾಡಿದ ದಾಖಲೆಯನ್ನು ಅಂಗಡಿಯಿಂದ ಶಾಶ್ವತವಾಗಿ ಅಳಿಸಲಾಗುತ್ತದೆ. ಇದನ್ನು ಹಿಂತಿರುಗಿಸಲು ಸಾಧ್ಯವಿಲ್ಲ.",
+    "demo": "ಈ ಬ್ರೌಸರ್‌ನ ಪೂರ್ವವೀಕ್ಷಣೆಯಿಂದ ಮಾತ್ರ ದಾಖಲೆಯನ್ನು ಅಳಿಸಲಾಗುತ್ತದೆ.",
+    "cropNote": "ಈ ಬೆಳೆಯ ಎಲ್ಲ ಮಾರ್ಗದರ್ಶಿಗಳನ್ನೂ ಅಳಿಸಲಾಗುತ್ತದೆ. ಕೀಟನಾಶಕಗಳು, ರೋಗಗಳು ಮತ್ತು ಹಿಂದಿನ ವಿಚಾರಣೆಗಳು ಉಳಿಯುತ್ತವೆ.",
+    "productNote": "ಬೆಳೆಗಳು, ರೋಗಗಳ ಮಾರ್ಗದರ್ಶಿಗಳು ಮತ್ತು ಹಿಂದಿನ ವಿಚಾರಣೆಗಳು ಉಳಿಯುತ್ತವೆ. ಮಾದರಿ ಉತ್ಪನ್ನಗಳು ಅಂಗಡಿಯ ದಾಸ್ತಾನಿನಿಂದ ಪ್ರತ್ಯೇಕವಾಗಿವೆ.",
+    "issueLinks": "ಬೆಳೆ ಮತ್ತು ಸಮಸ್ಯೆಯ ಸಂಪರ್ಕಗಳು",
+    "uses": "ಕೀಟನಾಶಕದ ಸಂಪರ್ಕಗಳು",
+    "changed": "ಮಾಹಿತಿ ಬದಲಾಗಿದೆ. ರದ್ದುಮಾಡಿ ಮತ್ತು ಅಳಿಸುವ ಮೊದಲು ಹೊಸ ಮಾಹಿತಿಯನ್ನು ಪರಿಶೀಲಿಸಿ.",
+    "cropDone": "ಬೆಳೆ ಅಳಿಸಲಾಗಿದೆ",
+    "productDone": "ಕೀಟನಾಶಕ ಅಳಿಸಲಾಗಿದೆ",
+    "readFailed": "ಅಳಿಸಲಾಗಿದೆ. ಹೊಸ ಪಟ್ಟಿಯನ್ನು ನೋಡಲು ಮತ್ತೆ ಸಂಪರ್ಕಿಸಿ."
+  },
+  "hi": {
+    "delete": "हटाएँ",
+    "crop": "फसल हटाएँ",
+    "product": "कीटनाशक हटाएँ",
+    "cancel": "रद्द करें",
+    "busy": "हटाया जा रहा है…",
+    "permanent": "चुनी हुई प्रविष्टि दुकान से हमेशा के लिए हट जाएगी। इसे वापस नहीं लाया जा सकता।",
+    "demo": "यह प्रविष्टि केवल इस ब्राउज़र के पूर्वावलोकन से हटेगी।",
+    "cropNote": "इस फसल की सभी मार्गदर्शिकाएँ भी हट जाएँगी। कीटनाशक, समस्याएँ और पुरानी पूछताछ सुरक्षित रहेंगी।",
+    "productNote": "फसलें, रोग मार्गदर्शिकाएँ और पुरानी पूछताछ सुरक्षित रहेंगी। उदाहरण के उत्पाद दुकान के स्टॉक से अलग हैं।",
+    "issueLinks": "फसल और समस्या के संबंध",
+    "uses": "कीटनाशक के संबंध",
+    "changed": "सूची बदल गई है। रद्द करें और हटाने से पहले नई जानकारी देखें।",
+    "cropDone": "फसल हटा दी गई",
+    "productDone": "कीटनाशक हटा दिया गया",
+    "readFailed": "हटा दिया गया। सूची अपडेट करने के लिए फिर से जुड़ें।"
+  }
+}

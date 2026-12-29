@@ -13,6 +13,9 @@ import { useStore } from './Store'
 import { references, smallPhoto } from '@/lib/references'
 import { Photo } from './Photo'
 import { EditForm, Fields, rapid } from './Editor'
+import { DeleteButton, DeleteDialog } from './DeleteItem'
+import { deleteItem, type DeleteTarget } from '@/lib/delete-item'
+import deleteCopy from '@/locales/delete.json'
 function AdminIssuePhoto({ issue, c }: { issue: Catalog['issues'][number]; c: Catalog }) {
   const ref = c.crop_issues
     .filter((row) => row.issue_id === issue.id)
@@ -35,11 +38,13 @@ export function Admin() {
     [editor, edit] = useState<Editor>(),
     [query, search] = useState(''),
     [stock, filter] = useState('All')
+  const [deleting, requestDelete] = useState<DeleteTarget>()
+  const removal = deleteCopy[lang]
   const [typing, setTyping] = useState(false)
   const stale = !local && !!data && (c.revision ?? 0) > (data.revision ?? 0)
   // Hold the editing snapshot steady. A product form maps checkboxes by row index.
   useEffect(() => {
-    if (!stale || busy || editor || typing) return
+    if (!stale || busy || editor || deleting || typing) return
     let active = true
     readCatalog(database()).then(next => {
       if (active) show(next)
@@ -47,7 +52,7 @@ export function Admin() {
       if (active) warn(errorMessage(err))
     })
     return () => { active = false }
-  }, [stale, busy, editor, typing, c.revision])
+  }, [stale, busy, editor, deleting, typing, c.revision])
   useEffect(() => {
     if (local) return
     const db = database()
@@ -60,6 +65,7 @@ export function Admin() {
         list([])
         edit(undefined)
         setTyping(false)
+        requestDelete(undefined)
         signedOut = true
       } else if (event === 'SIGNED_IN') signedOut = false
     })
@@ -105,7 +111,8 @@ export function Admin() {
       wait(false)
     }
   }
-  async function commit(save: () => Promise<Catalog | undefined>, draft = false) {
+  async function commit(save: () => Promise<Catalog | undefined>, draft = false, deleted?: string) {
+    if (busy) return
     wait(true)
     warn('')
     try {
@@ -113,21 +120,23 @@ export function Admin() {
       if (updated && local) {
         saveLocal(updated)
         show(updated)
-        notify(label('Changes saved'))
+        notify(deleted || label('Changes saved'))
       } else {
         // The write has committed. A dropped connection during the readback
         // must not prompt a second insert with a new product ID.
+        if (updated) show(current => current ? updated : undefined)
         router.refresh()
-        notify(label(draft ? 'Saved to Supabase as a private draft' : 'Saved to Supabase'))
+        notify(deleted || label(draft ? 'Saved to Supabase as a private draft' : 'Saved to Supabase'))
         try {
           const next = await readCatalog(database())
           show(current => current ? next : undefined)
         } catch {
-          warn(label('Saved. Reconnect to load the changes.'))
+          warn(deleted ? removal.readFailed : label('Saved. Reconnect to load the changes.'))
         }
       }
       setTyping(false)
       edit(undefined)
+      requestDelete(undefined)
     } catch (err) {
       warn(errorMessage(err))
     } finally {
@@ -165,6 +174,10 @@ export function Admin() {
         </form>
       </div>
     )
+  const askDelete = (target: DeleteTarget) => {
+    warn('')
+    requestDelete(target)
+  }
   const save = (e: FormEvent<HTMLFormElement>) => {
     e.preventDefault()
     const fields = new FormData(e.currentTarget)
@@ -240,7 +253,7 @@ export function Admin() {
           </button>
         ))}
       </div>
-      {!active && error && (
+      {!active && !deleting && error && (
         <p role="alert" className="warn">
           {error}
         </p>
@@ -402,8 +415,10 @@ export function Admin() {
                   />
                   {label(p.in_stock ? 'In stock' : 'Out of stock')}
                 </label>
-                <div className="flex gap-2">
+                <div className="deleteActions">
+                  <DeleteButton target={{ kind: 'product', item: p }} disabled={busy} request={askDelete} />
                   <button
+                    disabled={busy}
                     className="secondary"
                     type="button"
                     onClick={() => {
@@ -427,7 +442,7 @@ export function Admin() {
         data.crops
           .filter((x) => cropSearchText(x).includes(searchTerm(query)))
           .map((x) => (
-            <div className="row panel" key={x.id}>
+            <div className="row panel flex-wrap" key={x.id}>
               <div className="adminItem">
                 {x.image_url && <Photo src={x.image_url} alt={x.name_en} />}
                 <div>
@@ -437,9 +452,12 @@ export function Admin() {
                   {x.description && <p>{x.description}</p>}
                 </div>
               </div>
-              <button className="secondary" onClick={() => edit({ kind: 'crop', item: x })}>
-                {label('Edit')}
-              </button>
+              <div className="deleteActions">
+                <DeleteButton target={{ kind: 'crop', item: x }} disabled={busy} request={askDelete} />
+                <button className="secondary" disabled={busy} onClick={() => edit({ kind: 'crop', item: x })}>
+                  <Pencil size={16} aria-hidden />{label('Edit')}
+                </button>
+              </div>
             </div>
           ))}
       {panel === 3 &&
@@ -458,6 +476,21 @@ export function Admin() {
               </button>
             </div>
           ))}
+      {deleting && (
+        <DeleteDialog
+          target={deleting} catalog={data} busy={busy} stale={stale && !busy} error={error}
+          cancel={() => {
+            requestDelete(undefined)
+            if (stale) setTyping(false)
+            warn('')
+          }}
+          confirm={() => {
+            if (stale || busy) return
+            commit(() => deleteItem(local, data, deleting, removal.changed), false,
+              deleting.kind === 'crop' ? removal.cropDone : removal.productDone)
+          }}
+        />
+      )}
       {active && (
         <EditForm
           key={active.kind === 'shop' ? JSON.stringify(active.item) : active.kind}

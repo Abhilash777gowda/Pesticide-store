@@ -467,3 +467,50 @@
     display: none;
   }
 }
+.admin .deleteActions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 8px;
+  margin-left: auto;
+}
+.admin .deleteAction {
+  background: white;
+  color: #a12622;
+  border-color: #edc7c3;
+}
+.admin .deleteAction:hover {
+  background: #fff2ef;
+  border-color: #c47470;
+}
+.admin .deleteDialog {
+  width: min(450px, 94%);
+  overflow-wrap: anywhere;
+}
+.deleteDialog h2 {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #9f2420;
+}
+.deleteDialog dl {
+  background: #f7f8f6;
+  border-radius: 12px;
+  padding: 10px 15px;
+}
+.deleteDialog dl div {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 4px 0;
+}
+.deleteDialog dd {
+  font-weight: 700;
+}
+.deleteDialog .btn {
+  background: #b42318;
+}
+.deleteDialog .btn:hover {
+  background: #8e1d14;
+}

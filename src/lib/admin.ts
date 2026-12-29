@@ -169,7 +169,10 @@ export async function saveEditor(local: boolean, source: Catalog, editor: Editor
       sort_order: editor.item?.sort_order ?? 500,
     }
     if (db) {
-      const { error } = await db.from('crops').upsert(item)
+      const write = editor.item
+        ? db.from('crops').update(fields).eq('id', item.id)
+        : db.from('crops').insert(item)
+      const { error } = await write.select('id').single()
       if (error) throw error
     }
     c.crops = put(c.crops, item)
@@ -250,6 +253,12 @@ export async function saveEditor(local: boolean, source: Catalog, editor: Editor
     )
       throw Error('Complete the label data and all mapped doses before publication.')
     if (db) {
+      // The save RPC can also create a product. Don't recreate a row that was
+      // deleted by another owner session while this editor was open.
+      if (editor.item) {
+        const existing = await db.from('products').select('id').eq('id', id).single()
+        if (existing.error) throw existing.error
+      }
       const { error } = await db.rpc('save_product', { item, links, reviewed })
       if (error) throw error
     }
