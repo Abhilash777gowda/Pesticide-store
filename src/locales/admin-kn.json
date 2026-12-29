@@ -1,4 +1,9 @@
 {
+  "Saved to Supabase": "Supabase ನಲ್ಲಿ ಉಳಿಸಲಾಗಿದೆ",
+  "Saved to Supabase as a private draft": "Supabase ನಲ್ಲಿ ಖಾಸಗಿ ಕರಡಾಗಿ ಉಳಿಸಲಾಗಿದೆ",
+  "Saved. Reconnect to load the changes.": "ಉಳಿಸಲಾಗಿದೆ. ಬದಲಾವಣೆಗಳನ್ನು ನೋಡಲು ಮತ್ತೆ ಸಂಪರ್ಕಿಸಿ.",
+  "New data available. Finish editing to refresh.": "ಹೊಸ ಮಾಹಿತಿ ಲಭ್ಯವಿದೆ. ತಿದ್ದುಪಡಿ ಮುಗಿಸಿದ ನಂತರ ಮಾಹಿತಿ ನವೀಕರಣಗೊಳ್ಳುತ್ತದೆ.",
+  "Supabase · Saved changes sync automatically. Only published products appear in the shop.": "Supabase · ಉಳಿಸಿದ ಬದಲಾವಣೆಗಳು ತಾನಾಗಿಯೇ ನವೀಕರಣಗೊಳ್ಳುತ್ತವೆ. ಪ್ರಕಟಿಸಿದ ಉತ್ಪನ್ನಗಳು ಮಾತ್ರ ಅಂಗಡಿಯಲ್ಲಿ ಕಾಣಿಸುತ್ತವೆ.",
   "Overview": "ಒಟ್ಟುನೋಟ",
   "Inventory": "ದಾಸ್ತಾನು",
   "Crops": "ಬೆಳೆಗಳು",

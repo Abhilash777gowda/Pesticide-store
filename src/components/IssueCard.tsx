@@ -14,7 +14,6 @@ import {
 import { issueName, type Issue } from '@/types/agro'
 import { fieldGuide } from '@/lib/field-guide'
 import fieldText from '@/locales/field.json'
-import { signs } from '@/lib/sericulture'
 import { examplePictures, smallPhoto, fieldGuides, type Reference } from '@/lib/references'
 import { Photo } from './Photo'
 import { useStore } from './Store'
@@ -148,14 +147,14 @@ export function IssueCard({
 }) {
   const { t, lang, c } = useStore()
   const crop = c.crops.find((item) => item.crop_id === cropId)
-  const row = crop && fieldGuide(crop, issue)
+  const row = crop && fieldGuide(c, crop, issue)
   const Icon = issue.type.includes('Pest') ? Bug : issue.type === 'Fungal' ? Flower2 : Leaf
-  const words = signs[issue.id],
+  const words = row?.symptoms,
     guide = fieldGuides[issue.id]
   const matched = guide && guide.name === issue.name && guide.crop === cropId ? guide : undefined
   const description =
     words && words.en === issue.symptoms ? words[lang] : issue.symptoms || (!row && matched?.[lang])
-  const pictures = examplePictures(issue, cropId)
+  const pictures = examplePictures(c, issue, cropId)
   return (
     <article className={select ? 'panel issue issueSelect' : 'issue issueDetail'}>
       {pictures.length > 0 && (
@@ -167,7 +166,7 @@ export function IssueCard({
           {t[issue.type]}
         </span>
         <h3>{issueName(issue, lang)}</h3>
-        {row && !words && (
+        {row && !description && (
           <p>
             {!select && <strong className="block text-green-900">{fieldText[lang].signs}</strong>}
             {row.signs[lang]}

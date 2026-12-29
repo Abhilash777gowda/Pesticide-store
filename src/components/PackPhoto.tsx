@@ -1,20 +1,17 @@
 'use client'
 import { useRef, useState } from 'react'
 import { Maximize2, PackageSearch, X } from 'lucide-react'
-import packs from '@/data/pack-examples.json'
+import type { Rate } from '@/lib/field-guide'
 import optimized from '@/data/pack-cache.json'
 import copy from '@/locales/field.json'
 import { useStore } from './Store'
 import styles from './PackPhoto.module.css'
 
-const examples: Record<string, { id: string; brand: string }> = packs
 const local: Record<string, { path: string; credit: string }> = optimized
-export const exampleFor = (formulation: string) => examples[formulation]
 
-export function PackPhoto({ formulation }: { formulation: string }) {
+export function PackPhoto({ formulation, example }: { formulation: string; example?: Rate['example'] }) {
   const { lang, t } = useStore()
   const s = copy[lang]
-  const example = exampleFor(formulation)
   const source = example && local[example.id]
   const zoom = useRef<HTMLDialogElement>(null)
   const [broken, setBroken] = useState(false)

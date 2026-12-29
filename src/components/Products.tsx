@@ -32,7 +32,8 @@ import enquiry from '@/locales/enquiry.json'
 import styles from './Enquiry.module.css'
 import { Photo } from './Photo'
 import { PackDirectory } from './PackDirectory'
-import { PackPhoto, exampleFor } from './PackPhoto'
+import { fieldGuide } from '@/lib/field-guide'
+import { PackPhoto } from './PackPhoto'
 import copy from '@/locales/field.json'
 import { SearchBox } from './SearchBox'
 export function ToxicityBadge({ color }: { color: Product['toxicity_triangle'] }) {
@@ -82,6 +83,11 @@ export function ProductCard({
   const target = use || (uses.length === 1 ? uses[0] : undefined)
   const blocked = restricted(p),
     verified = !local && isCurrent(p)
+  const example = !p.image_url && !blocked && !p.brand_name && uses.flatMap(u => {
+    const crop = c.crops.find(x => x.crop_id === u.crop_id)
+    const issue = c.issues.find(x => x.id === u.issue_id)
+    return crop && issue ? fieldGuide(c, crop, issue)?.rates ?? [] : []
+  }).find(r => r.formulation === p.active_ingredient)?.example
   const title = p.brand_name || p.active_ingredient
   return (
     <article className="panel product stack">
@@ -99,8 +105,8 @@ export function ProductCard({
           {p.in_stock ? t.stock : local ? t.verify : t.out}
         </small>
       </div>
-      {!p.image_url && !blocked && !p.brand_name && exampleFor(p.active_ingredient) &&
-        <PackPhoto formulation={p.active_ingredient} />}
+      {example &&
+        <PackPhoto formulation={p.active_ingredient} example={example} />}
       {p.image_url && (
         <Photo
           className={detail ? 'productPhoto largePhoto' : 'productPhoto'}

@@ -61,7 +61,7 @@ function Treatment({ rate: r, issue, crop }: { rate: Rate; issue: Issue; crop: C
         <small>{r.reference}</small>
       </div>
       <div className={styles.identity}>
-        <PackPhoto formulation={r.formulation} />
+        <PackPhoto formulation={r.formulation} example={r.example} />
         <div>
           <p className={styles.target}>{s.for} · {r.target?.[lang] || issueName(issue, lang)}</p>
           <h4>{r.formulation}</h4>
@@ -100,9 +100,9 @@ function Treatment({ rate: r, issue, crop }: { rate: Rate; issue: Issue; crop: C
 }
 
 export function FieldGuide({ crop, issue }: { crop: Crop; issue: Issue }) {
-  const { lang } = useStore()
+  const { c, lang } = useStore()
   const s = copy[lang]
-  const g = fieldGuide(crop, issue)
+  const g = fieldGuide(c, crop, issue)
   if (!g) return null
   const method = g.rates[0]
   const restriction = g.limit?.[lang] || (

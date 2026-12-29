@@ -2,6 +2,7 @@ import { test } from 'node:test'
 import assert from 'node:assert/strict'
 import { readFileSync } from 'node:fs'
 import { PGlite } from '@electric-sql/pglite'
+import { guideRows } from '../src/lib/guide-seed'
 import { normalize } from '../src/lib/master'
 test('schema, repeat seed, draft protection, review, inquiries and depublication', async () => {
   const db = new PGlite()
@@ -14,11 +15,22 @@ create table storage.objects(bucket_id text);`)
     const sql = readFileSync('supabase/schema.sql', 'utf8')
     await db.exec(sql)
     await db.exec(sql)
+    const sync = readFileSync('supabase/sync.sql', 'utf8')
+    await db.exec(sync)
+    await db.exec(sync)
+    const revision = async () =>
+      Number((await db.query<{revision:string}>('select revision from catalog_revision')).rows[0].revision)
+    const initialRevision = await revision()
     const c = normalize(),
       seed = () => db.query('select seed_catalog($1::jsonb)', [JSON.stringify(c)])
     const snapshot = readFileSync('supabase/catalog-seed.sql', 'utf8')
     assert.deepEqual(JSON.parse(snapshot.split('$catalog$')[1]), c)
     await db.exec(snapshot)
+    const guides = readFileSync('supabase/guide-seed.sql', 'utf8')
+    assert.deepEqual(JSON.parse(guides.split('$guides$')[1]), JSON.parse(JSON.stringify(guideRows())))
+    await db.exec(guides)
+    await db.exec(guides)
+    assert.ok(await revision() > initialRevision)
     const legacy = structuredClone(c)
     delete legacy.shop_settings[0].contact_email
     await db.query('select seed_catalog($1::jsonb)', [JSON.stringify(legacy)])
@@ -26,8 +38,17 @@ create table storage.objects(bucket_id text);`)
       (await db.query<{ n: number }>('select count(*)::int as n from ' + table)).rows[0].n
     await seed()
     await seed()
-    for (const [k, rows] of Object.entries(c)) assert.equal(await count(k), rows.length)
+    for (const [k, rows] of Object.entries(c)) if (Array.isArray(rows)) assert.equal(await count(k), rows.length)
     await db.exec('set role anon')
+    const read = async () => (await db.query<{c:typeof c & {revision:number}}>('select read_catalog() c')).rows[0].c
+    const publicData = await read()
+    assert.equal(publicData.revision, await revision())
+    assert.equal(publicData.products.length, 0)
+    assert.equal(publicData.issue_products.length, 0)
+    assert.equal(publicData.crop_issues.filter(x => x.guide?.cause.kn).length, 70)
+    assert.equal('inquiries' in publicData, false)
+    await assert.rejects(db.exec("update catalog_revision set revision=99"))
+    await assert.rejects(db.exec("update field_guides set details='{}'"))
     assert.equal(await count('products'), 0)
     assert.equal(await count('issue_products'), 0)
     await assert.rejects(count('inquiries'))
@@ -40,6 +61,14 @@ create table storage.objects(bucket_id text);`)
     )
     await db.exec(`reset role; insert into auth.users values ('11111111-1111-4111-8111-111111111111');
 insert into private.shop_admins select id from auth.users; set role authenticated; set test.uid='11111111-1111-4111-8111-111111111111';`)
+    assert.equal((await read()).products.length, c.products.length)
+    for (const table of ['products','crops','issues','shop_settings','issue_products','crop_issues','field_guides']) {
+      const before = await revision()
+      await db.exec('begin; delete from '+table+' where false')
+      assert.ok((await revision()) > before,table)
+      await db.exec('rollback')
+      assert.equal(await revision(),before)
+    }
     const p = {
       ...c.products[0],
       brand_name: 'Test',
@@ -80,6 +109,21 @@ insert into private.shop_admins select id from auth.users; set role authenticate
       [{ owner_name: 'Santhosh', whatsapp_number: '919591312101', contact_email: 'contact@example.org' }],
     )
     assert.equal(await count('products'), 1)
+    assert.equal((await read()).products[0].description, 'Description two')
+    assert.equal((await read()).issue_products.length,1)
+    const published = await read()
+    await db.exec("set role authenticated; update products set price=123.45, in_stock=false where verified_at is not null")
+    await db.exec("update field_guides set details=jsonb_set(details,'{signs,en}',to_jsonb('Edited'::text)) where crop_id='paddy_rice'")
+    await db.exec("set role anon")
+    const changed = await read()
+    assert.ok(changed.revision > published.revision)
+    assert.equal(changed.products[0].price, 123.45)
+    assert.equal(changed.products[0].in_stock, false)
+    assert.equal(changed.crop_issues.find(p => p.crop_id === 'paddy_rice')?.guide?.signs.en,'Edited')
+    await db.exec("reset role")
+    await db.exec(guides)
+    await db.exec("set role authenticated; update products set in_stock=true where verified_at is not null; set role anon")
+    assert.equal((await read()).crop_issues.find(p => p.crop_id === 'paddy_rice')?.guide?.signs.en,'Edited')
     assert.equal(await count('issue_products'), 1)
     const insert = (product: string) =>
       db.query(
@@ -94,6 +138,8 @@ insert into private.shop_admins select id from auth.users; set role authenticate
     assert.equal(await count('inquiries'), 1)
     await db.exec('set role anon')
     assert.equal(await count('products'), 0)
+    assert.equal((await read()).products.length,0)
+    assert.equal((await read()).issue_products.length,0)
   } finally {
     await db.close()
   }

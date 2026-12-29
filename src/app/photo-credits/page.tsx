@@ -1,10 +1,10 @@
-import source from '@/data/issue-photos.json'
+import { catalog } from '@/lib/catalog'
 import type { Reference } from '@/lib/references'
 
 export const metadata = { title: 'Photo credits' }
 
-export default function PhotoCredits() {
-  const images: Reference[] = Object.values(source).flatMap(group => group.items)
+export default async function PhotoCredits() {
+  const images: Reference[] = (await catalog()).crop_issues.flatMap(pair => pair.guide?.photos ?? [])
   const unique = new Map(images.map(p => [p.url, p]))
   return (
     <div className="wrap page stack">
@@ -13,8 +13,8 @@ export default function PhotoCredits() {
       {[...unique.values()].map(p => (
         <article key={p.url} id={p.url} className="panel scroll-mt-24">
           <h3>{p.en}</h3>
-          <a className="textLink" href={p.source} rel="noreferrer">{p.author}</a>
-          <a className="textLink" href={p.terms} rel="noreferrer">{p.license}</a>
+          <a className="textLink" href={p.source.startsWith('https://') ? p.source : undefined} rel="noreferrer">{p.author}</a>
+          <a className="textLink" href={p.terms.startsWith('https://') ? p.terms : undefined} rel="noreferrer">{p.license}</a>
         </article>
       ))}
     </div>

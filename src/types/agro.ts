@@ -1,3 +1,4 @@
+import type { Guide } from '../lib/field-guide'
 export const categories = [
   'Cereals',
   'Pulses',
@@ -54,7 +55,7 @@ export type Issue = {
   name_hi: string
 }
 export type Pair = { crop_id: string; issue_id: string }
-export type CropIssue = Pair & { severity: string }
+export type CropIssue = Pair & { severity: string; guide?: Guide | null }
 export type Guidance = { dosage: string; phi_days: number | null }
 export type Use = Pair & Guidance & { product_id: string }
 export type Product = Guidance & {
@@ -99,6 +100,7 @@ export type Inquiry = {
   created_at?: string
 }
 export type Catalog = {
+  revision?: number
   crops: Crop[]
   issues: Issue[]
   products: Product[]

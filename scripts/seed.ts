@@ -2,9 +2,12 @@ import { config } from 'dotenv'
 import { writeFileSync } from 'node:fs'
 import { createClient } from '@supabase/supabase-js'
 import { normalize } from '../src/lib/master'
+import { guideRows } from '../src/lib/guide-seed'
 config({ path: '.env.local' })
 async function main() {
-  const catalog = normalize()
+  const { revision: _revision, ...catalog } = normalize()
+  const guides = guideRows()
+  console.log('field_guides', guides.length)
   for (const [name, rows] of Object.entries(catalog)) console.log(name, rows.length)
   if (process.argv.includes('--dry-run')) return
   if (process.argv.includes('--sql')) {
@@ -29,6 +32,18 @@ async function main() {
       '',
     ].join('\n')
     writeFileSync('supabase/catalog-seed.sql', sql, 'utf8')
+    const rows = '[\n' + guides.map(g => JSON.stringify(g)).join(',\n') + '\n]'
+    if (rows.includes('$guides$')) throw Error('Invalid guide delimiter')
+    writeFileSync('supabase/guide-seed.sql', [
+      '-- Generated with npx tsx scripts/seed.ts --sql. Run after sync.sql and catalog-seed.sql.',
+      'insert into public.field_guides(crop_id,issue_id,details)',
+      'select g.crop_id,g.issue_id,g.details from jsonb_to_recordset($guides$',
+      rows,
+      '$guides$::jsonb) as g(crop_id text,issue_id text,details jsonb)',
+      'join public.crop_issues using(crop_id,issue_id) on conflict do nothing;',
+      'select count(*) guides, sum(jsonb_array_length(details->\'rates\')) as treatments from public.field_guides;',
+      '',
+    ].join('\n'), 'utf8')
     return
   }
   const url = process.env.NEXT_PUBLIC_SUPABASE_URL,
@@ -38,6 +53,10 @@ async function main() {
   const db = createClient(url, key, { auth: { persistSession: false, autoRefreshToken: false } })
   const { error } = await db.rpc('seed_catalog', { payload: catalog })
   if (error) throw error
+  const { error: guideError } = await db.from('field_guides').upsert(guides, {
+    onConflict: 'crop_id,issue_id', ignoreDuplicates: true,
+  })
+  if (guideError) throw guideError
   console.log('Imported new rows. Existing inventory, reviews and inquiries were preserved.')
 }
 main().catch((error) => {

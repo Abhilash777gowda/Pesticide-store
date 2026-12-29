@@ -15,7 +15,7 @@ import {
   type Use,
   type Shop,
 } from '../types/agro'
-import { database, readCatalog } from './db'
+import { database } from './db'
 const text = z.string().trim().max(180),
   required = text.min(1)
 const optionalPhone = text.refine(
@@ -199,6 +199,7 @@ export async function saveEditor(local: boolean, source: Catalog, editor: Editor
       ...crop_ids.map((crop_id) => ({
         crop_id,
         issue_id: id,
+        guide: c.crop_issues.find(x => x.crop_id === crop_id && x.issue_id === id)?.guide,
         severity:
           c.crop_issues.find((x) => x.crop_id === crop_id && x.issue_id === id)?.severity ||
           'Unspecified',
@@ -255,7 +256,7 @@ export async function saveEditor(local: boolean, source: Catalog, editor: Editor
     c.products = put(c.products, item)
     c.issue_products = [...c.issue_products.filter((x) => x.product_id !== id), ...links]
   }
-  return db ? readCatalog(db) : c
+  return db ? undefined : c
 }
 export async function quickSave(
   local: boolean,
@@ -282,6 +283,7 @@ export async function quickSave(
       .select('id')
       .single()
     if (error) throw error
+    return undefined
   }
   return { ...c, products: put(c.products, item) }
 }

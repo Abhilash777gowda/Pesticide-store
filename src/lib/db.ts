@@ -14,32 +14,10 @@ export function database(server = false) {
   return (client ??= createClient(url, anon))
 }
 export async function readCatalog(db: SupabaseClient): Promise<Catalog> {
-  async function all(table: keyof Catalog, order: string[]) {
-    const rows = []
-    const pageSize = 500
-    for (let offset = 0; ; offset += pageSize) {
-      let query = db.from(table).select('*')
-      for (const column of order) query = query.order(column)
-      const { data, error } = await query.range(offset, offset + pageSize - 1)
-      if (error) throw error
-      rows.push(...data)
-      if (data.length < pageSize) return rows
-    }
-  }
-  const [crops, issues, crop_issues, products, issue_products, shop_settings] = await Promise.all([
-    all('crops', ['sort_order', 'id']),
-    all('issues', ['id']),
-    all('crop_issues', ['crop_id', 'issue_id']),
-    all('products', ['id']),
-    all('issue_products', ['crop_id', 'issue_id', 'product_id']),
-    all('shop_settings', ['id']),
-  ])
-  return {
-    crops,
-    issues,
-    crop_issues,
-    products,
-    issue_products,
-    shop_settings: shop_settings.length ? shop_settings : [blankShop],
-  } as Catalog
+  const { data, error } = await db.rpc('read_catalog')
+  if (error) throw error
+  const snapshot = data as Catalog
+  if (!snapshot || !Number.isSafeInteger(snapshot.revision)) throw Error('Invalid catalog response')
+  if (!snapshot.shop_settings.length) snapshot.shop_settings = [blankShop]
+  return snapshot
 }

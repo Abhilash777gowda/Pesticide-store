@@ -1,16 +1,17 @@
 import { test } from 'node:test'
 import assert from 'node:assert/strict'
+import { withGuides } from '../src/lib/guide-seed'
 import { normalize } from '../src/lib/master'
 import { enquiryMessage, findTopics, shopProducts } from '../src/lib/enquiry'
 import { fieldGuide } from '../src/lib/field-guide'
 import { whatsapp, visibleCatalog } from '../src/types/agro'
 import labels from '../src/locales/enquiry.json'
 
-const c = normalize()
+const c = withGuides(normalize())
 const live = visibleCatalog(c, false)
 const topics = findTopics(live, {})
 const paddy = topics.find(x => x.crop.crop_id === 'paddy_rice' && x.issue.name.includes('Sheath Blight'))!
-const rate = fieldGuide(paddy.crop, paddy.issue)!.rates[0]
+const rate = fieldGuide(c, paddy.crop, paddy.issue)!.rates[0]
 const shop = 'Test Shop'
 
 test('every public crop and problem can be enquired about before publishing stock', () => {
@@ -20,7 +21,7 @@ test('every public crop and problem can be enquired about before publishing stoc
     const pair = { crop_id: crop.crop_id, issue_id: issue.id }
     assert.deepEqual(shopProducts(live, pair), [])
     assert.ok(enquiryMessage({ crop, issue, shop, lang: 'en', symptoms: '' }).includes(issue.name))
-    for (const r of fieldGuide(crop, issue)?.rates || []) {
+    for (const r of fieldGuide(c, crop, issue)?.rates || []) {
       const start = { pairs: [pair], reference: r.formulation, target: r.target?.en }
       assert.deepEqual(findTopics(live, start), [{ crop, issue }])
       assert.deepEqual(findTopics(live, { ...start, target: 'unrelated pest' }), [])

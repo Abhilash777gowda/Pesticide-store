@@ -30,17 +30,18 @@ export default function EnquiryDialog({ start, close }: { start: EnquiryStart; c
   const [custom, typeName] = useState('')
   const stock = crop && issue ? shopProducts(c, { crop_id: cropId, issue_id: issue.id }) : []
   const rates = crop && issue
-    ? (fieldGuide(crop, issue)?.rates || []).filter(r => !restriction(r.formulation))
+    ? (fieldGuide(c, crop, issue)?.rates || []).filter(r => !restriction(r.formulation))
     : []
+  const rateId = (r: typeof rates[number]) => 'guide:' + JSON.stringify([r.formulation, r.target?.en])
   const preferredRate = rates.findIndex(r =>
     r.formulation === start.reference && (!start.target || r.target?.en === start.target))
   const auto = start.productId ? 'shop:' + start.productId
-    : preferredRate >= 0 ? 'guide:' + preferredRate
+    : preferredRate >= 0 ? rateId(rates[preferredRate])
     : !local && stock.length === 1 ? 'shop:' + stock[0].id
-    : !stock.length && rates.length === 1 ? 'guide:0' : 'help'
+    : !stock.length && rates.length === 1 ? rateId(rates[0]) : 'help'
   const value = choice || auto
   const product = stock.find(x => value === 'shop:' + x.id)
-  const rate = rates.find((_, i) => value === 'guide:' + i)
+  const rate = rates.find(r => value === rateId(r))
   const sizes = product ? packs(product) : []
   const pack = sizes.includes(size) ? size : sizes[0]
   const unknown = selected === 'unknown' && !fixed
@@ -78,7 +79,7 @@ export default function EnquiryDialog({ start, close }: { start: EnquiryStart; c
       </div>
       <div className={styles.body}>
         {fixed && !ready && <strong>{start.reference
-          ? referenceLabel(start.reference)
+          ? start.reference
           : contextProduct ? labelFor(contextProduct) : contextIssue && issueName(contextIssue, lang)}</strong>}
         <label>{s.crop}
           <select value={cropId} aria-label={s.crop} disabled={fixed && crops.length === 1}
@@ -105,8 +106,8 @@ export default function EnquiryDialog({ start, close }: { start: EnquiryStart; c
                 </option>)}
               </optgroup>}
               {!!rates.length && <optgroup label={s.examples}>
-                {rates.map((r, i) => <option key={i} value={'guide:' + i}>
-                  {referenceLabel(r.formulation)}{r.target ? ' · ' + r.target[lang] : ''}
+                {rates.map((r, i) => <option key={i} value={rateId(r)}>
+                  {referenceLabel(r)}{r.target ? ' · ' + r.target[lang] : ''}
                 </option>)}
               </optgroup>}
               <optgroup label={s.more}>
@@ -120,7 +121,7 @@ export default function EnquiryDialog({ start, close }: { start: EnquiryStart; c
             {restriction(custom) && <small role="alert">{t.restricted}</small>}
           </label>}
           {rate && <p className={styles.note}>
-            <strong>{referenceLabel(rate.formulation)}</strong>
+            <strong>{referenceLabel(rate)}</strong>
             {rate.target && ' · ' + rate.target[lang]}<br />{s.example}
           </p>}
           {product && <p className={styles.note}>

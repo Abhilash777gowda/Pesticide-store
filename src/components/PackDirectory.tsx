@@ -6,7 +6,7 @@ import { Enquire } from './Enquire'
 import { cropName, cropUrl, issueName, type Pair } from '@/types/agro'
 import { fieldGuide, type Rate } from '@/lib/field-guide'
 import { useStore } from './Store'
-import { PackPhoto, exampleFor } from './PackPhoto'
+import { PackPhoto } from './PackPhoto'
 import copy from '@/locales/field.json'
 import styles from './PackPhoto.module.css'
 
@@ -26,6 +26,7 @@ export function PackDirectory({ query, category, cropId, issueId }: {
   const s = copy[lang]
   const items = new Map<string, {
     kind: ReturnType<typeof kind>
+    example?: Rate['example']
     matches: Map<string, { label: string; path: string; pair: Pair }>
   }>()
   // Only show examples for crop/issue pairs still present in the public catalog.
@@ -34,19 +35,19 @@ export function PackDirectory({ query, category, cropId, issueId }: {
     const crop = c.crops.find(a => a.crop_id === pair.crop_id)
     const issue = c.issues.find(a => a.id === pair.issue_id)
     if (!crop || !issue) continue
-    const guide = fieldGuide(crop, issue)
+    const guide = fieldGuide(c, crop, issue)
     if (!guide) continue
     for (const rate of guide.rates) {
       const name = rate.formulation
       const productKind = kind(rate)
       if (category && category !== productKind) continue
       const search = [
-        exampleFor(name)?.brand, name, productKind, t[productKind],
+        rate.example?.brand, name, productKind, t[productKind],
         cropSearchText(crop), issue.name, issue.name_hi, issue.name_kn,
         rate.target?.en, rate.target?.hi, rate.target?.kn,
       ].join(' ').toLowerCase()
       if (!search.includes(query)) continue
-      const item = items.get(name) || { kind: productKind, matches: new Map() }
+      const item = items.get(name) || { kind: productKind, example: rate.example, matches: new Map() }
       const path = cropUrl(crop.crop_id) + '#' + encodeURIComponent(issue.id)
       const label = cropName(crop, lang) + ' · ' + (rate.target?.[lang] || issueName(issue, lang))
       item.matches.set(path + label, { label, path, pair })
@@ -54,7 +55,7 @@ export function PackDirectory({ query, category, cropId, issueId }: {
     }
   }
   if (!items.size) return null
-  const sorted = Array.from(items).sort(([a], [b]) => Number(!!exampleFor(b)) - Number(!!exampleFor(a)))
+  const sorted = Array.from(items).sort(([,a], [,b]) => Number(!!b.example) - Number(!!a.example))
   return (
     <section className={styles.album} data-pack-directory>
       <h2><BookOpen size={22} /> {s.album} <small>{items.size}</small></h2>
@@ -62,7 +63,7 @@ export function PackDirectory({ query, category, cropId, issueId }: {
       <div className={styles.cards}>
         {sorted.map(([name, item]) => (
           <article className={styles.card} key={name}>
-            <PackPhoto formulation={name} />
+            <PackPhoto formulation={name} example={item.example} />
             <span>{t[item.kind]}</span>
             <h3>{name}</h3>
             <Enquire compact start={{

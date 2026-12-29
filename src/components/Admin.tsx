@@ -16,7 +16,7 @@ import { EditForm, Fields, rapid } from './Editor'
 function AdminIssuePhoto({ issue, c }: { issue: Catalog['issues'][number]; c: Catalog }) {
   const ref = c.crop_issues
     .filter((row) => row.issue_id === issue.id)
-    .flatMap((u) => references(issue, u.crop_id))[0]
+    .flatMap((u) => references(c, issue, u.crop_id))[0]
   const url = issue.image_url || ref?.url
   return url ? (
     <Photo src={issue.image_url || smallPhoto(url)} backup={url} alt={issue.name} />
@@ -35,6 +35,19 @@ export function Admin() {
     [editor, edit] = useState<Editor>(),
     [query, search] = useState(''),
     [stock, filter] = useState('All')
+  const [typing, setTyping] = useState(false)
+  const stale = !local && !!data && (c.revision ?? 0) > (data.revision ?? 0)
+  // Hold the editing snapshot steady. A product form maps checkboxes by row index.
+  useEffect(() => {
+    if (!stale || busy || editor || typing) return
+    let active = true
+    readCatalog(database()).then(next => {
+      if (active) show(next)
+    }).catch(err => {
+      if (active) warn(errorMessage(err))
+    })
+    return () => { active = false }
+  }, [stale, busy, editor, typing, c.revision])
   useEffect(() => {
     if (local) return
     const db = database()
@@ -46,6 +59,7 @@ export function Admin() {
         show(undefined)
         list([])
         edit(undefined)
+        setTyping(false)
         signedOut = true
       } else if (event === 'SIGNED_IN') signedOut = false
     })
@@ -91,16 +105,29 @@ export function Admin() {
       wait(false)
     }
   }
-  async function commit(save: () => Promise<Catalog>) {
+  async function commit(save: () => Promise<Catalog | undefined>, draft = false) {
     wait(true)
     warn('')
     try {
       const updated = await save()
-      if (local) saveLocal(updated)
-      else router.refresh()
-      show(updated)
+      if (updated && local) {
+        saveLocal(updated)
+        show(updated)
+        notify(label('Changes saved'))
+      } else {
+        // The write has committed. A dropped connection during the readback
+        // must not prompt a second insert with a new product ID.
+        router.refresh()
+        notify(label(draft ? 'Saved to Supabase as a private draft' : 'Saved to Supabase'))
+        try {
+          const next = await readCatalog(database())
+          show(current => current ? next : undefined)
+        } catch {
+          warn(label('Saved. Reconnect to load the changes.'))
+        }
+      }
+      setTyping(false)
       edit(undefined)
-      notify(label('Changes saved'))
     } catch (err) {
       warn(errorMessage(err))
     } finally {
@@ -142,10 +169,14 @@ export function Admin() {
     e.preventDefault()
     const fields = new FormData(e.currentTarget)
     const target = editor || { kind: 'shop' as const, item: data.shop_settings[0] }
-    commit(() => saveEditor(local, data, target, fields))
+    commit(() => saveEditor(local, data, target, fields),
+      target.kind === 'product' && !fields.has('reviewed'))
   }
   function change(p: Product, change: FormData | boolean) {
-    commit(() => quickSave(local, data!, p, change))
+    const draft = !isCurrent(p) || (typeof change !== 'boolean' &&
+      (['brand_name','pack_size','cibrc_reg_no','manufacturer'] as const)
+        .some(key => String(change.get(key) ?? '').trim() !== p[key]))
+    commit(() => quickSave(local, data!, p, change), draft)
   }
   const contains = (v: string) => v.toLowerCase().includes(query.trim().toLowerCase())
   const filtered = data.products.filter(
@@ -184,6 +215,13 @@ export function Admin() {
           disabled.
         </p>
       )}
+      {!local && (
+        <p className="text-sm text-green-900" role="status">
+          {label(stale && (typing || editor)
+            ? 'New data available. Finish editing to refresh.'
+            : 'Supabase · Saved changes sync automatically. Only published products appear in the shop.')}
+        </p>
+      )}
       <div className="chips">
         {panels.map((s, i) => (
           <button
@@ -191,6 +229,7 @@ export function Admin() {
             aria-pressed={panel === i}
             onClick={() => {
               tab(i)
+              setTyping(false)
               search('')
               filter('All')
               warn('')
@@ -330,6 +369,7 @@ export function Admin() {
           {!filtered.length && <p>{label('No products found.')}</p>}
           {filtered.map((p) => (
             <form
+              onInput={e => { if ((e.target as HTMLInputElement).type !== 'checkbox') setTyping(true) }}
               key={p.id + JSON.stringify({ ...p, in_stock: undefined })}
               className="panel stack"
               onSubmit={(e) => {
@@ -420,6 +460,8 @@ export function Admin() {
           ))}
       {active && (
         <EditForm
+          key={active.kind === 'shop' ? JSON.stringify(active.item) : active.kind}
+          onInput={() => setTyping(true)}
           c={data}
           editor={active}
           submit={save}
@@ -431,6 +473,7 @@ export function Admin() {
               ? undefined
               : () => {
                   edit(undefined)
+                  setTyping(false)
                   warn('')
                 }
           }

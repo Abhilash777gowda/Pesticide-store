@@ -60,6 +60,7 @@ export function EditForm({
   c,
   busy,
   submit,
+  onInput,
   close,
   local,
   error,
@@ -68,6 +69,7 @@ export function EditForm({
   c: Catalog
   busy: boolean
   submit: (e: FormEvent<HTMLFormElement>) => void
+  onInput: () => void
   close?: () => void
   local: boolean
   error: string
@@ -83,7 +85,7 @@ export function EditForm({
     return () => el.close()
   }, [])
   const form = (
-    <form className="stack" onSubmit={submit}>
+    <form className="stack" onInput={onInput} onSubmit={submit}>
       <div className="row">
         <h2>{label(e.kind === 'shop' ? 'Shop settings' : (e.item ? 'Edit ' : 'Add ') + e.kind)}</h2>
         {close && (

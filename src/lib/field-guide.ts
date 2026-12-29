@@ -1,10 +1,9 @@
-import type { Crop, Issue, Language } from '../types/agro'
-import entries from '../data/field-guides.json'
-import care from '../data/crop-care.json'
-import limits from '../data/target-limits.json'
+import type { Catalog, Crop, Issue, Language } from '../types/agro'
+import type { Reference } from './references'
 
 type Text = Record<Language, string>
 export type Rate = {
+  example?: { id: string; brand: string }
   formulation: string
   target: Text | null
   method: 'spray' | 'litre' | 'litre100' | 'seed' | 'seed10' | 'tuber' | 'granule' | 'weed' | 'drench'
@@ -19,7 +18,12 @@ export type Rate = {
   source: string
   reference: string
 }
-type Guide = {
+export type Guide = {
+  cause: Text
+  prevention: Text
+  limit?: Text
+  symptoms?: Text
+  photos: Reference[]
   cropName: string
   issueName: string
   type: Issue['type']
@@ -28,16 +32,11 @@ type Guide = {
   guide: string
   rates: Rate[]
 }
-const guidance: Record<string, { cause: Text; prevention: Text }> = care
-const cautions: Record<string, Text> = limits
-const guides = entries as Record<string, Guide>
-
-// The same symptom, ingredient or issue ID may have different uses on another crop.
-export function fieldGuide(crop: Crop, issue: Issue) {
-  const key = crop.crop_id + '/' + issue.id
-  const row = guides[key]
+// A renamed crop or issue must not inherit older reference treatments.
+export function fieldGuide(c: Catalog, crop: Crop, issue: Issue) {
+  const row = c.crop_issues.find(p => p.crop_id === crop.crop_id && p.issue_id === issue.id)?.guide
   if (row?.cropName === crop.name_en && row.issueName === issue.name && row.type === issue.type)
-    return { ...row, ...guidance[key], limit: cautions[key] as Text | undefined }
+    return row
 }
 
 export const isSeed = (r: Rate) => ['seed', 'seed10', 'tuber'].includes(r.method)

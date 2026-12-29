@@ -2,7 +2,6 @@ import {
   cropName, issueName, matches, packs, restricted, restriction,
   type Catalog, type Crop, type Issue, type Language, type Pair, type Product,
 } from '../types/agro'
-import examples from '../data/pack-examples.json'
 import copy from '../locales/enquiry.json'
 import { fieldGuide, type Rate } from './field-guide'
 
@@ -20,8 +19,7 @@ export function labelFor(product: Product) {
   return [product.brand_name, product.active_ingredient].filter(Boolean).join(' · ')
 }
 
-export function referenceLabel(formulation: string) {
-  const example = examples[formulation as keyof typeof examples]
+export function referenceLabel({ formulation, example }: Rate) {
   return [example?.brand, formulation].filter(Boolean).join(' · ')
 }
 
@@ -42,7 +40,7 @@ export function findTopics(c: Catalog, start: EnquiryStart) {
     const crop = c.crops.find(x => x.crop_id === pair.crop_id)
     const issue = c.issues.find(x => x.id === pair.issue_id)
     if (!crop || !issue) return []
-    if (start.reference && !fieldGuide(crop, issue)?.rates.some(r =>
+    if (start.reference && !fieldGuide(c, crop, issue)?.rates.some(r =>
       r.formulation === start.reference && (!start.target || r.target?.en === start.target)
     )) return []
     return [{ crop, issue }]
@@ -70,7 +68,7 @@ export function enquiryMessage({ lang, shop, crop, issue, product, rate, custom,
   if (custom !== undefined && (!custom.trim() || restriction(custom))) return ''
   const bilingual = (local: string, english: string) =>
     local === english ? local : local + ' (' + english + ')'
-  const item = product ? labelFor(product) : rate ? referenceLabel(rate.formulation) : custom?.trim()
+  const item = product ? labelFor(product) : rate ? referenceLabel(rate) : custom?.trim()
   return [
     s.greeting + ' ' + shop + '!',
     '*' + s.subject + '*',

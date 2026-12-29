@@ -46,6 +46,7 @@ import {
   packs,
   phoneDigits,
 } from '@/types/agro'
+import { useCatalogSync } from './useCatalogSync'
 import { PickupDrawer } from './PickupDrawer'
 import { ContactEmail } from './ContactEmail'
 import { kannadaName, printedShop, shopLocation } from '@/lib/shop'
@@ -104,6 +105,7 @@ export function Store({
   local: boolean
   children: ReactNode
 }) {
+  useCatalogSync(local ? undefined : initial.revision)
   const [draft, startEnquiry] = useState<EnquiryStart>()
   const enquiryDefaults = useRef<EnquiryStart>({})
   const [lang, setLanguage] = useState<Language>('kn'),
@@ -119,7 +121,14 @@ export function Store({
     timer.current = setTimeout(() => show({ msg: '', error: false }), 3800)
   }
   const t = { en, kn, hi }[lang]
-  const c = useMemo(() => visibleCatalog(edits || initial, local), [edits, initial, local])
+  const [expiry, tick] = useState(0)
+  const c = useMemo(() => visibleCatalog(edits || initial, local), [edits, initial, local, expiry])
+  useEffect(() => {
+    if (local || !c.products.length) return
+    const ends = Math.min(...c.products.map(p => Date.parse(p.verified_at!) + 90 * 86400000))
+    const timeout = setTimeout(() => tick(x => x + 1), Math.min(2147483647, Math.max(1, ends - Date.now())))
+    return () => clearTimeout(timeout)
+  }, [c, local])
   const shop = c.shop_settings[0],
     whatsappNumber = phoneDigits(
       shop.whatsapp_number || process.env.NEXT_PUBLIC_WHATSAPP_NUMBER || '',
@@ -154,6 +163,11 @@ export function Store({
             localStorage.setItem('preview-v1', JSON.stringify(previous))
             localStorage.setItem('contact-defaults-v2', '1')
           }
+          // Preview data saved by older versions did not include guides.
+          previous.crop_issues = previous.crop_issues.map(pair => ({
+            ...pair, guide: pair.guide ?? initial.crop_issues.find(p =>
+              p.crop_id === pair.crop_id && p.issue_id === pair.issue_id)?.guide,
+          }))
           setEdits(previous)
         }
       }
@@ -229,7 +243,7 @@ export function Store({
       }}
     >
       <Navbar />
-      <main>{children}</main>
+      <main data-catalog-revision={c.revision}>{children}</main>
       <Footer />
       {opened && <PickupDrawer />}
       {draft && <EnquiryDialog start={draft} close={() => startEnquiry(undefined)} />}

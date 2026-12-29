@@ -1,6 +1,5 @@
 import cache from '../data/issue-cache.json'
-import directory from '../data/issue-photos.json'
-import { type Issue, type Language, issueName } from '../types/agro'
+import { type Catalog, type Issue, type Language, issueName } from '../types/agro'
 
 export type Reference = {
   url: string
@@ -13,15 +12,14 @@ export type Reference = {
   terms: string
   crops: string[]
 }
-const sources: Record<string, { name: string; items: Reference[] }> = directory
-export function references(issue: Issue, cropId: string) {
-  const group = sources[issue.id]
-  // Do not attach a historic photo to a renamed issue or a newly linked crop.
-  if (!group || group.name !== issue.name) return []
-  return group.items.filter((p) => p.crops.includes(cropId))
+export function references(c: Catalog, issue: Issue, cropId: string) {
+  const row = c.crop_issues.find(p => p.crop_id === cropId && p.issue_id === issue.id)?.guide
+  if (!row || row.issueName !== issue.name || row.type !== issue.type ||
+      !c.crops.some(crop => crop.crop_id === cropId && crop.name_en === row.cropName)) return []
+  return row.photos.filter(p => p.crops.includes(cropId))
 }
-export function examplePictures(issue: Issue, cropId: string) {
-  if (!issue.image_url) return references(issue, cropId)
+export function examplePictures(c: Catalog, issue: Issue, cropId: string) {
+  if (!issue.image_url) return references(c, issue, cropId)
   const supplied: Reference = {
     url: issue.image_url,
     crops: [cropId],

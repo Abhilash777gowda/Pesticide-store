@@ -1,5 +1,6 @@
 import { test } from 'node:test'
 import assert from 'node:assert/strict'
+import { withGuides } from '../src/lib/guide-seed'
 import { normalize } from '../src/lib/master'
 import { canScale, fieldGuide, perTank, type Rate } from '../src/lib/field-guide'
 import entries from '../src/data/field-guides.json'
@@ -8,7 +9,7 @@ import packs from '../src/data/pack-examples.json'
 import sources from '../scripts/pack-sources.json'
 import { restriction } from '../src/types/agro'
 
-const catalog = normalize()
+const catalog = withGuides(normalize())
 const pairs = catalog.crop_issues.map(p => ({
   crop: catalog.crops.find(c => c.crop_id === p.crop_id)!,
   issue: catalog.issues.find(i => i.id === p.issue_id)!,
@@ -18,7 +19,7 @@ test('every catalog pairing has localized signs, action, and a field source', ()
   assert.equal(pairs.length, Object.keys(entries).length)
   assert.deepEqual(Object.keys(care).sort(), Object.keys(entries).sort())
   for (const { crop, issue } of pairs) {
-    const g = fieldGuide(crop, issue)
+    const g = fieldGuide(catalog, crop, issue)
     assert.ok(g, crop.crop_id + ' / ' + issue.name)
     assert.equal(new URL(g.guide).protocol, 'https:')
     for (const l of ['en', 'kn', 'hi'] as const) {
@@ -36,14 +37,14 @@ test('every catalog pairing has localized signs, action, and a field source', ()
 
 test('no carryover after an edit, cross-crop mapping, or type change', () => {
   const { crop, issue } = pairs[0]
-  assert.ok(fieldGuide(crop, issue))
-  assert.equal(fieldGuide({ ...crop, name_en: 'Other' }, issue), undefined)
-  assert.equal(fieldGuide({ ...crop, crop_id: 'new_crop' }, issue), undefined)
-  assert.equal(fieldGuide(crop, { ...issue, name: 'Other' }), undefined)
-  assert.equal(fieldGuide(crop, { ...issue, type: 'Viral' }), undefined)
+  assert.ok(fieldGuide(catalog, crop, issue))
+  assert.equal(fieldGuide(catalog, { ...crop, name_en: 'Other' }, issue), undefined)
+  assert.equal(fieldGuide(catalog, { ...crop, crop_id: 'new_crop' }, issue), undefined)
+  assert.equal(fieldGuide(catalog, crop, { ...issue, name: 'Other' }), undefined)
+  assert.equal(fieldGuide(catalog, crop, { ...issue, type: 'Viral' }), undefined)
 })
 
-const rates = pairs.flatMap(({ crop, issue }) => fieldGuide(crop, issue)?.rates || [])
+const rates = pairs.flatMap(({ crop, issue }) => fieldGuide(catalog, crop, issue)?.rates || [])
 test('references, permitted units, positive quantities and waiting periods', () => {
   assert.ok(rates.length >= 62)
   for (const r of rates) {
@@ -66,7 +67,7 @@ test('references, permitted units, positive quantities and waiting periods', () 
 
 function treatment(key: string, index = 0): Rate {
   const p = pairs.find(({ crop, issue }) => crop.crop_id + '/' + issue.id === key)!
-  return fieldGuide(p.crop, p.issue)!.rates[index]
+  return fieldGuide(catalog, p.crop, p.issue)!.rates[index]
 }
 
 test('units and calibrated spray volumes, with no default for a variable dilution', () => {

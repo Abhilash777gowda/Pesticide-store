@@ -211,11 +211,12 @@ export function Doctor() {
     [cropId, pick] = useState(''),
     [issueId, set] = useState('')
   const crop = c.crops.find((x) => x.crop_id === cropId),
-    issue = c.issues.find((x) => x.id === issueId)
+    issue = c.crop_issues.some(p => p.crop_id === cropId && p.issue_id === issueId)
+      ? c.issues.find(x => x.id === issueId) : undefined
   const issues = c.crop_issues
     .filter((x) => x.crop_id === cropId)
     .map((x) => c.issues.find((i) => i.id === x.issue_id)!)
-  useEnquiryDefaults({ cropId, issueId })
+  useEnquiryDefaults({ cropId: crop?.crop_id, issueId: issue?.id })
   const step = crop ? (issue ? 2 : 1) : 0
   function go(n: number) {
     if (n === 0) pick('')

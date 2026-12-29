@@ -146,7 +146,7 @@ Leave both public Supabase values empty for an entirely local preview.
 ## 🗄️ Supabase Setup
 
 1. Create a Supabase project.
-2. Run `supabase/schema.sql` in the Supabase SQL Editor.
+2. Run `supabase/schema.sql` followed by `supabase/sync.sql` in the Supabase SQL Editor.
 3. Create an owner account in Supabase Auth.
 4. Add the account UUID to `private.shop_admins`:
 
@@ -163,14 +163,24 @@ Leave both public Supabase values empty for an entirely local preview.
    npm run seed
    ```
 
-   Alternatively, use the SQL Editor to run `supabase/catalog-seed.sql`.
+   Alternatively, run `supabase/catalog-seed.sql` and then `supabase/guide-seed.sql` in the SQL Editor.
 
 6. Add the public Supabase variables to `.env.local`.
 7. Restart the app and sign in through `/admin`.
 
 The database is protected with Row Level Security. Public users can read visible inventory and submit permitted pickup inquiries; catalog administration requires an authorized shop owner.
 
-See `supabase/schema.sql` for tables, policies, storage configuration, RPC functions, and data constraints.
+See `supabase/schema.sql` and `supabase/sync.sql` for the database configuration.
+
+**Upgrading an existing shop** — Back up the project first. If descriptions or the public contact email are missing, apply the current `supabase/schema.sql`. Run `supabase/sync.sql` and then `supabase/guide-seed.sql` before deploying this version. This adds the current guides to existing pairs, leaving owner changes, inventory, access and inquiries intact. Do not rerun the base catalog import to update an existing shop.
+
+### Automatic updates
+
+The connected shop saves directly to Supabase. Current shop details, crops, issue descriptions, product details, price, inventory, dosage and waiting periods are read together using `read_catalog()`. The guides table holds localized field information, photos and reference pack details per crop and issue. Uploaded pictures use Supabase Storage. Bundled thumbnails, illustrations and external image references keep their existing hosts. Preview JSON is only used in local mode and for imports.
+
+A successful transaction advances `catalog_revision`. Only this counter is added to the Realtime publication. Open storefronts fetch an updated anonymous snapshot when it changes. Visible tabs also check the counter every 20 seconds and when connectivity or focus returns. Editing forms keep their current choices until the owner finishes. No redeploy is required for catalog edits.
+
+Use **Admin → Inventory → Edit** to complete the pack and registration details and verify the label for every mapped use. Select the 90-day publication checkbox and save to list a verified product. Saving a draft or marking a product banned keeps it private. A stock toggle alone does not publish a draft.
 
 ---
 
@@ -236,7 +246,9 @@ src/
 
 supabase/
 ├── schema.sql
-└── catalog-seed.sql
+├── sync.sql
+├── catalog-seed.sql
+└── guide-seed.sql
 
 scripts/          # Seeding and image-cache utilities
 tests/            # Unit, database, guide, reference, and browser tests
