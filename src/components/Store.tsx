@@ -21,6 +21,7 @@ import {
   Menu,
   X,
   MapPin,
+  ChevronRight,
   Phone,
   Clock,
   ShieldCheck,
@@ -46,6 +47,8 @@ import {
   phoneDigits,
 } from '@/types/agro'
 import { PickupDrawer } from './PickupDrawer'
+import { kannadaName, printedShop, shopLocation } from '@/lib/shop'
+import shopText from '@/locales/shop.json'
 const EnquiryDialog = dynamic(() => import('./EnquiryDialog'), { ssr: false })
 type Context = {
   enquire: (start?: EnquiryStart) => void
@@ -240,10 +243,10 @@ export function Store({
 }
 export function Brand() {
   const { shop, lang } = useStore()
-  const bilingual = lang === 'kn' && shop.shop_name === 'Shree Hariyaladhamma Traders'
+  const bilingual = lang === 'kn' && shop.shop_name === printedShop.shop_name
   return (
     <Link className="brand" href="/">
-      <img alt="" width="41" height="41" src="/mark.svg" />
+      <img alt="" width="62" height="62" src="/hf-traders.webp" />
       <span>
         {shop.shop_name === 'KrishiCare' ? (
           <>
@@ -251,7 +254,7 @@ export function Brand() {
           </>
         ) : bilingual ? (
           <>
-            <b className="kannadaBrand">ಶ್ರೀ ಹರಿಯಾಲಧಮ್ಮ ಟ್ರೇಡರ್ಸ್</b>
+            <b className="kannadaBrand">{kannadaName}</b>
             <small lang="en">{shop.shop_name}</small>
           </>
         ) : (
@@ -299,7 +302,8 @@ export function Navbar() {
     <header>
       <div className="shopBar">
         <div className="wrap shopTools">
-          <div className="shopLocation" title={shop.address || undefined}>
+          <Link className="shopLocation" href="/shop" prefetch={false} title={shop.address || undefined}
+            aria-label={shopText[lang].menu + ' · ' + (isLocalAddress ? t.place : shop.address)}>
             <MapPin size={15} aria-hidden />
             {isLocalAddress ? (
               <>
@@ -312,7 +316,8 @@ export function Navbar() {
             ) : (
               <span className="otherAddress">{shop.address}</span>
             )}
-          </div>
+            <ChevronRight size={14} aria-hidden />
+          </Link>
           <LanguageToggle />
           <Link
             className="shopAdmin"
@@ -384,7 +389,9 @@ export function Navbar() {
   )
 }
 export function Footer() {
-  const { shop: s, t, whatsappNumber } = useStore()
+  const { shop: s, t, lang, whatsappNumber } = useStore()
+  const location = shopLocation(s, lang)
+  const labels = shopText[lang]
   return (
     <footer>
       <div className="wrap">
@@ -411,7 +418,7 @@ export function Footer() {
           <div>
             <p>
               <MapPin />
-              {s.address || t.missing}
+              {location.display || t.missing}
             </p>
             <p>
               <Clock />
@@ -423,13 +430,17 @@ export function Footer() {
                 {s.phone}
               </a>
             )}{' '}
-            {s.maps_url.startsWith('https://') && (
-              <a href={s.maps_url} rel="noreferrer" target="_blank">
-                {t.maps}
+            {location.url && (
+              <a href={location.url} rel="noreferrer" target="_blank">
+                <MapPin />{labels.open}
               </a>
             )}
           </div>
           <div>
+            <Link href="/shop" className="footerAddress" prefetch={false}>
+              <img src="/shop-address.svg" alt={labels.qr} width="111" height="111" loading="lazy" />
+              <span>{labels.scan}<small>{labels.shop} →</small></span>
+            </Link>
             <Link href="/safety">
               <ShieldCheck />
               CIBRC · {t.safety}

@@ -255,3 +255,68 @@
     font-size: 10px;
   }
 }
+
+/* Shop sign and address */
+.shopLocation { min-height: 40px; }
+.shopLocation:hover { color: #ffdf89; }
+.nav:has(.actions) .brand img, footer .brand img {
+  display: block;
+  width: 62px;
+  height: auto;
+  flex: none;
+  object-fit: contain;
+}
+footer .brand img { width: 70px; padding: 3px; }
+.foot .footerAddress { gap: 14px; margin-bottom: 20px; font-size: 15px; font-weight: 630; }
+.footerAddress img { width: 111px; height: 111px; flex: none; border-radius: 8px; }
+.footerAddress small { display: block; margin-top: 5px; color: #ffe18a; }
+.shopStrip, .shopStrip strong {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.shopStrip {
+  background: #fffbeb;
+  border: 1px solid #ebdfb6;
+  border-radius: 14px;
+  padding: 12px 18px;
+  margin: -16px 0 28px;
+  font-size: 14px;
+  font-weight: 550;
+  color: #455732;
+}
+.shopStrip strong {
+  color: #14532d;
+  margin-left: auto;
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 1.5;
+}
+.shopStrip:hover { border-color: #b79537; background: #fff7d8; }
+@media (max-width: 1160px) {
+  .nav:has(.actions) .brand img { width: 50px; }
+  .nav .kannadaBrand { font-size: 16px; }
+}
+@media (max-width: 850px) {
+  .shopStrip { margin-top: -10px; margin-bottom: 20px; }
+  .shopStrip strong { gap: 6px; }
+}
+@media (max-width: 680px) {
+  .nav:has(.actions) .brand img { width: 44px; }
+  .nav .kannadaBrand { font-size: clamp(13px,3.45vw,17px); }
+  .shopStrip { padding: 10px 12px; margin-bottom: 19px; }
+  .shopStrip > span, .shopStrip > svg { display: none; }
+  .shopStrip strong { width: 100%; gap: 9px; font-size: 14px; }
+  .shopStrip strong svg:last-child { margin-left: auto; }
+}
+@media (max-width: 390px) {
+  .nav:has(.actions) .brand img { width: 38px; }
+  .shopLocation { gap: 2px; }
+  .shopLocation svg:last-child { display: none; }
+}
+@media (max-width: 359px) {
+  .nav:has(.actions) .brand img { width: 35px; }
+  .nav .kannadaBrand + small { display: none; }
+  .nav .brand span:not(:has(em)) { font-size: 13px; }
+  .shopTools { gap: 4px; }
+}

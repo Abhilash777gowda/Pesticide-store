@@ -29,6 +29,7 @@ import { useEnquiryDefaults, useStore } from './Store'
 import { Enquire, ShopPrompt } from './Enquire'
 import enquiry from '@/locales/enquiry.json'
 import { FieldGuide } from './FieldGuide'
+import { ShopStrip } from './ShopStrip'
 import fieldText from '@/locales/field.json'
 import { IssueCard } from './IssueCard'
 import { Photo } from './Photo'
@@ -248,6 +249,7 @@ export function Doctor() {
           </ol>
         </div>
       </section>
+      {!crop && <ShopStrip />}
       {!crop ? (
         <CropList
           select={(x) => {

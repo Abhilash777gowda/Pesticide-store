@@ -13,6 +13,15 @@ if (
     return r
   }
 
+  const shop = await (await get('/shop')).text()
+  for (const item of ['hf-traders.webp', 'shop-address.svg', 'data-directions', '571426'])
+    assert.ok(shop.includes(item), 'Public shop page missing ' + item)
+  for (const asset of ['hf-icon.png', 'hf-traders.webp', 'agri-drone.webp', 'shop-address.svg']) {
+    const img = await get('/' + asset)
+    assert.match(img.headers.get('content-type') || '', /^image\//)
+    assert.ok((await img.arrayBuffer()).byteLength > 500)
+  }
+  console.log('Verified public shop, logo, directions and address QR code')
   const packs = JSON.parse(await readFile('src/data/pack-examples.json', 'utf8'))
   const expected = Object.values(packs).map(p => p.id)
   const html = await (await get('/products')).text()

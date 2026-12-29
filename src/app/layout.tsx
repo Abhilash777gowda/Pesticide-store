@@ -14,7 +14,7 @@ export async function generateMetadata(): Promise<Metadata> {
     title: { default: 'ಬೆಳೆ ವೈದ್ಯ · Crop Doctor | ' + shop, template: '%s | ' + shop },
     description:
       'ಕರ್ನಾಟಕದ ರೈತರಿಗೆ ಬೆಳೆ, ಕೀಟ ಮತ್ತು ರೋಗಗಳ ಚಿತ್ರ ಮಾರ್ಗದರ್ಶಿ. Explore crops, calculate tank quantities and request pickup in K.R. Pet, Mandya, Karnataka.',
-    icons: { icon: '/mark.svg' },
+    icons: { icon: { url: '/hf-icon.png', type: 'image/png', sizes: '64x64' } },
     robots: live ? undefined : { index: false, follow: false },
     metadataBase: process.env.NEXT_PUBLIC_SITE_URL
       ? new URL(process.env.NEXT_PUBLIC_SITE_URL)

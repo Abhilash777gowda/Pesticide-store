@@ -1,0 +1,142 @@
+.main { padding: 24px 0 56px; }
+.layout {
+  margin-top: 17px;
+  display: grid;
+  grid-template-columns: minmax(0, 1.85fr) minmax(340px, 1fr);
+  grid-template-areas: "sign visit" "services visit" "call visit";
+  gap: 18px 22px;
+  align-items: start;
+  overflow-wrap: anywhere;
+}
+.sign, .visit, .services {
+  background: #fff;
+  border: 1px solid #d7e6da;
+  border-radius: 20px;
+  overflow: hidden;
+}
+.sign {
+  grid-area: sign;
+  align-self: stretch;
+  display: flex;
+  align-items: center;
+  gap: clamp(14px, 2vw, 28px);
+  padding: 20px 4%;
+  background: linear-gradient(135deg,#10462c 0% 5%,#ffcf50 5% 6%,transparent 6% 94%,#ffcf50 94% 95%,#10462c 95%),linear-gradient(110deg,#fffdf5,#fff,#eff8ef);
+}
+.sign img { width: min(23%,140px); flex: none; }
+.sign h1 { font-size: clamp(24px,2.4vw,36px); color: #0e4025; }
+.sign p {
+  color: #14532d;
+  font-size: clamp(17px,1.8vw,24px);
+  font-weight: 710;
+  line-height: 1.3;
+  margin: 3px 0 10px;
+}
+.sign span { color: #65521d; font-size: 14px; }
+.visit {
+  grid-area: visit;
+  align-self: stretch;
+  padding: clamp(19px,2vw,28px);
+  box-shadow: 0 5px 18px #12391a08;
+}
+.visit h2, .hours, .buttons, .scan, .scan a, .call, .call a {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+}
+.visit h2 { color: #134929; font-size: 22px; }
+.visit address { margin-top: 15px; font-weight: 600; font-size: 17px; font-style: normal; line-height: 1.7; user-select: all; }
+.visit p { margin-top: 7px; font-size: 14px; color: #506459; }
+.hours { margin-top: 12px; font-size: 14px; font-weight: 550; color: #335843; }
+.buttons { margin: 18px 0 22px; }
+.buttons > a { flex: 1; min-width: 0; padding-inline: 10px; text-align: center; }
+.buttons > button { padding: 0; width: 46px; flex: none; }
+.scan {
+  flex-direction: column;
+  border-top: 1px dashed #bcd3bf;
+  padding-top: 12px;
+  text-align: center;
+  gap: 3px;
+}
+.scan img { width: min(222px, 100%); height: auto; }
+.scan strong { font-size: 16px; line-height: 1.5; }
+.scan a { color: #12643e; min-height: 40px; font-size: 14px; font-weight: 600; }
+.scan a:hover { text-decoration: underline; }
+.services { grid-area: services; align-self: stretch; }
+.field {
+  background: linear-gradient(90deg,#07331efa,#0d4129e0 33%,#0d412900 63%),url('/agri-drone.webp') center 45% / cover no-repeat;
+  padding: 26px 4%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  min-height: 172px;
+}
+.field h2 { color: #ffdd78; font-size: clamp(20px,1.8vw,26px); max-width: 49%; }
+.field p { margin-top: 6px; font-size: 15px; max-width: 44%; color: #fff; line-height: 1.65; }
+.services > h2 { font-size: 19px; margin: 20px 4% 13px; }
+.services ul { display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); padding: 0 4% 24px; }
+.services li { padding-inline: 16px; }
+.services li:first-child { padding-left: 0; }
+.services li:last-child { padding-right: 0; }
+.services li + li { border-left: 1px solid #e0e9de; }
+.services li svg { color: #237048; margin-bottom: 10px; }
+.services h3 { font-size: 16px; }
+.services li p { font-size: 14px; margin-top: 5px; color: #516156; }
+.call {
+  grid-area: call;
+  background: #10412a;
+  color: white;
+  border-bottom: 4px solid #f3c74e;
+  border-radius: 15px;
+  justify-content: space-evenly;
+  flex-wrap: wrap;
+  gap: 0 12px;
+  padding: 9px 14px;
+  align-self: stretch;
+}
+.call span { color: #ffe28d; font-weight: 650; }
+.call a { min-height: 44px; font-size: clamp(16px,1.6vw,21px); font-weight: 670; white-space: nowrap; }
+.call a:hover { text-decoration: underline; }
+@media (max-width: 940px) {
+  .layout { gap: 15px; grid-template-columns: minmax(0,1.5fr) minmax(300px,1fr); }
+  .field { background-position: 70% center; }
+  .field p { font-size: 14px; }
+  .services li { padding-inline: 8px; }
+  .call span { width: 100%; text-align: center; }
+}
+@media (max-width: 780px) {
+  .main { padding: 16px 0 32px; }
+  .layout {
+    grid-template-columns: minmax(0,1fr);
+    grid-template-areas: "sign" "visit" "call" "services";
+    max-width: 560px;
+    margin: 12px auto 0;
+  }
+  .sign { padding: 18px 14px; gap: 12px; }
+  .sign h1 { font-size: clamp(16px,4.8vw,23px); }
+  .sign img { width: 23%; }
+  .sign p { font-size: clamp(14px,3.8vw,18px); margin: 4px 0; }
+  .sign span { font-size: 12px; }
+  .visit h2 { font-size: 20px; }
+  .visit address { font-size: 16px; margin-top: 10px; }
+  .scan img { width: 185px; }
+  .visit { padding: 19px 18px 12px; }
+  .buttons { margin: 14px 0; }
+  .call { padding: 10px 7px 6px; }
+  .call a { gap: 5px; font-size: clamp(14px,4vw,17px); }
+  .services ul { grid-template-columns: minmax(0,1fr); padding: 0 18px 19px; gap: 14px; }
+  .services li { display: grid; padding: 0; grid-template-columns: 28px 1fr; gap: 0 8px; }
+  .services li svg { grid-row: 1 / 3; }
+  .services li + li { border: 0; }
+  .services > h2 { margin: 20px 18px 17px; }
+  .field { padding: 18px; min-height: 154px; }
+}
+@media (max-width: 480px) {
+  .field { background: linear-gradient(0deg,#0a3924 40%,transparent 67%),url('/agri-drone.webp') 95% top / auto 62% no-repeat,#0a3924; padding-top: 125px; }
+  .field h2, .field p { max-width: none; }
+  .buttons > a { font-size: 13px; }
+}
+@media print {
+  .main > a, .buttons, .scan a { display: none; }
+  .layout { break-inside: avoid; }
+}
