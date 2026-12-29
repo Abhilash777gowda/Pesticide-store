@@ -374,7 +374,7 @@ const pw = require('playwright'),
     await page.locator('.adminItem').first().waitFor()
     assert.equal(await deletePreview.count(), 0)
     await click('Issues')
-    await page.getByText('Test issue', { exact: true }).waitFor()
+    await page.getByText('Test issue · Fungal', { exact: true }).waitFor()
     assert.equal(await page.locator('.deleteAction').count(), 0)
     await go('/crops')
     await page.locator('.search input').fill('Sample crop')
