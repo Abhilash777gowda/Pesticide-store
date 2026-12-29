@@ -2,6 +2,7 @@
 import { ArrowLeft, Clock, Copy, Download, Leaf, MapPin, Navigation, Phone, ShieldCheck, Wheat } from 'lucide-react'
 import Link from 'next/link'
 import { useStore } from './Store'
+import { ContactEmail } from './ContactEmail'
 import { contactNumbers, kannadaName, printedShop, shopLocation } from '@/lib/shop'
 import copy from '@/locales/shop.json'
 import styles from './ShopPage.module.css'
@@ -38,6 +39,7 @@ export function ShopPage() {
           <address>{display || t.missing}</address>
           {display !== address && <p lang="en">{address}</p>}
           {hours && <div className={styles.hours}><Clock size={17} />{hours}</div>}
+          <ContactEmail email={shop.contact_email} className={styles.email} />
           <div className={styles.buttons}>
             {url && <a href={url} className="btn" rel="noreferrer" target="_blank" data-directions>
               <Navigation size={18} />{s.open}

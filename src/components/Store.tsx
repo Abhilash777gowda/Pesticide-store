@@ -47,6 +47,7 @@ import {
   phoneDigits,
 } from '@/types/agro'
 import { PickupDrawer } from './PickupDrawer'
+import { ContactEmail } from './ContactEmail'
 import { kannadaName, printedShop, shopLocation } from '@/lib/shop'
 import shopText from '@/locales/shop.json'
 const EnquiryDialog = dynamic(() => import('./EnquiryDialog'), { ssr: false })
@@ -410,6 +411,7 @@ export function Footer() {
                 {whatsappNumber.slice(7)}
               </a>
             )}
+            <ContactEmail email={s.contact_email} className="mt-2 text-green-100" />
             <p>
               {t.license} · {s.license_number || t.missing}
             </p>

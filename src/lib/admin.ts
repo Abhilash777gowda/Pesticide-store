@@ -32,6 +32,7 @@ const settings = z.object({
   ),
   phone: text.refine((v) => !v || /^\+?[\d -]{10,18}$/.test(v), 'Check the phone number.'),
   whatsapp_number: optionalPhone,
+  contact_email: z.string().trim().max(254).email('Enter a valid contact email.').or(z.literal('')),
   address: z.string().trim().max(400),
   maps_url: z
     .string()

@@ -82,6 +82,7 @@ export type Shop = {
   gstin: string
   phone: string
   whatsapp_number: string
+  contact_email?: string
   address: string
   maps_url: string
   opening_hours: string
@@ -114,6 +115,7 @@ export const blankShop: Shop = {
   gstin: '',
   phone: '',
   whatsapp_number: '919591312101',
+  contact_email: '',
   address: '',
   maps_url: '',
   opening_hours: '',

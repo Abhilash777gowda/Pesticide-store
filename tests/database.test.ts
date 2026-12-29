@@ -19,6 +19,9 @@ create table storage.objects(bucket_id text);`)
     const snapshot = readFileSync('supabase/catalog-seed.sql', 'utf8')
     assert.deepEqual(JSON.parse(snapshot.split('$catalog$')[1]), c)
     await db.exec(snapshot)
+    const legacy = structuredClone(c)
+    delete legacy.shop_settings[0].contact_email
+    await db.query('select seed_catalog($1::jsonb)', [JSON.stringify(legacy)])
     const count = async (table: string) =>
       (await db.query<{ n: number }>('select count(*)::int as n from ' + table)).rows[0].n
     await seed()
@@ -56,6 +59,7 @@ insert into private.shop_admins select id from auth.users; set role authenticate
       JSON.stringify({ ...p, description: 'Description two' }),
       JSON.stringify([c.issue_products[0]]),
     ])
+    await db.exec("update shop_settings set contact_email='contact@example.org' where id=1")
     await db.exec("update crops set description='Rice plant' where crop_id='paddy_rice'")
     await db.query('select save_issue($1::jsonb,$2::text[])', [
       JSON.stringify(c.issues[0]),
@@ -72,8 +76,8 @@ insert into private.shop_admins select id from auth.users; set role authenticate
       [{ description: 'Rice plant' }],
     )
     assert.deepEqual(
-      (await db.query('select owner_name,whatsapp_number from shop_settings')).rows,
-      [{ owner_name: 'Santhosh', whatsapp_number: '919591312101' }],
+      (await db.query('select owner_name,whatsapp_number,contact_email from shop_settings')).rows,
+      [{ owner_name: 'Santhosh', whatsapp_number: '919591312101', contact_email: 'contact@example.org' }],
     )
     assert.equal(await count('products'), 1)
     assert.equal(await count('issue_products'), 1)

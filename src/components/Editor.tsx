@@ -1,6 +1,7 @@
 'use client'
 import { useEffect, useRef, useState, type FormEvent } from 'react'
 import { adminCopy } from '@/lib/admin-copy'
+import shopCopy from '@/locales/shop.json'
 import { cropSearchText, searchTerm } from '@/lib/crop-search'
 import { cropName, issueName } from '@/types/agro'
 import { useStore } from './Store'
@@ -107,6 +108,14 @@ export function EditForm({
               'opening_hours',
             ]}
           />
+        )}
+        {e.kind === 'shop' && (
+          <label>
+            {shopCopy[lang].contactEmail}
+            <input name="contact_email" type="email" maxLength={254} autoComplete="off"
+              defaultValue={e.item?.contact_email ?? ''} aria-describedby="contact-email-hint" />
+            <small id="contact-email-hint" className="font-normal">{shopCopy[lang].contactHint}</small>
+          </label>
         )}
         {e.kind === 'crop' && (
           <>

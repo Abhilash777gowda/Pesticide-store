@@ -23,7 +23,9 @@
     "copied": "ವಿಳಾಸ ನಕಲಿಸಲಾಗಿದೆ",
     "manual": "ವಿಳಾಸವನ್ನು ಆಯ್ಕೆ ಮಾಡಿ ನಕಲಿಸಿ",
     "local": "ಅಂಗಡಿ ಸಂಖ್ಯೆ 3, ಎಪಿಎಂಸಿ ಕಟ್ಟಡ, ಮೈಸೂರು–ಚನ್ನರಾಯಪಟ್ಟಣ ರಸ್ತೆ, ಕೆ.ಆರ್. ಪೇಟೆ, ಮಂಡ್ಯ, ಕರ್ನಾಟಕ 571426",
-    "everyDay": "ಪ್ರತಿದಿನ"
+    "everyDay": "ಪ್ರತಿದಿನ",
+    "contactEmail": "ಗ್ರಾಹಕರ ಸಂಪರ್ಕ ಇಮೇಲ್",
+    "contactHint": "ಇದು ಗ್ರಾಹಕರಿಗೆ ಕಾಣಿಸುತ್ತದೆ. ಈ ವಿಳಾಸ ಬದಲಿಸಿದರೂ ಅಡ್ಮಿನ್ ಲಾಗಿನ್ ಬದಲಾಗುವುದಿಲ್ಲ."
   },
   "en": {
     "shop": "Shop details",
@@ -49,7 +51,9 @@
     "copied": "Address copied",
     "manual": "Select the address to copy it",
     "local": "Shop No. 3, APMC Building, Mysore Channarayapatna Road, Krishnarajpet, Mandya, Karnataka 571426",
-    "everyDay": "Every day"
+    "everyDay": "Every day",
+    "contactEmail": "Public contact email",
+    "contactHint": "Shown to customers. Editing this address leaves your admin login unchanged."
   },
   "hi": {
     "shop": "दुकान की जानकारी",
@@ -75,6 +79,8 @@
     "copied": "पता कॉपी हुआ",
     "manual": "पता चुन कर कॉपी करें",
     "local": "दुकान नं. 3, एपीएमसी भवन, मैसूर–चन्नरायपट्टण रोड, कृष्णराजपेट, मांड्या, कर्नाटक 571426",
-    "everyDay": "हर दिन"
+    "everyDay": "हर दिन",
+    "contactEmail": "सार्वजनिक संपर्क ईमेल",
+    "contactHint": "यह ग्राहकों को दिखाई देगा। इसे बदलने से एडमिन लॉगिन नहीं बदलेगा।"
   }
 }

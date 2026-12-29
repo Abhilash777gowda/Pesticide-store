@@ -64,6 +64,8 @@ create table if not exists public.inquiries(
 -- Safe upgrades from the first KrishiCare release. Preserve existing photos and shop edits.
 alter table public.crops add column if not exists description text not null default '' check (char_length(description)<=1200);
 alter table public.products add column if not exists description text not null default '' check (char_length(description)<=1200);
+-- This address is for customer enquiries only. Admin access is linked to an Auth user ID.
+alter table public.shop_settings add column if not exists contact_email text not null default '' check (char_length(contact_email)<=254);
 alter table public.shop_settings alter column owner_name set default 'Santhosh';
 alter table public.shop_settings alter column whatsapp_number set default '919591312101';
 update public.shop_settings set owner_name='Santhosh' where id=1 and trim(owner_name)='';
@@ -155,7 +157,11 @@ begin
  perform pg_advisory_xact_lock(784268);
  insert into public.crops(id,crop_id,name_en,name_kn,name_hi,category,image_url,sort_order,description)
  select id,crop_id,name_en,name_kn,name_hi,category,image_url,sort_order,coalesce(description,'') from jsonb_populate_recordset(null::public.crops,payload->'crops') on conflict do nothing;
- foreach t in array array['issues','crop_issues','shop_settings'] loop
+ -- Older catalogues have no public email. Preserve existing settings on all imports.
+ insert into public.shop_settings(id,shop_name,owner_name,license_number,gstin,phone,whatsapp_number,address,maps_url,opening_hours,contact_email)
+ select id,shop_name,owner_name,license_number,gstin,phone,whatsapp_number,address,maps_url,opening_hours,coalesce(contact_email,'')
+ from jsonb_populate_recordset(null::public.shop_settings,payload->'shop_settings') on conflict do nothing;
+ foreach t in array array['issues','crop_issues'] loop
  execute format('insert into public.%I select * from jsonb_populate_recordset(null::public.%I,$1) on conflict do nothing',t,t) using payload->t;
  end loop;
  -- Only attach seed mappings to newly inserted products. A rerun cannot restore a removed label claim.

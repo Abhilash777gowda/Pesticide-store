@@ -39,7 +39,7 @@
   padding: clamp(19px,2vw,28px);
   box-shadow: 0 5px 18px #12391a08;
 }
-.visit h2, .hours, .buttons, .scan, .scan a, .call, .call a {
+.visit h2, .hours, .email, .buttons, .scan, .scan a, .call, .call a {
   display: flex;
   align-items: center;
   gap: 9px;
@@ -48,7 +48,19 @@
 .visit address { margin-top: 15px; font-weight: 600; font-size: 17px; font-style: normal; line-height: 1.7; user-select: all; }
 .visit p { margin-top: 7px; font-size: 14px; color: #506459; }
 .hours { margin-top: 12px; font-size: 14px; font-weight: 550; color: #335843; }
-.buttons { margin: 18px 0 22px; }
+.email {
+  width: fit-content;
+  max-width: 100%;
+  min-height: 36px;
+  margin-top: 4px;
+  font-size: 15px;
+  font-weight: 580;
+  color: #10623a;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.email:hover { color: #043d23; }
+.buttons { margin: 12px 0 22px; }
 .buttons > a { flex: 1; min-width: 0; padding-inline: 10px; text-align: center; }
 .buttons > button { padding: 0; width: 46px; flex: none; }
 .scan {
