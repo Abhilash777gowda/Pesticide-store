@@ -20,3 +20,11 @@ test('the QR landing page honours the current shop address and Admin maps URL', 
     assert.equal(shopLocation(other, lang).url, other.maps_url)
   }
 })
+
+test('daily opening hours follow the selected language and preserve custom Admin schedules', () => {
+  assert.equal(shopLocation(printedShop, 'kn').hours, '8:00 AM – 07:00 PM · ಪ್ರತಿದಿನ')
+  assert.equal(shopLocation(printedShop, 'en').hours, '8:00 AM – 07:00 PM · Every day')
+  assert.equal(shopLocation(printedShop, 'hi').hours, '8:00 AM – 07:00 PM · हर दिन')
+  const custom = { ...printedShop, opening_hours: 'Monday to Saturday, 9 AM – 6 PM' }
+  assert.equal(shopLocation(custom, 'kn').hours, custom.opening_hours)
+})

@@ -422,7 +422,7 @@ export function Footer() {
             </p>
             <p>
               <Clock />
-              {s.opening_hours || t.missing}
+              {location.hours || t.missing}
             </p>
             {s.phone && (
               <a href={'tel:' + s.phone}>

@@ -9,7 +9,7 @@ import styles from './ShopPage.module.css'
 export function ShopPage() {
   const { lang, shop, t, notify } = useStore()
   const s = copy[lang]
-  const { address, display, url } = shopLocation(shop, lang)
+  const { address, display, url, hours } = shopLocation(shop, lang)
   const phones = contactNumbers(shop)
   const bilingual = shop.shop_name === printedShop.shop_name
   async function copyAddress() {
@@ -37,7 +37,7 @@ export function ShopPage() {
           <h2 id="shop-address"><MapPin size={22} />{s.address}</h2>
           <address>{display || t.missing}</address>
           {display !== address && <p lang="en">{address}</p>}
-          {shop.opening_hours && <div className={styles.hours}><Clock size={17} />{shop.opening_hours}</div>}
+          {hours && <div className={styles.hours}><Clock size={17} />{hours}</div>}
           <div className={styles.buttons}>
             {url && <a href={url} className="btn" rel="noreferrer" target="_blank" data-directions>
               <Navigation size={18} />{s.open}

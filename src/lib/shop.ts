@@ -1,7 +1,7 @@
 import { blankShop, phoneDigits, type Shop, type Language } from '../types/agro'
 import copy from '../locales/shop.json'
 
-export const kannadaName = 'ಶ್ರೀ ಹರಿಯಾಲಧಮ್ಮ ಟ್ರೇಡರ್ಸ್'
+export const kannadaName = 'ಶ್ರೀ ಹರಿಯಾಲದಮ್ಮ ಟ್ರೇಡರ್ಸ್'
 
 // Printed details for the local storefront. The live shop is managed in Admin.
 export const printedShop: Shop = {
@@ -10,6 +10,7 @@ export const printedShop: Shop = {
   owner_name: 'Santoshkumar A N',
   address: copy.en.local,
   phone: '919964008251',
+  opening_hours: '8:00 AM – 07:00 PM · Every day',
 }
 
 export function shopLocation(shop: Shop, lang: Language) {
@@ -19,7 +20,8 @@ export function shopLocation(shop: Shop, lang: Language) {
   const maps = shop.maps_url.trim()
   const url = maps.startsWith('https://') ? maps : address
     ? 'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent(address) : ''
-  return { address, display, url }
+  const hours = shop.opening_hours.replace(/ · Every day$/, ' · ' + copy[lang].everyDay)
+  return { address, display, url, hours }
 }
 
 export function contactNumbers(shop: Shop) {
